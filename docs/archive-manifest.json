@@ -1,0 +1,110 @@
+[
+  {
+    "name": "agent-write-t4.tar.gz",
+    "run": "agent-write-t4",
+    "files": 10,
+    "bytes": 31582329,
+    "sha256": "f2099e4c70060c48962260509843be366d45ef9852b910745ab0e8a6908ebde2",
+    "upstream_model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "model_license": "qwen-1.5b-apache"
+  },
+  {
+    "name": "followups-v1.tar.gz",
+    "run": "followups-v1",
+    "files": 57,
+    "bytes": 42755815,
+    "sha256": "ef5f726fbdbffea2e5a36419ba34ca1c64d46d953194211565a1f660750edc89",
+    "upstream_model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "model_license": "qwen-1.5b-apache"
+  },
+  {
+    "name": "frequency-dose-t4.tar.gz",
+    "run": "frequency-dose-t4",
+    "files": 25,
+    "bytes": 48880601,
+    "sha256": "9da3ca787656a776b18b11b0f1db7848e4e85f3ef77f5fd8c8255f58988c47b6",
+    "upstream_model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "model_license": "qwen-1.5b-apache"
+  },
+  {
+    "name": "harbor-contract-repair-l4.tar.gz",
+    "run": "harbor-contract-repair-l4",
+    "files": 94,
+    "bytes": 31244,
+    "sha256": "0d595b913ac4be89f29a66584c0301b0b45cdf26f5782e3197bcb5434c5be3f9",
+    "upstream_model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+    "model_license": "qwen-coder-7b-apache"
+  },
+  {
+    "name": "harbor-contract-repair-t4.tar.gz",
+    "run": "harbor-contract-repair-t4",
+    "files": 95,
+    "bytes": 50445,
+    "sha256": "cd65343e31cf476a02621256723200810bc5f99963d1e9e66c7f12ef4644617c",
+    "upstream_model": "Qwen/Qwen2.5-Coder-3B-Instruct",
+    "model_license": "qwen-coder-3b-research"
+  },
+  {
+    "name": "harbor-holdout-t4.tar.gz",
+    "run": "harbor-holdout-t4",
+    "files": 77,
+    "bytes": 8249207,
+    "sha256": "43a97cbc4813a5a7a319ff0ce8336b80ac6abd46e614e2d7ca0d8c5023fa43e7",
+    "upstream_model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "model_license": "qwen-1.5b-apache"
+  },
+  {
+    "name": "harbor-policy-t4.tar.gz",
+    "run": "harbor-policy-t4",
+    "files": 3,
+    "bytes": 13709593,
+    "sha256": "29b4e99e5b3a92e4dbe9f052a3796e36b41268f233b25c7c890b94e9c9f91fd3",
+    "upstream_model": "Qwen/Qwen2.5-Coder-3B-Instruct",
+    "model_license": "qwen-coder-3b-research"
+  },
+  {
+    "name": "harbor-selective-l4.tar.gz",
+    "run": "harbor-selective-l4",
+    "files": 92,
+    "bytes": 9400689,
+    "sha256": "f44fdc0c7c4285c09ea1b39bb295c3cc108323fff79c0dcf95a51bebaaacb1e6",
+    "upstream_model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+    "model_license": "qwen-coder-7b-apache"
+  },
+  {
+    "name": "harbor-selective-t4.tar.gz",
+    "run": "harbor-selective-t4",
+    "files": 94,
+    "bytes": 6907880,
+    "sha256": "333fcbe63418fdf1b85d80b8d339ad492d9a515069fd9dfed47cac94d2ab916d",
+    "upstream_model": "Qwen/Qwen2.5-Coder-3B-Instruct",
+    "model_license": "qwen-coder-3b-research"
+  },
+  {
+    "name": "outcome-write-fresh-t4.tar.gz",
+    "run": "outcome-write-fresh-t4",
+    "files": 7,
+    "bytes": 16252465,
+    "sha256": "5937039ec524a4dc6292c1145f652f571ed8f36962115e5ab6b788310c57457a",
+    "upstream_model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "model_license": "qwen-1.5b-apache"
+  },
+  {
+    "name": "outcome-write-t4.tar.gz",
+    "run": "outcome-write-t4",
+    "files": 7,
+    "bytes": 16249825,
+    "sha256": "b205ff4a45f82e795971d2eb36dee8c76539ea514a3be946c69a83f7cf0093b4",
+    "upstream_model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "model_license": "qwen-1.5b-apache"
+  },
+  {
+    "name": "sft-v1.tar.gz",
+    "run": "sft-v1",
+    "files": 25,
+    "bytes": 12047087,
+    "sha256": "6fbe20c6f4587053a33709d74fd21ccf4f7358bfb221e68b547127b0de0644ad",
+    "upstream_model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "model_license": "qwen-1.5b-apache"
+  }
+]

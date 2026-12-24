@@ -1,0 +1,5 @@
+{
+  "seed": 2026,
+  "retrieval_limit": 6,
+  "max_new_tokens": 192
+}

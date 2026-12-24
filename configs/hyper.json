@@ -1,0 +1,18 @@
+{
+  "width": 96,
+  "per_scope_limit": 12,
+  "pool": "mean",
+  "latent": 48,
+  "bases": 3,
+  "rank": 4,
+  "alpha": 8,
+  "target_modules": ["q_proj", "v_proj"],
+  "meta_train_users": ["user-01", "user-03", "user-04", "user-06"],
+  "meta_test_users": ["user-02", "user-05"],
+  "imitation_epochs": 35,
+  "behavior_epochs": 4,
+  "imitation_lr": 0.003,
+  "behavior_lr": 0.0003,
+  "max_sequence_tokens": 384,
+  "seed": 2026
+}

@@ -1,0 +1,18 @@
+{
+  "seed": 2026,
+  "write_budget": 8,
+  "gate_width": 5,
+  "gate_hidden": 16,
+  "gate_epochs": 24,
+  "gate_lr": 0.015,
+  "write_cost": 0.03,
+  "infonce_temperature": 0.5,
+  "infonce_weight": 0.4,
+  "rank": 8,
+  "alpha": 16,
+  "target_modules": ["q_proj", "v_proj"],
+  "write_steps": 96,
+  "write_batch": 2,
+  "write_lr": 0.00035,
+  "max_sequence_tokens": 384
+}

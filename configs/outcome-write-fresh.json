@@ -1,0 +1,22 @@
+{
+  "gate_width": 192,
+  "gate_hidden": 48,
+  "gate_epochs": 48,
+  "gate_lr": 0.005,
+  "write_budget": 4,
+  "write_cost": 0.015,
+  "infonce_weight": 0.35,
+  "infonce_temperature": 0.35,
+  "writer_rank": 8,
+  "writer_alpha": 16,
+  "writer_steps": 32,
+  "writer_lr": 0.002,
+  "target_modules": ["q_proj", "v_proj"],
+  "max_sequence_tokens": 192,
+  "max_new_tokens": 48,
+  "seed": 2026,
+  "cohort": "fresh",
+  "augment_gate": true,
+  "calibrate_gate": true,
+  "merge_serving": true
+}

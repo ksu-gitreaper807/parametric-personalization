@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Experiments in selective weight updates for language model personalization.">
+<title>Architecture and implementation</title><link rel="stylesheet" href="../archive.css"></head>
+<body><header><nav aria-label="Archive navigation"><a class="brand" href="../index.html">Parametric personalization</a>
+<a href="../index.html#reports">Reports</a><a href="../index.html#downloads">Downloads</a>
+<a href="../chat.html">Research chat</a><a href="https://github.com/ksu-gitreaper807/parametric-personalization">Source on GitHub</a></nav></header>
+<main class="document"><p class="chapter"><a href="https://github.com/ksu-gitreaper807/parametric-personalization/blob/main/docs/architecture.md">View source Markdown</a></p>
+<h1 id="experimental-architecture">Experimental architecture</h1>
+<p>The frozen checkpoint is shared across conditions. Baseline and retrieval evaluate an unwrapped checkpoint. The gradient-trained arms use one saved LoRA per user; the hybrid arm adds the exact retrieval context used by retrieval alone. Every query has a prompt hash and a record of which memory and adapter it used.</p>
+<pre><code class="language-text">dated interactions
+  ├─ audited episodic and semantic evidence ── lexical retrieval ──┐
+  ├─ historical supervision ─── independently stored LoRA ────────┤
+  └─ scoped record encoding ─── context-to-LoRA generator ─────────┤
+                                                                  ▼
+                                                    frozen checkpoint
+                                                                  │
+                                               held-out paired evaluation
+</code></pre>
+<h2 id="context-and-generated-adapters">Context and generated adapters</h2>
+<p>The encoder embeds each record separately with signed feature hashing over words and adjacent word pairs. It groups vectors into stable, recent, episodic, and uncertainty scopes and includes confidence and direct-observation features. Each scope pools records by weighted mean or by learned attention with a confidence prior. This deterministic embedding avoids a second model and makes this prototype insensitive to encoder API drift. Its lexical features may conflate word senses, and scope pooling discards some order.</p>
+<p>A transformer over dated records could preserve relationships across events and scopes at higher training and inference cost. A learned table of user embeddings would offer a compact comparator for known users. A new user would need an embedding inferred from history or optimized separately, which changes the held-out user test. The current scoped encoder gives both pooling methods the same record information.</p>
+<p>The controller receives four pooled vectors and emits coefficients for layer-specific banks of LoRA factors. Each generated adapter has the configured rank and applies the effective update <code>(alpha / rank) * B @ A</code> to attention projections. The layer bank reduces generator size compared with producing every factor element from an unconstrained dense output. Its learned subspace can limit generalization to very different users.</p>
+<p>The imitation objective measures differences between effective updates with low-rank Gram matrix products. Two factorizations that induce the same update can have zero imitation loss. The behavioral objective injects differentiable generated factors into the frozen model and uses completion loss on later examples from meta-training users. Both are evaluated through generated answers on the same meta-test users, whose independent adapters and evaluation labels are outside generator training. A generated adapter is computed once from historical records and used without retrieving them at inference.</p>
+<p>The experiment compares conditional generators on six authored profiles. The shuffled user holdout tests transfer across these profiles. It does not establish transfer across real people, schemas, or populations. Larger studies should vary history length, introduce users with differently expressed and interacting preferences, and account for user-level dependence.</p>
+<h2 id="time-versioning-and-deletion">Time, versioning, and deletion</h2>
+<p>The replay derives each history as of a date and only applies the outdated status after there is evidence of a change. It compares publication after every observation, after a fixed count, after a confirmed change, and by generation from accumulated context. Gradient-based variants use fresh training from each published snapshot. They share versions when their snapshot dates match. This measures when to publish and the effect of retaining an older adapter. It gives no evidence about online warm-start training or a general drift detector.</p>
+<p>The external store exposes individual records for inspection and deletion. Saved adapters are separate artifacts. The replay deletes a copied record, inspects what retrieval can now see, and checks the saved parameter digest and parametric response. Validating unlearning would require a stronger deletion baseline and downstream tests against information that was previously encoded.</p>
+<h2 id="foundations">Foundations</h2>
+<ul>
+<li>Hu et al. derive low-rank frozen-model adaptation in <a href="https://arxiv.org/abs/2106.09685">LoRA</a>.</li>
+<li>Ha, Dai, and Le study networks that produce parameter values for other networks in <a href="https://arxiv.org/abs/1609.09106">HyperNetworks</a>.</li>
+</ul></main><footer>Built with Qwen · <a href="https://github.com/ksu-gitreaper807/parametric-personalization/tree/main/licenses">Upstream model licenses</a></footer></body></html>

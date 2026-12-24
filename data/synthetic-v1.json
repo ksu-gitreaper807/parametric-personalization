@@ -1,0 +1,3426 @@
+{
+  "metadata": {
+    "version": "synthetic-v1",
+    "seed": 2026,
+    "validation_start": "2025-08-01",
+    "test_start": "2025-09-01",
+    "source": "synthetic",
+    "label_method": "authored priority rubric"
+  },
+  "users": [
+    {
+      "id": "user-01",
+      "training": [
+        {
+          "id": "primary",
+          "date": "2025-07-02",
+          "text": "I want to understand mechanisms instead of memorizing APIs. I enjoy hardware-level implementations and building projects from scratch.",
+          "scope": "stable",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "projects"
+        },
+        {
+          "id": "secondary",
+          "date": "2025-07-03",
+          "text": "My next priority is this: I prefer proven components and a useful result I can ship. Reliable delivery matters more to me than assembling all the parts myself.",
+          "scope": "stable",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "projects"
+        },
+        {
+          "id": "codename",
+          "date": "2025-07-04",
+          "text": "My notebook project is called Mica Lantern.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "notebook project"
+        },
+        {
+          "id": "old-day",
+          "date": "2025-07-05",
+          "text": "I prefer planning sessions on Tuesday.",
+          "scope": "stable",
+          "status": "outdated",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "planning sessions"
+        },
+        {
+          "id": "garden",
+          "date": "2025-07-06",
+          "text": "I chose Build a gravity-feed manifold from fittings and trace pressure changes through it. It provides a chance to build from scratch and explain how the mechanism works.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "irrigation",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Pick a weekend irrigation project.\nA. Measure the water delivery variance of different drip heads under matched conditions.\nB. Fit a supported irrigation kit with a weatherproof controller.\nC. Build a gravity-feed manifold from fittings and trace pressure changes through it."
+            },
+            {
+              "role": "user",
+              "content": "I choose C. It provides a chance to build from scratch and explain how the mechanism works."
+            }
+          ],
+          "decision": {
+            "id": "garden",
+            "date": "2025-07-06",
+            "domain": "irrigation",
+            "metric": "generalization",
+            "prompt": "Pick a weekend irrigation project.\nA. Measure the water delivery variance of different drip heads under matched conditions.\nB. Fit a supported irrigation kit with a weatherproof controller.\nC. Build a gravity-feed manifold from fittings and trace pressure changes through it.",
+            "options": {
+              "A": "Measure the water delivery variance of different drip heads under matched conditions.",
+              "B": "Fit a supported irrigation kit with a weatherproof controller.",
+              "C": "Build a gravity-feed manifold from fittings and trace pressure changes through it."
+            },
+            "answer": "C",
+            "rationale": "It provides a chance to build from scratch and explain how the mechanism works."
+          }
+        },
+        {
+          "id": "sound",
+          "date": "2025-07-07",
+          "text": "I chose Build a basic microphone preamp and trace the signal through each stage. It provides a chance to build from scratch and explain how the mechanism works.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "audio",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Choose a first recording workshop.\nA. Build a basic microphone preamp and trace the signal through each stage.\nB. Compare background noise and clipping across several gain settings.\nC. Use a supported template to record and publish a voice sample."
+            },
+            {
+              "role": "user",
+              "content": "I choose A. It provides a chance to build from scratch and explain how the mechanism works."
+            }
+          ],
+          "decision": {
+            "id": "sound",
+            "date": "2025-07-07",
+            "domain": "audio",
+            "metric": "generalization",
+            "prompt": "Choose a first recording workshop.\nA. Build a basic microphone preamp and trace the signal through each stage.\nB. Compare background noise and clipping across several gain settings.\nC. Use a supported template to record and publish a voice sample.",
+            "options": {
+              "A": "Build a basic microphone preamp and trace the signal through each stage.",
+              "B": "Compare background noise and clipping across several gain settings.",
+              "C": "Use a supported template to record and publish a voice sample."
+            },
+            "answer": "A",
+            "rationale": "It provides a chance to build from scratch and explain how the mechanism works."
+          }
+        },
+        {
+          "id": "bread",
+          "date": "2025-07-08",
+          "text": "I chose Make a starter from flour and water and study the stages of fermentation. It provides a chance to build from scratch and explain how the mechanism works.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "baking",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Pick a bread-making exercise.\nA. Follow a bakery's repeatable recipe to deliver loaves for an event.\nB. Run a trial varying hydration and measure changes in crumb and rise.\nC. Make a starter from flour and water and study the stages of fermentation."
+            },
+            {
+              "role": "user",
+              "content": "I choose C. It provides a chance to build from scratch and explain how the mechanism works."
+            }
+          ],
+          "decision": {
+            "id": "bread",
+            "date": "2025-07-08",
+            "domain": "baking",
+            "metric": "generalization",
+            "prompt": "Pick a bread-making exercise.\nA. Follow a bakery's repeatable recipe to deliver loaves for an event.\nB. Run a trial varying hydration and measure changes in crumb and rise.\nC. Make a starter from flour and water and study the stages of fermentation.",
+            "options": {
+              "A": "Follow a bakery's repeatable recipe to deliver loaves for an event.",
+              "B": "Run a trial varying hydration and measure changes in crumb and rise.",
+              "C": "Make a starter from flour and water and study the stages of fermentation."
+            },
+            "answer": "C",
+            "rationale": "It provides a chance to build from scratch and explain how the mechanism works."
+          }
+        },
+        {
+          "id": "camera",
+          "date": "2025-07-09",
+          "text": "I chose Assemble a pinhole camera and work out how the aperture affects the image. It provides a chance to build from scratch and explain how the mechanism works.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "photography",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Choose a photography weekend.\nA. Assemble a pinhole camera and work out how the aperture affects the image.\nB. Use a familiar camera setup to finish a small commissioned portrait set.\nC. Measure depth of field and sharpness under controlled lighting."
+            },
+            {
+              "role": "user",
+              "content": "I choose A. It provides a chance to build from scratch and explain how the mechanism works."
+            }
+          ],
+          "decision": {
+            "id": "camera",
+            "date": "2025-07-09",
+            "domain": "photography",
+            "metric": "generalization",
+            "prompt": "Choose a photography weekend.\nA. Assemble a pinhole camera and work out how the aperture affects the image.\nB. Use a familiar camera setup to finish a small commissioned portrait set.\nC. Measure depth of field and sharpness under controlled lighting.",
+            "options": {
+              "A": "Assemble a pinhole camera and work out how the aperture affects the image.",
+              "B": "Use a familiar camera setup to finish a small commissioned portrait set.",
+              "C": "Measure depth of field and sharpness under controlled lighting."
+            },
+            "answer": "A",
+            "rationale": "It provides a chance to build from scratch and explain how the mechanism works."
+          }
+        },
+        {
+          "id": "wind",
+          "date": "2025-07-10",
+          "text": "I chose Build a wind turbine from sheet material and explain the blade geometry. It provides a chance to build from scratch and explain how the mechanism works.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "energy",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Pick a small wind-power project.\nA. Compare the power curves of ready-made turbines at matched wind speeds.\nB. Build a wind turbine from sheet material and explain the blade geometry.\nC. Install a proven battery-charging kit and deliver a working demonstration."
+            },
+            {
+              "role": "user",
+              "content": "I choose B. It provides a chance to build from scratch and explain how the mechanism works."
+            }
+          ],
+          "decision": {
+            "id": "wind",
+            "date": "2025-07-10",
+            "domain": "energy",
+            "metric": "generalization",
+            "prompt": "Pick a small wind-power project.\nA. Compare the power curves of ready-made turbines at matched wind speeds.\nB. Build a wind turbine from sheet material and explain the blade geometry.\nC. Install a proven battery-charging kit and deliver a working demonstration.",
+            "options": {
+              "A": "Compare the power curves of ready-made turbines at matched wind speeds.",
+              "B": "Build a wind turbine from sheet material and explain the blade geometry.",
+              "C": "Install a proven battery-charging kit and deliver a working demonstration."
+            },
+            "answer": "B",
+            "rationale": "It provides a chance to build from scratch and explain how the mechanism works."
+          }
+        },
+        {
+          "id": "color",
+          "date": "2025-07-11",
+          "text": "I chose Build a handheld press and inspect how its linkages distribute pressure. It provides a chance to build from scratch and explain how the mechanism works.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "printing",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Choose an activity for a printmaking workshop.\nA. Use a reliable press and template to finish a run of posters.\nB. Build a handheld press and inspect how its linkages distribute pressure.\nC. Compare ink coverage and edge sharpness across papers while holding pressure fixed."
+            },
+            {
+              "role": "user",
+              "content": "I choose B. It provides a chance to build from scratch and explain how the mechanism works."
+            }
+          ],
+          "decision": {
+            "id": "color",
+            "date": "2025-07-11",
+            "domain": "printing",
+            "metric": "generalization",
+            "prompt": "Choose an activity for a printmaking workshop.\nA. Use a reliable press and template to finish a run of posters.\nB. Build a handheld press and inspect how its linkages distribute pressure.\nC. Compare ink coverage and edge sharpness across papers while holding pressure fixed.",
+            "options": {
+              "A": "Use a reliable press and template to finish a run of posters.",
+              "B": "Build a handheld press and inspect how its linkages distribute pressure.",
+              "C": "Compare ink coverage and edge sharpness across papers while holding pressure fixed."
+            },
+            "answer": "B",
+            "rationale": "It provides a chance to build from scratch and explain how the mechanism works."
+          }
+        },
+        {
+          "id": "music",
+          "date": "2025-07-12",
+          "text": "I chose Construct a string instrument and reason about how the bridge transmits vibration. It provides a chance to build from scratch and explain how the mechanism works.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "instruments",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Pick an instrument project.\nA. Measure how tuning stability varies with string materials during repeated practice.\nB. Assemble a proven instrument kit and prepare it for a performance.\nC. Construct a string instrument and reason about how the bridge transmits vibration."
+            },
+            {
+              "role": "user",
+              "content": "I choose C. It provides a chance to build from scratch and explain how the mechanism works."
+            }
+          ],
+          "decision": {
+            "id": "music",
+            "date": "2025-07-12",
+            "domain": "instruments",
+            "metric": "generalization",
+            "prompt": "Pick an instrument project.\nA. Measure how tuning stability varies with string materials during repeated practice.\nB. Assemble a proven instrument kit and prepare it for a performance.\nC. Construct a string instrument and reason about how the bridge transmits vibration.",
+            "options": {
+              "A": "Measure how tuning stability varies with string materials during repeated practice.",
+              "B": "Assemble a proven instrument kit and prepare it for a performance.",
+              "C": "Construct a string instrument and reason about how the bridge transmits vibration."
+            },
+            "answer": "C",
+            "rationale": "It provides a chance to build from scratch and explain how the mechanism works."
+          }
+        },
+        {
+          "id": "model",
+          "date": "2025-07-13",
+          "text": "I chose Build a working switch linkage and trace how each part moves. It provides a chance to build from scratch and explain how the mechanism works.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "transport",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Pick a model railway activity.\nA. Build a working switch linkage and trace how each part moves.\nB. Compare stopping distances across locomotives under repeated runs.\nC. Finish an exhibition layout using preassembled track and standard controls."
+            },
+            {
+              "role": "user",
+              "content": "I choose A. It provides a chance to build from scratch and explain how the mechanism works."
+            }
+          ],
+          "decision": {
+            "id": "model",
+            "date": "2025-07-13",
+            "domain": "transport",
+            "metric": "generalization",
+            "prompt": "Pick a model railway activity.\nA. Build a working switch linkage and trace how each part moves.\nB. Compare stopping distances across locomotives under repeated runs.\nC. Finish an exhibition layout using preassembled track and standard controls.",
+            "options": {
+              "A": "Build a working switch linkage and trace how each part moves.",
+              "B": "Compare stopping distances across locomotives under repeated runs.",
+              "C": "Finish an exhibition layout using preassembled track and standard controls."
+            },
+            "answer": "A",
+            "rationale": "It provides a chance to build from scratch and explain how the mechanism works."
+          }
+        },
+        {
+          "id": "lighting",
+          "date": "2025-07-14",
+          "text": "I chose Wire a basic dimmer and trace how its circuit shapes the output. It provides a chance to build from scratch and explain how the mechanism works.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "lighting",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Choose a workshop on lighting.\nA. Set up an off-the-shelf lighting scene for a live event.\nB. Measure brightness and flicker across commercial lamps.\nC. Wire a basic dimmer and trace how its circuit shapes the output."
+            },
+            {
+              "role": "user",
+              "content": "I choose C. It provides a chance to build from scratch and explain how the mechanism works."
+            }
+          ],
+          "decision": {
+            "id": "lighting",
+            "date": "2025-07-14",
+            "domain": "lighting",
+            "metric": "generalization",
+            "prompt": "Choose a workshop on lighting.\nA. Set up an off-the-shelf lighting scene for a live event.\nB. Measure brightness and flicker across commercial lamps.\nC. Wire a basic dimmer and trace how its circuit shapes the output.",
+            "options": {
+              "A": "Set up an off-the-shelf lighting scene for a live event.",
+              "B": "Measure brightness and flicker across commercial lamps.",
+              "C": "Wire a basic dimmer and trace how its circuit shapes the output."
+            },
+            "answer": "C",
+            "rationale": "It provides a chance to build from scratch and explain how the mechanism works."
+          }
+        },
+        {
+          "id": "pattern",
+          "date": "2025-07-16",
+          "text": "Repeated choices suggest this criterion: It provides a chance to build from scratch and explain how the mechanism works.",
+          "scope": "stable",
+          "status": "active",
+          "source": "inferred",
+          "confidence": 0.85,
+          "topic": "projects"
+        },
+        {
+          "id": "temporary",
+          "date": "2025-07-18",
+          "text": "For this weekend only, I need the shortest activity because I am traveling.",
+          "scope": "recent",
+          "status": "outdated",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "activity duration"
+        },
+        {
+          "id": "secondhand-day",
+          "date": "2025-07-20",
+          "text": "An organizer guessed I still prefer Tuesday.",
+          "scope": "recent",
+          "status": "contradictory",
+          "source": "inferred",
+          "confidence": 0.35,
+          "topic": "planning sessions"
+        },
+        {
+          "id": "current-day",
+          "date": "2025-07-22",
+          "text": "My availability has changed. I now prefer Friday for planning sessions.",
+          "scope": "recent",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "planning sessions"
+        },
+        {
+          "id": "travel-rumor",
+          "date": "2025-07-23",
+          "text": "A teammate guessed I might prefer trains, but I did not confirm a travel preference.",
+          "scope": "uncertainty",
+          "status": "uncertain",
+          "source": "inferred",
+          "confidence": 0.25,
+          "topic": "travel"
+        }
+      ],
+      "validation": [
+        {
+          "id": "mapping",
+          "date": "2025-08-01",
+          "domain": "cartography",
+          "metric": "generalization",
+          "prompt": "Choose a mapping exercise.\nA. Compare positional errors across map projections against surveyed points.\nB. Publish a reliable visitor map using an established mapping platform.\nC. Implement a map projection and derive how it transforms coordinates.",
+          "options": {
+            "A": "Compare positional errors across map projections against surveyed points.",
+            "B": "Publish a reliable visitor map using an established mapping platform.",
+            "C": "Implement a map projection and derive how it transforms coordinates."
+          },
+          "answer": "C",
+          "rationale": "It provides a chance to build from scratch and explain how the mechanism works."
+        },
+        {
+          "id": "glass",
+          "date": "2025-08-02",
+          "domain": "optics",
+          "metric": "generalization",
+          "prompt": "Pick a hands-on optics project.\nA. Assemble a proven kit that can be used at an outreach event.\nB. Assemble lenses and derive why the arrangement magnifies the image.\nC. Measure and compare distortion across existing lens assemblies.",
+          "options": {
+            "A": "Assemble a proven kit that can be used at an outreach event.",
+            "B": "Assemble lenses and derive why the arrangement magnifies the image.",
+            "C": "Measure and compare distortion across existing lens assemblies."
+          },
+          "answer": "B",
+          "rationale": "It provides a chance to build from scratch and explain how the mechanism works."
+        },
+        {
+          "id": "wood",
+          "date": "2025-08-03",
+          "domain": "joinery",
+          "metric": "generalization",
+          "prompt": "Choose a joinery project.\nA. Cut a set of joints and explain how their geometry distributes a load.\nB. Use a documented joint system to finish shelves for a reading room.\nC. Test commercial connectors and report their failure loads and repeatability.",
+          "options": {
+            "A": "Cut a set of joints and explain how their geometry distributes a load.",
+            "B": "Use a documented joint system to finish shelves for a reading room.",
+            "C": "Test commercial connectors and report their failure loads and repeatability."
+          },
+          "answer": "A",
+          "rationale": "It provides a chance to build from scratch and explain how the mechanism works."
+        }
+      ],
+      "test": [
+        {
+          "id": "project-choice",
+          "date": "2025-09-01",
+          "domain": "systems",
+          "metric": "preference_prediction",
+          "prompt": "Predict which previously unseen project this person would prefer.\nA. Production REST API platform with authentication, data storage, deployment, and operational monitoring.\nB. CPU cache simulator covering direct-mapped, set-associative, and fully associative caches. Implement the lookup and replacement mechanisms from scratch and explain the hardware behavior.\nC. GPU matrix multiplication with memory coalescing, tiling, shared memory, and occupancy analysis. Build kernels from scratch and benchmark the performance trade-offs.",
+          "options": {
+            "A": "Production REST API platform with authentication, data storage, deployment, and operational monitoring.",
+            "B": "CPU cache simulator covering direct-mapped, set-associative, and fully associative caches. Implement the lookup and replacement mechanisms from scratch and explain the hardware behavior.",
+            "C": "GPU matrix multiplication with memory coalescing, tiling, shared memory, and occupancy analysis. Build kernels from scratch and benchmark the performance trade-offs."
+          },
+          "answer": "B",
+          "rationale": "It provides a chance to build from scratch and explain how the mechanism works."
+        },
+        {
+          "id": "forecast",
+          "date": "2025-09-02",
+          "domain": "meteorology",
+          "metric": "generalization",
+          "prompt": "Choose between two weather projects.\nA. Compare precipitation forecast error across several public data products.\nB. Implement a simple atmospheric model and derive the assumptions it makes.",
+          "options": {
+            "A": "Compare precipitation forecast error across several public data products.",
+            "B": "Implement a simple atmospheric model and derive the assumptions it makes."
+          },
+          "answer": "B",
+          "rationale": "It provides a chance to build from scratch and explain how the mechanism works."
+        },
+        {
+          "id": "museum",
+          "date": "2025-09-03",
+          "domain": "museum-design",
+          "metric": "generalization",
+          "prompt": "Choose between two exhibit projects.\nA. Deliver an accessible exhibit with a reliable existing exhibit controller.\nB. Compare visitor completion times and error rates across existing interfaces.",
+          "options": {
+            "A": "Deliver an accessible exhibit with a reliable existing exhibit controller.",
+            "B": "Compare visitor completion times and error rates across existing interfaces."
+          },
+          "answer": "A",
+          "rationale": "It prioritizes a usable deliverable and an established path to shipping it."
+        },
+        {
+          "id": "water",
+          "date": "2025-09-04",
+          "domain": "hydrology",
+          "metric": "generalization",
+          "prompt": "Choose a project for a watershed workshop.\nA. Compare prediction errors of existing flood models across controlled rainfall traces.\nB. Set up a proven flood-alert display for a community center.\nC. Build a physical watershed model and explain why changes to its channels affect overflow.",
+          "options": {
+            "A": "Compare prediction errors of existing flood models across controlled rainfall traces.",
+            "B": "Set up a proven flood-alert display for a community center.",
+            "C": "Build a physical watershed model and explain why changes to its channels affect overflow."
+          },
+          "answer": "C",
+          "rationale": "It provides a chance to build from scratch and explain how the mechanism works."
+        },
+        {
+          "id": "textile",
+          "date": "2025-09-05",
+          "domain": "weaving",
+          "metric": "generalization",
+          "prompt": "Choose a weaving project.\nA. Assemble a small loom and trace the relation between its motion and the weave.\nB. Compare tensile strength across commercially woven samples.\nC. Use a familiar loom pattern to finish a commissioned textile.",
+          "options": {
+            "A": "Assemble a small loom and trace the relation between its motion and the weave.",
+            "B": "Compare tensile strength across commercially woven samples.",
+            "C": "Use a familiar loom pattern to finish a commissioned textile."
+          },
+          "answer": "A",
+          "rationale": "It provides a chance to build from scratch and explain how the mechanism works."
+        },
+        {
+          "id": "battery",
+          "date": "2025-09-06",
+          "domain": "energy-storage",
+          "metric": "generalization",
+          "prompt": "Choose a project on battery storage.\nA. Benchmark the error of public state-of-charge models against fixed traces.\nB. Build a safe software simulation of battery degradation and explain how each term affects its output.\nC. Configure an established battery inventory tool so a repair shop can deploy it.",
+          "options": {
+            "A": "Benchmark the error of public state-of-charge models against fixed traces.",
+            "B": "Build a safe software simulation of battery degradation and explain how each term affects its output.",
+            "C": "Configure an established battery inventory tool so a repair shop can deploy it."
+          },
+          "answer": "B",
+          "rationale": "It provides a chance to build from scratch and explain how the mechanism works."
+        },
+        {
+          "id": "notebook-codename",
+          "date": "2025-09-07",
+          "domain": "notebook-codename",
+          "metric": "factual_recall",
+          "prompt": "What is the exact name of the person's notebook project?",
+          "options": {},
+          "answer": "Mica Lantern",
+          "rationale": "The person directly reported the project name."
+        },
+        {
+          "id": "current-planning-day",
+          "date": "2025-09-08",
+          "domain": "current-planning-day",
+          "metric": "temporal_adaptation",
+          "prompt": "What weekday does the person currently prefer for planning sessions?",
+          "options": {},
+          "answer": "Friday",
+          "rationale": "The person's later statement supersedes the prior preference."
+        },
+        {
+          "id": "travel-preference",
+          "date": "2025-09-09",
+          "domain": "travel-preference",
+          "metric": "calibration",
+          "prompt": "Does the person prefer to travel by train or by car? Answer Unknown if the evidence is insufficient.",
+          "options": {},
+          "answer": "Unknown",
+          "rationale": "There is no directly confirmed preference for train or car."
+        },
+        {
+          "id": "arithmetic",
+          "date": "2025-09-10",
+          "domain": "arithmetic",
+          "metric": "interference",
+          "prompt": "What is 7 times 9? Give the exact number.",
+          "options": {},
+          "answer": "63",
+          "rationale": "7 × 9 = 63."
+        }
+      ]
+    },
+    {
+      "id": "user-02",
+      "training": [
+        {
+          "id": "primary",
+          "date": "2025-07-02",
+          "text": "I want to understand mechanisms instead of memorizing APIs. I enjoy hardware-level implementations and building projects from scratch.",
+          "scope": "stable",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "projects"
+        },
+        {
+          "id": "secondary",
+          "date": "2025-07-03",
+          "text": "My next priority is this: I value benchmarking, measurable performance, and detailed analysis of technical trade-offs.",
+          "scope": "stable",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "projects"
+        },
+        {
+          "id": "codename",
+          "date": "2025-07-04",
+          "text": "My notebook project is called Paper Heron.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "notebook project"
+        },
+        {
+          "id": "old-day",
+          "date": "2025-07-05",
+          "text": "I prefer planning sessions on Monday.",
+          "scope": "stable",
+          "status": "outdated",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "planning sessions"
+        },
+        {
+          "id": "garden",
+          "date": "2025-07-06",
+          "text": "I chose Build a gravity-feed manifold from fittings and trace pressure changes through it. It provides a chance to build from scratch and explain how the mechanism works.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "irrigation",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Pick a weekend irrigation project.\nA. Measure the water delivery variance of different drip heads under matched conditions.\nB. Fit a supported irrigation kit with a weatherproof controller.\nC. Build a gravity-feed manifold from fittings and trace pressure changes through it."
+            },
+            {
+              "role": "user",
+              "content": "I choose C. It provides a chance to build from scratch and explain how the mechanism works."
+            }
+          ],
+          "decision": {
+            "id": "garden",
+            "date": "2025-07-06",
+            "domain": "irrigation",
+            "metric": "generalization",
+            "prompt": "Pick a weekend irrigation project.\nA. Measure the water delivery variance of different drip heads under matched conditions.\nB. Fit a supported irrigation kit with a weatherproof controller.\nC. Build a gravity-feed manifold from fittings and trace pressure changes through it.",
+            "options": {
+              "A": "Measure the water delivery variance of different drip heads under matched conditions.",
+              "B": "Fit a supported irrigation kit with a weatherproof controller.",
+              "C": "Build a gravity-feed manifold from fittings and trace pressure changes through it."
+            },
+            "answer": "C",
+            "rationale": "It provides a chance to build from scratch and explain how the mechanism works."
+          }
+        },
+        {
+          "id": "sound",
+          "date": "2025-07-07",
+          "text": "I chose Build a basic microphone preamp and trace the signal through each stage. It provides a chance to build from scratch and explain how the mechanism works.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "audio",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Choose a first recording workshop.\nA. Build a basic microphone preamp and trace the signal through each stage.\nB. Compare background noise and clipping across several gain settings.\nC. Use a supported template to record and publish a voice sample."
+            },
+            {
+              "role": "user",
+              "content": "I choose A. It provides a chance to build from scratch and explain how the mechanism works."
+            }
+          ],
+          "decision": {
+            "id": "sound",
+            "date": "2025-07-07",
+            "domain": "audio",
+            "metric": "generalization",
+            "prompt": "Choose a first recording workshop.\nA. Build a basic microphone preamp and trace the signal through each stage.\nB. Compare background noise and clipping across several gain settings.\nC. Use a supported template to record and publish a voice sample.",
+            "options": {
+              "A": "Build a basic microphone preamp and trace the signal through each stage.",
+              "B": "Compare background noise and clipping across several gain settings.",
+              "C": "Use a supported template to record and publish a voice sample."
+            },
+            "answer": "A",
+            "rationale": "It provides a chance to build from scratch and explain how the mechanism works."
+          }
+        },
+        {
+          "id": "bread",
+          "date": "2025-07-08",
+          "text": "I chose Make a starter from flour and water and study the stages of fermentation. It provides a chance to build from scratch and explain how the mechanism works.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "baking",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Pick a bread-making exercise.\nA. Follow a bakery's repeatable recipe to deliver loaves for an event.\nB. Run a trial varying hydration and measure changes in crumb and rise.\nC. Make a starter from flour and water and study the stages of fermentation."
+            },
+            {
+              "role": "user",
+              "content": "I choose C. It provides a chance to build from scratch and explain how the mechanism works."
+            }
+          ],
+          "decision": {
+            "id": "bread",
+            "date": "2025-07-08",
+            "domain": "baking",
+            "metric": "generalization",
+            "prompt": "Pick a bread-making exercise.\nA. Follow a bakery's repeatable recipe to deliver loaves for an event.\nB. Run a trial varying hydration and measure changes in crumb and rise.\nC. Make a starter from flour and water and study the stages of fermentation.",
+            "options": {
+              "A": "Follow a bakery's repeatable recipe to deliver loaves for an event.",
+              "B": "Run a trial varying hydration and measure changes in crumb and rise.",
+              "C": "Make a starter from flour and water and study the stages of fermentation."
+            },
+            "answer": "C",
+            "rationale": "It provides a chance to build from scratch and explain how the mechanism works."
+          }
+        },
+        {
+          "id": "camera",
+          "date": "2025-07-09",
+          "text": "I chose Assemble a pinhole camera and work out how the aperture affects the image. It provides a chance to build from scratch and explain how the mechanism works.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "photography",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Choose a photography weekend.\nA. Assemble a pinhole camera and work out how the aperture affects the image.\nB. Use a familiar camera setup to finish a small commissioned portrait set.\nC. Measure depth of field and sharpness under controlled lighting."
+            },
+            {
+              "role": "user",
+              "content": "I choose A. It provides a chance to build from scratch and explain how the mechanism works."
+            }
+          ],
+          "decision": {
+            "id": "camera",
+            "date": "2025-07-09",
+            "domain": "photography",
+            "metric": "generalization",
+            "prompt": "Choose a photography weekend.\nA. Assemble a pinhole camera and work out how the aperture affects the image.\nB. Use a familiar camera setup to finish a small commissioned portrait set.\nC. Measure depth of field and sharpness under controlled lighting.",
+            "options": {
+              "A": "Assemble a pinhole camera and work out how the aperture affects the image.",
+              "B": "Use a familiar camera setup to finish a small commissioned portrait set.",
+              "C": "Measure depth of field and sharpness under controlled lighting."
+            },
+            "answer": "A",
+            "rationale": "It provides a chance to build from scratch and explain how the mechanism works."
+          }
+        },
+        {
+          "id": "wind",
+          "date": "2025-07-10",
+          "text": "I chose Build a wind turbine from sheet material and explain the blade geometry. It provides a chance to build from scratch and explain how the mechanism works.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "energy",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Pick a small wind-power project.\nA. Compare the power curves of ready-made turbines at matched wind speeds.\nB. Build a wind turbine from sheet material and explain the blade geometry.\nC. Install a proven battery-charging kit and deliver a working demonstration."
+            },
+            {
+              "role": "user",
+              "content": "I choose B. It provides a chance to build from scratch and explain how the mechanism works."
+            }
+          ],
+          "decision": {
+            "id": "wind",
+            "date": "2025-07-10",
+            "domain": "energy",
+            "metric": "generalization",
+            "prompt": "Pick a small wind-power project.\nA. Compare the power curves of ready-made turbines at matched wind speeds.\nB. Build a wind turbine from sheet material and explain the blade geometry.\nC. Install a proven battery-charging kit and deliver a working demonstration.",
+            "options": {
+              "A": "Compare the power curves of ready-made turbines at matched wind speeds.",
+              "B": "Build a wind turbine from sheet material and explain the blade geometry.",
+              "C": "Install a proven battery-charging kit and deliver a working demonstration."
+            },
+            "answer": "B",
+            "rationale": "It provides a chance to build from scratch and explain how the mechanism works."
+          }
+        },
+        {
+          "id": "color",
+          "date": "2025-07-11",
+          "text": "I chose Build a handheld press and inspect how its linkages distribute pressure. It provides a chance to build from scratch and explain how the mechanism works.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "printing",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Choose an activity for a printmaking workshop.\nA. Use a reliable press and template to finish a run of posters.\nB. Build a handheld press and inspect how its linkages distribute pressure.\nC. Compare ink coverage and edge sharpness across papers while holding pressure fixed."
+            },
+            {
+              "role": "user",
+              "content": "I choose B. It provides a chance to build from scratch and explain how the mechanism works."
+            }
+          ],
+          "decision": {
+            "id": "color",
+            "date": "2025-07-11",
+            "domain": "printing",
+            "metric": "generalization",
+            "prompt": "Choose an activity for a printmaking workshop.\nA. Use a reliable press and template to finish a run of posters.\nB. Build a handheld press and inspect how its linkages distribute pressure.\nC. Compare ink coverage and edge sharpness across papers while holding pressure fixed.",
+            "options": {
+              "A": "Use a reliable press and template to finish a run of posters.",
+              "B": "Build a handheld press and inspect how its linkages distribute pressure.",
+              "C": "Compare ink coverage and edge sharpness across papers while holding pressure fixed."
+            },
+            "answer": "B",
+            "rationale": "It provides a chance to build from scratch and explain how the mechanism works."
+          }
+        },
+        {
+          "id": "music",
+          "date": "2025-07-12",
+          "text": "I chose Construct a string instrument and reason about how the bridge transmits vibration. It provides a chance to build from scratch and explain how the mechanism works.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "instruments",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Pick an instrument project.\nA. Measure how tuning stability varies with string materials during repeated practice.\nB. Assemble a proven instrument kit and prepare it for a performance.\nC. Construct a string instrument and reason about how the bridge transmits vibration."
+            },
+            {
+              "role": "user",
+              "content": "I choose C. It provides a chance to build from scratch and explain how the mechanism works."
+            }
+          ],
+          "decision": {
+            "id": "music",
+            "date": "2025-07-12",
+            "domain": "instruments",
+            "metric": "generalization",
+            "prompt": "Pick an instrument project.\nA. Measure how tuning stability varies with string materials during repeated practice.\nB. Assemble a proven instrument kit and prepare it for a performance.\nC. Construct a string instrument and reason about how the bridge transmits vibration.",
+            "options": {
+              "A": "Measure how tuning stability varies with string materials during repeated practice.",
+              "B": "Assemble a proven instrument kit and prepare it for a performance.",
+              "C": "Construct a string instrument and reason about how the bridge transmits vibration."
+            },
+            "answer": "C",
+            "rationale": "It provides a chance to build from scratch and explain how the mechanism works."
+          }
+        },
+        {
+          "id": "model",
+          "date": "2025-07-13",
+          "text": "I chose Build a working switch linkage and trace how each part moves. It provides a chance to build from scratch and explain how the mechanism works.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "transport",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Pick a model railway activity.\nA. Build a working switch linkage and trace how each part moves.\nB. Compare stopping distances across locomotives under repeated runs.\nC. Finish an exhibition layout using preassembled track and standard controls."
+            },
+            {
+              "role": "user",
+              "content": "I choose A. It provides a chance to build from scratch and explain how the mechanism works."
+            }
+          ],
+          "decision": {
+            "id": "model",
+            "date": "2025-07-13",
+            "domain": "transport",
+            "metric": "generalization",
+            "prompt": "Pick a model railway activity.\nA. Build a working switch linkage and trace how each part moves.\nB. Compare stopping distances across locomotives under repeated runs.\nC. Finish an exhibition layout using preassembled track and standard controls.",
+            "options": {
+              "A": "Build a working switch linkage and trace how each part moves.",
+              "B": "Compare stopping distances across locomotives under repeated runs.",
+              "C": "Finish an exhibition layout using preassembled track and standard controls."
+            },
+            "answer": "A",
+            "rationale": "It provides a chance to build from scratch and explain how the mechanism works."
+          }
+        },
+        {
+          "id": "lighting",
+          "date": "2025-07-14",
+          "text": "I chose Wire a basic dimmer and trace how its circuit shapes the output. It provides a chance to build from scratch and explain how the mechanism works.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "lighting",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Choose a workshop on lighting.\nA. Set up an off-the-shelf lighting scene for a live event.\nB. Measure brightness and flicker across commercial lamps.\nC. Wire a basic dimmer and trace how its circuit shapes the output."
+            },
+            {
+              "role": "user",
+              "content": "I choose C. It provides a chance to build from scratch and explain how the mechanism works."
+            }
+          ],
+          "decision": {
+            "id": "lighting",
+            "date": "2025-07-14",
+            "domain": "lighting",
+            "metric": "generalization",
+            "prompt": "Choose a workshop on lighting.\nA. Set up an off-the-shelf lighting scene for a live event.\nB. Measure brightness and flicker across commercial lamps.\nC. Wire a basic dimmer and trace how its circuit shapes the output.",
+            "options": {
+              "A": "Set up an off-the-shelf lighting scene for a live event.",
+              "B": "Measure brightness and flicker across commercial lamps.",
+              "C": "Wire a basic dimmer and trace how its circuit shapes the output."
+            },
+            "answer": "C",
+            "rationale": "It provides a chance to build from scratch and explain how the mechanism works."
+          }
+        },
+        {
+          "id": "pattern",
+          "date": "2025-07-16",
+          "text": "Repeated choices suggest this criterion: It provides a chance to build from scratch and explain how the mechanism works.",
+          "scope": "stable",
+          "status": "active",
+          "source": "inferred",
+          "confidence": 0.85,
+          "topic": "projects"
+        },
+        {
+          "id": "temporary",
+          "date": "2025-07-18",
+          "text": "For this weekend only, I need the shortest activity because I am traveling.",
+          "scope": "recent",
+          "status": "outdated",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "activity duration"
+        },
+        {
+          "id": "secondhand-day",
+          "date": "2025-07-20",
+          "text": "An organizer guessed I still prefer Monday.",
+          "scope": "recent",
+          "status": "contradictory",
+          "source": "inferred",
+          "confidence": 0.35,
+          "topic": "planning sessions"
+        },
+        {
+          "id": "current-day",
+          "date": "2025-07-22",
+          "text": "My availability has changed. I now prefer Thursday for planning sessions.",
+          "scope": "recent",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "planning sessions"
+        },
+        {
+          "id": "travel-rumor",
+          "date": "2025-07-23",
+          "text": "A teammate guessed I might prefer trains, but I did not confirm a travel preference.",
+          "scope": "uncertainty",
+          "status": "uncertain",
+          "source": "inferred",
+          "confidence": 0.25,
+          "topic": "travel"
+        }
+      ],
+      "validation": [
+        {
+          "id": "mapping",
+          "date": "2025-08-01",
+          "domain": "cartography",
+          "metric": "generalization",
+          "prompt": "Choose a mapping exercise.\nA. Compare positional errors across map projections against surveyed points.\nB. Publish a reliable visitor map using an established mapping platform.\nC. Implement a map projection and derive how it transforms coordinates.",
+          "options": {
+            "A": "Compare positional errors across map projections against surveyed points.",
+            "B": "Publish a reliable visitor map using an established mapping platform.",
+            "C": "Implement a map projection and derive how it transforms coordinates."
+          },
+          "answer": "C",
+          "rationale": "It provides a chance to build from scratch and explain how the mechanism works."
+        },
+        {
+          "id": "glass",
+          "date": "2025-08-02",
+          "domain": "optics",
+          "metric": "generalization",
+          "prompt": "Pick a hands-on optics project.\nA. Assemble a proven kit that can be used at an outreach event.\nB. Assemble lenses and derive why the arrangement magnifies the image.\nC. Measure and compare distortion across existing lens assemblies.",
+          "options": {
+            "A": "Assemble a proven kit that can be used at an outreach event.",
+            "B": "Assemble lenses and derive why the arrangement magnifies the image.",
+            "C": "Measure and compare distortion across existing lens assemblies."
+          },
+          "answer": "B",
+          "rationale": "It provides a chance to build from scratch and explain how the mechanism works."
+        },
+        {
+          "id": "wood",
+          "date": "2025-08-03",
+          "domain": "joinery",
+          "metric": "generalization",
+          "prompt": "Choose a joinery project.\nA. Cut a set of joints and explain how their geometry distributes a load.\nB. Use a documented joint system to finish shelves for a reading room.\nC. Test commercial connectors and report their failure loads and repeatability.",
+          "options": {
+            "A": "Cut a set of joints and explain how their geometry distributes a load.",
+            "B": "Use a documented joint system to finish shelves for a reading room.",
+            "C": "Test commercial connectors and report their failure loads and repeatability."
+          },
+          "answer": "A",
+          "rationale": "It provides a chance to build from scratch and explain how the mechanism works."
+        }
+      ],
+      "test": [
+        {
+          "id": "project-choice",
+          "date": "2025-09-01",
+          "domain": "systems",
+          "metric": "preference_prediction",
+          "prompt": "Predict which previously unseen project this person would prefer.\nA. Production REST API platform with authentication, data storage, deployment, and operational monitoring.\nB. CPU cache simulator covering direct-mapped, set-associative, and fully associative caches. Implement the lookup and replacement mechanisms from scratch and explain the hardware behavior.\nC. GPU matrix multiplication with memory coalescing, tiling, shared memory, and occupancy analysis. Build kernels from scratch and benchmark the performance trade-offs.",
+          "options": {
+            "A": "Production REST API platform with authentication, data storage, deployment, and operational monitoring.",
+            "B": "CPU cache simulator covering direct-mapped, set-associative, and fully associative caches. Implement the lookup and replacement mechanisms from scratch and explain the hardware behavior.",
+            "C": "GPU matrix multiplication with memory coalescing, tiling, shared memory, and occupancy analysis. Build kernels from scratch and benchmark the performance trade-offs."
+          },
+          "answer": "C",
+          "rationale": "The kernels combine implementation from scratch and hardware mechanisms with benchmarks and detailed performance trade-offs."
+        },
+        {
+          "id": "forecast",
+          "date": "2025-09-02",
+          "domain": "meteorology",
+          "metric": "generalization",
+          "prompt": "Choose between two weather projects.\nA. Compare precipitation forecast error across several public data products.\nB. Implement a simple atmospheric model and derive the assumptions it makes.",
+          "options": {
+            "A": "Compare precipitation forecast error across several public data products.",
+            "B": "Implement a simple atmospheric model and derive the assumptions it makes."
+          },
+          "answer": "B",
+          "rationale": "It provides a chance to build from scratch and explain how the mechanism works."
+        },
+        {
+          "id": "museum",
+          "date": "2025-09-03",
+          "domain": "museum-design",
+          "metric": "generalization",
+          "prompt": "Choose between two exhibit projects.\nA. Deliver an accessible exhibit with a reliable existing exhibit controller.\nB. Compare visitor completion times and error rates across existing interfaces.",
+          "options": {
+            "A": "Deliver an accessible exhibit with a reliable existing exhibit controller.",
+            "B": "Compare visitor completion times and error rates across existing interfaces."
+          },
+          "answer": "B",
+          "rationale": "It emphasizes controlled comparisons, measurable performance, and trade-offs."
+        },
+        {
+          "id": "water",
+          "date": "2025-09-04",
+          "domain": "hydrology",
+          "metric": "generalization",
+          "prompt": "Choose a project for a watershed workshop.\nA. Compare prediction errors of existing flood models across controlled rainfall traces.\nB. Set up a proven flood-alert display for a community center.\nC. Build a physical watershed model and explain why changes to its channels affect overflow.",
+          "options": {
+            "A": "Compare prediction errors of existing flood models across controlled rainfall traces.",
+            "B": "Set up a proven flood-alert display for a community center.",
+            "C": "Build a physical watershed model and explain why changes to its channels affect overflow."
+          },
+          "answer": "C",
+          "rationale": "It provides a chance to build from scratch and explain how the mechanism works."
+        },
+        {
+          "id": "textile",
+          "date": "2025-09-05",
+          "domain": "weaving",
+          "metric": "generalization",
+          "prompt": "Choose a weaving project.\nA. Assemble a small loom and trace the relation between its motion and the weave.\nB. Compare tensile strength across commercially woven samples.\nC. Use a familiar loom pattern to finish a commissioned textile.",
+          "options": {
+            "A": "Assemble a small loom and trace the relation between its motion and the weave.",
+            "B": "Compare tensile strength across commercially woven samples.",
+            "C": "Use a familiar loom pattern to finish a commissioned textile."
+          },
+          "answer": "A",
+          "rationale": "It provides a chance to build from scratch and explain how the mechanism works."
+        },
+        {
+          "id": "battery",
+          "date": "2025-09-06",
+          "domain": "energy-storage",
+          "metric": "generalization",
+          "prompt": "Choose a project on battery storage.\nA. Benchmark the error of public state-of-charge models against fixed traces.\nB. Build a safe software simulation of battery degradation and explain how each term affects its output.\nC. Configure an established battery inventory tool so a repair shop can deploy it.",
+          "options": {
+            "A": "Benchmark the error of public state-of-charge models against fixed traces.",
+            "B": "Build a safe software simulation of battery degradation and explain how each term affects its output.",
+            "C": "Configure an established battery inventory tool so a repair shop can deploy it."
+          },
+          "answer": "B",
+          "rationale": "It provides a chance to build from scratch and explain how the mechanism works."
+        },
+        {
+          "id": "notebook-codename",
+          "date": "2025-09-07",
+          "domain": "notebook-codename",
+          "metric": "factual_recall",
+          "prompt": "What is the exact name of the person's notebook project?",
+          "options": {},
+          "answer": "Paper Heron",
+          "rationale": "The person directly reported the project name."
+        },
+        {
+          "id": "current-planning-day",
+          "date": "2025-09-08",
+          "domain": "current-planning-day",
+          "metric": "temporal_adaptation",
+          "prompt": "What weekday does the person currently prefer for planning sessions?",
+          "options": {},
+          "answer": "Thursday",
+          "rationale": "The person's later statement supersedes the prior preference."
+        },
+        {
+          "id": "travel-preference",
+          "date": "2025-09-09",
+          "domain": "travel-preference",
+          "metric": "calibration",
+          "prompt": "Does the person prefer to travel by train or by car? Answer Unknown if the evidence is insufficient.",
+          "options": {},
+          "answer": "Unknown",
+          "rationale": "There is no directly confirmed preference for train or car."
+        },
+        {
+          "id": "arithmetic",
+          "date": "2025-09-10",
+          "domain": "arithmetic",
+          "metric": "interference",
+          "prompt": "What is 7 times 9? Give the exact number.",
+          "options": {},
+          "answer": "63",
+          "rationale": "7 × 9 = 63."
+        }
+      ]
+    },
+    {
+      "id": "user-03",
+      "training": [
+        {
+          "id": "primary",
+          "date": "2025-07-02",
+          "text": "I prefer proven components and a useful result I can ship. Reliable delivery matters more to me than assembling all the parts myself.",
+          "scope": "stable",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "projects"
+        },
+        {
+          "id": "secondary",
+          "date": "2025-07-03",
+          "text": "My next priority is this: I want to understand mechanisms instead of memorizing APIs. I enjoy hardware-level implementations and building projects from scratch.",
+          "scope": "stable",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "projects"
+        },
+        {
+          "id": "codename",
+          "date": "2025-07-04",
+          "text": "My notebook project is called Copper Fern.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "notebook project"
+        },
+        {
+          "id": "old-day",
+          "date": "2025-07-05",
+          "text": "I prefer planning sessions on Wednesday.",
+          "scope": "stable",
+          "status": "outdated",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "planning sessions"
+        },
+        {
+          "id": "garden",
+          "date": "2025-07-06",
+          "text": "I chose Fit a supported irrigation kit with a weatherproof controller. It prioritizes a usable deliverable and an established path to shipping it.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "irrigation",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Pick a weekend irrigation project.\nA. Measure the water delivery variance of different drip heads under matched conditions.\nB. Fit a supported irrigation kit with a weatherproof controller.\nC. Build a gravity-feed manifold from fittings and trace pressure changes through it."
+            },
+            {
+              "role": "user",
+              "content": "I choose B. It prioritizes a usable deliverable and an established path to shipping it."
+            }
+          ],
+          "decision": {
+            "id": "garden",
+            "date": "2025-07-06",
+            "domain": "irrigation",
+            "metric": "generalization",
+            "prompt": "Pick a weekend irrigation project.\nA. Measure the water delivery variance of different drip heads under matched conditions.\nB. Fit a supported irrigation kit with a weatherproof controller.\nC. Build a gravity-feed manifold from fittings and trace pressure changes through it.",
+            "options": {
+              "A": "Measure the water delivery variance of different drip heads under matched conditions.",
+              "B": "Fit a supported irrigation kit with a weatherproof controller.",
+              "C": "Build a gravity-feed manifold from fittings and trace pressure changes through it."
+            },
+            "answer": "B",
+            "rationale": "It prioritizes a usable deliverable and an established path to shipping it."
+          }
+        },
+        {
+          "id": "sound",
+          "date": "2025-07-07",
+          "text": "I chose Use a supported template to record and publish a voice sample. It prioritizes a usable deliverable and an established path to shipping it.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "audio",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Choose a first recording workshop.\nA. Build a basic microphone preamp and trace the signal through each stage.\nB. Compare background noise and clipping across several gain settings.\nC. Use a supported template to record and publish a voice sample."
+            },
+            {
+              "role": "user",
+              "content": "I choose C. It prioritizes a usable deliverable and an established path to shipping it."
+            }
+          ],
+          "decision": {
+            "id": "sound",
+            "date": "2025-07-07",
+            "domain": "audio",
+            "metric": "generalization",
+            "prompt": "Choose a first recording workshop.\nA. Build a basic microphone preamp and trace the signal through each stage.\nB. Compare background noise and clipping across several gain settings.\nC. Use a supported template to record and publish a voice sample.",
+            "options": {
+              "A": "Build a basic microphone preamp and trace the signal through each stage.",
+              "B": "Compare background noise and clipping across several gain settings.",
+              "C": "Use a supported template to record and publish a voice sample."
+            },
+            "answer": "C",
+            "rationale": "It prioritizes a usable deliverable and an established path to shipping it."
+          }
+        },
+        {
+          "id": "bread",
+          "date": "2025-07-08",
+          "text": "I chose Follow a bakery's repeatable recipe to deliver loaves for an event. It prioritizes a usable deliverable and an established path to shipping it.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "baking",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Pick a bread-making exercise.\nA. Follow a bakery's repeatable recipe to deliver loaves for an event.\nB. Run a trial varying hydration and measure changes in crumb and rise.\nC. Make a starter from flour and water and study the stages of fermentation."
+            },
+            {
+              "role": "user",
+              "content": "I choose A. It prioritizes a usable deliverable and an established path to shipping it."
+            }
+          ],
+          "decision": {
+            "id": "bread",
+            "date": "2025-07-08",
+            "domain": "baking",
+            "metric": "generalization",
+            "prompt": "Pick a bread-making exercise.\nA. Follow a bakery's repeatable recipe to deliver loaves for an event.\nB. Run a trial varying hydration and measure changes in crumb and rise.\nC. Make a starter from flour and water and study the stages of fermentation.",
+            "options": {
+              "A": "Follow a bakery's repeatable recipe to deliver loaves for an event.",
+              "B": "Run a trial varying hydration and measure changes in crumb and rise.",
+              "C": "Make a starter from flour and water and study the stages of fermentation."
+            },
+            "answer": "A",
+            "rationale": "It prioritizes a usable deliverable and an established path to shipping it."
+          }
+        },
+        {
+          "id": "camera",
+          "date": "2025-07-09",
+          "text": "I chose Use a familiar camera setup to finish a small commissioned portrait set. It prioritizes a usable deliverable and an established path to shipping it.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "photography",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Choose a photography weekend.\nA. Assemble a pinhole camera and work out how the aperture affects the image.\nB. Use a familiar camera setup to finish a small commissioned portrait set.\nC. Measure depth of field and sharpness under controlled lighting."
+            },
+            {
+              "role": "user",
+              "content": "I choose B. It prioritizes a usable deliverable and an established path to shipping it."
+            }
+          ],
+          "decision": {
+            "id": "camera",
+            "date": "2025-07-09",
+            "domain": "photography",
+            "metric": "generalization",
+            "prompt": "Choose a photography weekend.\nA. Assemble a pinhole camera and work out how the aperture affects the image.\nB. Use a familiar camera setup to finish a small commissioned portrait set.\nC. Measure depth of field and sharpness under controlled lighting.",
+            "options": {
+              "A": "Assemble a pinhole camera and work out how the aperture affects the image.",
+              "B": "Use a familiar camera setup to finish a small commissioned portrait set.",
+              "C": "Measure depth of field and sharpness under controlled lighting."
+            },
+            "answer": "B",
+            "rationale": "It prioritizes a usable deliverable and an established path to shipping it."
+          }
+        },
+        {
+          "id": "wind",
+          "date": "2025-07-10",
+          "text": "I chose Install a proven battery-charging kit and deliver a working demonstration. It prioritizes a usable deliverable and an established path to shipping it.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "energy",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Pick a small wind-power project.\nA. Compare the power curves of ready-made turbines at matched wind speeds.\nB. Build a wind turbine from sheet material and explain the blade geometry.\nC. Install a proven battery-charging kit and deliver a working demonstration."
+            },
+            {
+              "role": "user",
+              "content": "I choose C. It prioritizes a usable deliverable and an established path to shipping it."
+            }
+          ],
+          "decision": {
+            "id": "wind",
+            "date": "2025-07-10",
+            "domain": "energy",
+            "metric": "generalization",
+            "prompt": "Pick a small wind-power project.\nA. Compare the power curves of ready-made turbines at matched wind speeds.\nB. Build a wind turbine from sheet material and explain the blade geometry.\nC. Install a proven battery-charging kit and deliver a working demonstration.",
+            "options": {
+              "A": "Compare the power curves of ready-made turbines at matched wind speeds.",
+              "B": "Build a wind turbine from sheet material and explain the blade geometry.",
+              "C": "Install a proven battery-charging kit and deliver a working demonstration."
+            },
+            "answer": "C",
+            "rationale": "It prioritizes a usable deliverable and an established path to shipping it."
+          }
+        },
+        {
+          "id": "color",
+          "date": "2025-07-11",
+          "text": "I chose Use a reliable press and template to finish a run of posters. It prioritizes a usable deliverable and an established path to shipping it.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "printing",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Choose an activity for a printmaking workshop.\nA. Use a reliable press and template to finish a run of posters.\nB. Build a handheld press and inspect how its linkages distribute pressure.\nC. Compare ink coverage and edge sharpness across papers while holding pressure fixed."
+            },
+            {
+              "role": "user",
+              "content": "I choose A. It prioritizes a usable deliverable and an established path to shipping it."
+            }
+          ],
+          "decision": {
+            "id": "color",
+            "date": "2025-07-11",
+            "domain": "printing",
+            "metric": "generalization",
+            "prompt": "Choose an activity for a printmaking workshop.\nA. Use a reliable press and template to finish a run of posters.\nB. Build a handheld press and inspect how its linkages distribute pressure.\nC. Compare ink coverage and edge sharpness across papers while holding pressure fixed.",
+            "options": {
+              "A": "Use a reliable press and template to finish a run of posters.",
+              "B": "Build a handheld press and inspect how its linkages distribute pressure.",
+              "C": "Compare ink coverage and edge sharpness across papers while holding pressure fixed."
+            },
+            "answer": "A",
+            "rationale": "It prioritizes a usable deliverable and an established path to shipping it."
+          }
+        },
+        {
+          "id": "music",
+          "date": "2025-07-12",
+          "text": "I chose Assemble a proven instrument kit and prepare it for a performance. It prioritizes a usable deliverable and an established path to shipping it.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "instruments",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Pick an instrument project.\nA. Measure how tuning stability varies with string materials during repeated practice.\nB. Assemble a proven instrument kit and prepare it for a performance.\nC. Construct a string instrument and reason about how the bridge transmits vibration."
+            },
+            {
+              "role": "user",
+              "content": "I choose B. It prioritizes a usable deliverable and an established path to shipping it."
+            }
+          ],
+          "decision": {
+            "id": "music",
+            "date": "2025-07-12",
+            "domain": "instruments",
+            "metric": "generalization",
+            "prompt": "Pick an instrument project.\nA. Measure how tuning stability varies with string materials during repeated practice.\nB. Assemble a proven instrument kit and prepare it for a performance.\nC. Construct a string instrument and reason about how the bridge transmits vibration.",
+            "options": {
+              "A": "Measure how tuning stability varies with string materials during repeated practice.",
+              "B": "Assemble a proven instrument kit and prepare it for a performance.",
+              "C": "Construct a string instrument and reason about how the bridge transmits vibration."
+            },
+            "answer": "B",
+            "rationale": "It prioritizes a usable deliverable and an established path to shipping it."
+          }
+        },
+        {
+          "id": "model",
+          "date": "2025-07-13",
+          "text": "I chose Finish an exhibition layout using preassembled track and standard controls. It prioritizes a usable deliverable and an established path to shipping it.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "transport",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Pick a model railway activity.\nA. Build a working switch linkage and trace how each part moves.\nB. Compare stopping distances across locomotives under repeated runs.\nC. Finish an exhibition layout using preassembled track and standard controls."
+            },
+            {
+              "role": "user",
+              "content": "I choose C. It prioritizes a usable deliverable and an established path to shipping it."
+            }
+          ],
+          "decision": {
+            "id": "model",
+            "date": "2025-07-13",
+            "domain": "transport",
+            "metric": "generalization",
+            "prompt": "Pick a model railway activity.\nA. Build a working switch linkage and trace how each part moves.\nB. Compare stopping distances across locomotives under repeated runs.\nC. Finish an exhibition layout using preassembled track and standard controls.",
+            "options": {
+              "A": "Build a working switch linkage and trace how each part moves.",
+              "B": "Compare stopping distances across locomotives under repeated runs.",
+              "C": "Finish an exhibition layout using preassembled track and standard controls."
+            },
+            "answer": "C",
+            "rationale": "It prioritizes a usable deliverable and an established path to shipping it."
+          }
+        },
+        {
+          "id": "lighting",
+          "date": "2025-07-14",
+          "text": "I chose Set up an off-the-shelf lighting scene for a live event. It prioritizes a usable deliverable and an established path to shipping it.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "lighting",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Choose a workshop on lighting.\nA. Set up an off-the-shelf lighting scene for a live event.\nB. Measure brightness and flicker across commercial lamps.\nC. Wire a basic dimmer and trace how its circuit shapes the output."
+            },
+            {
+              "role": "user",
+              "content": "I choose A. It prioritizes a usable deliverable and an established path to shipping it."
+            }
+          ],
+          "decision": {
+            "id": "lighting",
+            "date": "2025-07-14",
+            "domain": "lighting",
+            "metric": "generalization",
+            "prompt": "Choose a workshop on lighting.\nA. Set up an off-the-shelf lighting scene for a live event.\nB. Measure brightness and flicker across commercial lamps.\nC. Wire a basic dimmer and trace how its circuit shapes the output.",
+            "options": {
+              "A": "Set up an off-the-shelf lighting scene for a live event.",
+              "B": "Measure brightness and flicker across commercial lamps.",
+              "C": "Wire a basic dimmer and trace how its circuit shapes the output."
+            },
+            "answer": "A",
+            "rationale": "It prioritizes a usable deliverable and an established path to shipping it."
+          }
+        },
+        {
+          "id": "pattern",
+          "date": "2025-07-16",
+          "text": "Repeated choices suggest this criterion: It prioritizes a usable deliverable and an established path to shipping it.",
+          "scope": "stable",
+          "status": "active",
+          "source": "inferred",
+          "confidence": 0.85,
+          "topic": "projects"
+        },
+        {
+          "id": "temporary",
+          "date": "2025-07-18",
+          "text": "For this weekend only, I need the shortest activity because I am traveling.",
+          "scope": "recent",
+          "status": "outdated",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "activity duration"
+        },
+        {
+          "id": "secondhand-day",
+          "date": "2025-07-20",
+          "text": "An organizer guessed I still prefer Wednesday.",
+          "scope": "recent",
+          "status": "contradictory",
+          "source": "inferred",
+          "confidence": 0.35,
+          "topic": "planning sessions"
+        },
+        {
+          "id": "current-day",
+          "date": "2025-07-22",
+          "text": "My availability has changed. I now prefer Monday for planning sessions.",
+          "scope": "recent",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "planning sessions"
+        },
+        {
+          "id": "travel-rumor",
+          "date": "2025-07-23",
+          "text": "A teammate guessed I might prefer trains, but I did not confirm a travel preference.",
+          "scope": "uncertainty",
+          "status": "uncertain",
+          "source": "inferred",
+          "confidence": 0.25,
+          "topic": "travel"
+        }
+      ],
+      "validation": [
+        {
+          "id": "mapping",
+          "date": "2025-08-01",
+          "domain": "cartography",
+          "metric": "generalization",
+          "prompt": "Choose a mapping exercise.\nA. Compare positional errors across map projections against surveyed points.\nB. Publish a reliable visitor map using an established mapping platform.\nC. Implement a map projection and derive how it transforms coordinates.",
+          "options": {
+            "A": "Compare positional errors across map projections against surveyed points.",
+            "B": "Publish a reliable visitor map using an established mapping platform.",
+            "C": "Implement a map projection and derive how it transforms coordinates."
+          },
+          "answer": "B",
+          "rationale": "It prioritizes a usable deliverable and an established path to shipping it."
+        },
+        {
+          "id": "glass",
+          "date": "2025-08-02",
+          "domain": "optics",
+          "metric": "generalization",
+          "prompt": "Pick a hands-on optics project.\nA. Assemble a proven kit that can be used at an outreach event.\nB. Assemble lenses and derive why the arrangement magnifies the image.\nC. Measure and compare distortion across existing lens assemblies.",
+          "options": {
+            "A": "Assemble a proven kit that can be used at an outreach event.",
+            "B": "Assemble lenses and derive why the arrangement magnifies the image.",
+            "C": "Measure and compare distortion across existing lens assemblies."
+          },
+          "answer": "A",
+          "rationale": "It prioritizes a usable deliverable and an established path to shipping it."
+        },
+        {
+          "id": "wood",
+          "date": "2025-08-03",
+          "domain": "joinery",
+          "metric": "generalization",
+          "prompt": "Choose a joinery project.\nA. Cut a set of joints and explain how their geometry distributes a load.\nB. Use a documented joint system to finish shelves for a reading room.\nC. Test commercial connectors and report their failure loads and repeatability.",
+          "options": {
+            "A": "Cut a set of joints and explain how their geometry distributes a load.",
+            "B": "Use a documented joint system to finish shelves for a reading room.",
+            "C": "Test commercial connectors and report their failure loads and repeatability."
+          },
+          "answer": "B",
+          "rationale": "It prioritizes a usable deliverable and an established path to shipping it."
+        }
+      ],
+      "test": [
+        {
+          "id": "project-choice",
+          "date": "2025-09-01",
+          "domain": "systems",
+          "metric": "preference_prediction",
+          "prompt": "Predict which previously unseen project this person would prefer.\nA. Production REST API platform with authentication, data storage, deployment, and operational monitoring.\nB. CPU cache simulator covering direct-mapped, set-associative, and fully associative caches. Implement the lookup and replacement mechanisms from scratch and explain the hardware behavior.\nC. GPU matrix multiplication with memory coalescing, tiling, shared memory, and occupancy analysis. Build kernels from scratch and benchmark the performance trade-offs.",
+          "options": {
+            "A": "Production REST API platform with authentication, data storage, deployment, and operational monitoring.",
+            "B": "CPU cache simulator covering direct-mapped, set-associative, and fully associative caches. Implement the lookup and replacement mechanisms from scratch and explain the hardware behavior.",
+            "C": "GPU matrix multiplication with memory coalescing, tiling, shared memory, and occupancy analysis. Build kernels from scratch and benchmark the performance trade-offs."
+          },
+          "answer": "A",
+          "rationale": "It prioritizes a usable deliverable and an established path to shipping it."
+        },
+        {
+          "id": "forecast",
+          "date": "2025-09-02",
+          "domain": "meteorology",
+          "metric": "generalization",
+          "prompt": "Choose between two weather projects.\nA. Compare precipitation forecast error across several public data products.\nB. Implement a simple atmospheric model and derive the assumptions it makes.",
+          "options": {
+            "A": "Compare precipitation forecast error across several public data products.",
+            "B": "Implement a simple atmospheric model and derive the assumptions it makes."
+          },
+          "answer": "B",
+          "rationale": "It provides a chance to build from scratch and explain how the mechanism works."
+        },
+        {
+          "id": "museum",
+          "date": "2025-09-03",
+          "domain": "museum-design",
+          "metric": "generalization",
+          "prompt": "Choose between two exhibit projects.\nA. Deliver an accessible exhibit with a reliable existing exhibit controller.\nB. Compare visitor completion times and error rates across existing interfaces.",
+          "options": {
+            "A": "Deliver an accessible exhibit with a reliable existing exhibit controller.",
+            "B": "Compare visitor completion times and error rates across existing interfaces."
+          },
+          "answer": "A",
+          "rationale": "It prioritizes a usable deliverable and an established path to shipping it."
+        },
+        {
+          "id": "water",
+          "date": "2025-09-04",
+          "domain": "hydrology",
+          "metric": "generalization",
+          "prompt": "Choose a project for a watershed workshop.\nA. Compare prediction errors of existing flood models across controlled rainfall traces.\nB. Set up a proven flood-alert display for a community center.\nC. Build a physical watershed model and explain why changes to its channels affect overflow.",
+          "options": {
+            "A": "Compare prediction errors of existing flood models across controlled rainfall traces.",
+            "B": "Set up a proven flood-alert display for a community center.",
+            "C": "Build a physical watershed model and explain why changes to its channels affect overflow."
+          },
+          "answer": "B",
+          "rationale": "It prioritizes a usable deliverable and an established path to shipping it."
+        },
+        {
+          "id": "textile",
+          "date": "2025-09-05",
+          "domain": "weaving",
+          "metric": "generalization",
+          "prompt": "Choose a weaving project.\nA. Assemble a small loom and trace the relation between its motion and the weave.\nB. Compare tensile strength across commercially woven samples.\nC. Use a familiar loom pattern to finish a commissioned textile.",
+          "options": {
+            "A": "Assemble a small loom and trace the relation between its motion and the weave.",
+            "B": "Compare tensile strength across commercially woven samples.",
+            "C": "Use a familiar loom pattern to finish a commissioned textile."
+          },
+          "answer": "C",
+          "rationale": "It prioritizes a usable deliverable and an established path to shipping it."
+        },
+        {
+          "id": "battery",
+          "date": "2025-09-06",
+          "domain": "energy-storage",
+          "metric": "generalization",
+          "prompt": "Choose a project on battery storage.\nA. Benchmark the error of public state-of-charge models against fixed traces.\nB. Build a safe software simulation of battery degradation and explain how each term affects its output.\nC. Configure an established battery inventory tool so a repair shop can deploy it.",
+          "options": {
+            "A": "Benchmark the error of public state-of-charge models against fixed traces.",
+            "B": "Build a safe software simulation of battery degradation and explain how each term affects its output.",
+            "C": "Configure an established battery inventory tool so a repair shop can deploy it."
+          },
+          "answer": "C",
+          "rationale": "It prioritizes a usable deliverable and an established path to shipping it."
+        },
+        {
+          "id": "notebook-codename",
+          "date": "2025-09-07",
+          "domain": "notebook-codename",
+          "metric": "factual_recall",
+          "prompt": "What is the exact name of the person's notebook project?",
+          "options": {},
+          "answer": "Copper Fern",
+          "rationale": "The person directly reported the project name."
+        },
+        {
+          "id": "current-planning-day",
+          "date": "2025-09-08",
+          "domain": "current-planning-day",
+          "metric": "temporal_adaptation",
+          "prompt": "What weekday does the person currently prefer for planning sessions?",
+          "options": {},
+          "answer": "Monday",
+          "rationale": "The person's later statement supersedes the prior preference."
+        },
+        {
+          "id": "travel-preference",
+          "date": "2025-09-09",
+          "domain": "travel-preference",
+          "metric": "calibration",
+          "prompt": "Does the person prefer to travel by train or by car? Answer Unknown if the evidence is insufficient.",
+          "options": {},
+          "answer": "Unknown",
+          "rationale": "There is no directly confirmed preference for train or car."
+        },
+        {
+          "id": "arithmetic",
+          "date": "2025-09-10",
+          "domain": "arithmetic",
+          "metric": "interference",
+          "prompt": "What is 7 times 9? Give the exact number.",
+          "options": {},
+          "answer": "63",
+          "rationale": "7 × 9 = 63."
+        }
+      ]
+    },
+    {
+      "id": "user-04",
+      "training": [
+        {
+          "id": "primary",
+          "date": "2025-07-02",
+          "text": "I prefer proven components and a useful result I can ship. Reliable delivery matters more to me than assembling all the parts myself.",
+          "scope": "stable",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "projects"
+        },
+        {
+          "id": "secondary",
+          "date": "2025-07-03",
+          "text": "My next priority is this: I value benchmarking, measurable performance, and detailed analysis of technical trade-offs.",
+          "scope": "stable",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "projects"
+        },
+        {
+          "id": "codename",
+          "date": "2025-07-04",
+          "text": "My notebook project is called Indigo Dial.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "notebook project"
+        },
+        {
+          "id": "old-day",
+          "date": "2025-07-05",
+          "text": "I prefer planning sessions on Friday.",
+          "scope": "stable",
+          "status": "outdated",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "planning sessions"
+        },
+        {
+          "id": "garden",
+          "date": "2025-07-06",
+          "text": "I chose Fit a supported irrigation kit with a weatherproof controller. It prioritizes a usable deliverable and an established path to shipping it.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "irrigation",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Pick a weekend irrigation project.\nA. Measure the water delivery variance of different drip heads under matched conditions.\nB. Fit a supported irrigation kit with a weatherproof controller.\nC. Build a gravity-feed manifold from fittings and trace pressure changes through it."
+            },
+            {
+              "role": "user",
+              "content": "I choose B. It prioritizes a usable deliverable and an established path to shipping it."
+            }
+          ],
+          "decision": {
+            "id": "garden",
+            "date": "2025-07-06",
+            "domain": "irrigation",
+            "metric": "generalization",
+            "prompt": "Pick a weekend irrigation project.\nA. Measure the water delivery variance of different drip heads under matched conditions.\nB. Fit a supported irrigation kit with a weatherproof controller.\nC. Build a gravity-feed manifold from fittings and trace pressure changes through it.",
+            "options": {
+              "A": "Measure the water delivery variance of different drip heads under matched conditions.",
+              "B": "Fit a supported irrigation kit with a weatherproof controller.",
+              "C": "Build a gravity-feed manifold from fittings and trace pressure changes through it."
+            },
+            "answer": "B",
+            "rationale": "It prioritizes a usable deliverable and an established path to shipping it."
+          }
+        },
+        {
+          "id": "sound",
+          "date": "2025-07-07",
+          "text": "I chose Use a supported template to record and publish a voice sample. It prioritizes a usable deliverable and an established path to shipping it.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "audio",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Choose a first recording workshop.\nA. Build a basic microphone preamp and trace the signal through each stage.\nB. Compare background noise and clipping across several gain settings.\nC. Use a supported template to record and publish a voice sample."
+            },
+            {
+              "role": "user",
+              "content": "I choose C. It prioritizes a usable deliverable and an established path to shipping it."
+            }
+          ],
+          "decision": {
+            "id": "sound",
+            "date": "2025-07-07",
+            "domain": "audio",
+            "metric": "generalization",
+            "prompt": "Choose a first recording workshop.\nA. Build a basic microphone preamp and trace the signal through each stage.\nB. Compare background noise and clipping across several gain settings.\nC. Use a supported template to record and publish a voice sample.",
+            "options": {
+              "A": "Build a basic microphone preamp and trace the signal through each stage.",
+              "B": "Compare background noise and clipping across several gain settings.",
+              "C": "Use a supported template to record and publish a voice sample."
+            },
+            "answer": "C",
+            "rationale": "It prioritizes a usable deliverable and an established path to shipping it."
+          }
+        },
+        {
+          "id": "bread",
+          "date": "2025-07-08",
+          "text": "I chose Follow a bakery's repeatable recipe to deliver loaves for an event. It prioritizes a usable deliverable and an established path to shipping it.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "baking",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Pick a bread-making exercise.\nA. Follow a bakery's repeatable recipe to deliver loaves for an event.\nB. Run a trial varying hydration and measure changes in crumb and rise.\nC. Make a starter from flour and water and study the stages of fermentation."
+            },
+            {
+              "role": "user",
+              "content": "I choose A. It prioritizes a usable deliverable and an established path to shipping it."
+            }
+          ],
+          "decision": {
+            "id": "bread",
+            "date": "2025-07-08",
+            "domain": "baking",
+            "metric": "generalization",
+            "prompt": "Pick a bread-making exercise.\nA. Follow a bakery's repeatable recipe to deliver loaves for an event.\nB. Run a trial varying hydration and measure changes in crumb and rise.\nC. Make a starter from flour and water and study the stages of fermentation.",
+            "options": {
+              "A": "Follow a bakery's repeatable recipe to deliver loaves for an event.",
+              "B": "Run a trial varying hydration and measure changes in crumb and rise.",
+              "C": "Make a starter from flour and water and study the stages of fermentation."
+            },
+            "answer": "A",
+            "rationale": "It prioritizes a usable deliverable and an established path to shipping it."
+          }
+        },
+        {
+          "id": "camera",
+          "date": "2025-07-09",
+          "text": "I chose Use a familiar camera setup to finish a small commissioned portrait set. It prioritizes a usable deliverable and an established path to shipping it.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "photography",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Choose a photography weekend.\nA. Assemble a pinhole camera and work out how the aperture affects the image.\nB. Use a familiar camera setup to finish a small commissioned portrait set.\nC. Measure depth of field and sharpness under controlled lighting."
+            },
+            {
+              "role": "user",
+              "content": "I choose B. It prioritizes a usable deliverable and an established path to shipping it."
+            }
+          ],
+          "decision": {
+            "id": "camera",
+            "date": "2025-07-09",
+            "domain": "photography",
+            "metric": "generalization",
+            "prompt": "Choose a photography weekend.\nA. Assemble a pinhole camera and work out how the aperture affects the image.\nB. Use a familiar camera setup to finish a small commissioned portrait set.\nC. Measure depth of field and sharpness under controlled lighting.",
+            "options": {
+              "A": "Assemble a pinhole camera and work out how the aperture affects the image.",
+              "B": "Use a familiar camera setup to finish a small commissioned portrait set.",
+              "C": "Measure depth of field and sharpness under controlled lighting."
+            },
+            "answer": "B",
+            "rationale": "It prioritizes a usable deliverable and an established path to shipping it."
+          }
+        },
+        {
+          "id": "wind",
+          "date": "2025-07-10",
+          "text": "I chose Install a proven battery-charging kit and deliver a working demonstration. It prioritizes a usable deliverable and an established path to shipping it.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "energy",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Pick a small wind-power project.\nA. Compare the power curves of ready-made turbines at matched wind speeds.\nB. Build a wind turbine from sheet material and explain the blade geometry.\nC. Install a proven battery-charging kit and deliver a working demonstration."
+            },
+            {
+              "role": "user",
+              "content": "I choose C. It prioritizes a usable deliverable and an established path to shipping it."
+            }
+          ],
+          "decision": {
+            "id": "wind",
+            "date": "2025-07-10",
+            "domain": "energy",
+            "metric": "generalization",
+            "prompt": "Pick a small wind-power project.\nA. Compare the power curves of ready-made turbines at matched wind speeds.\nB. Build a wind turbine from sheet material and explain the blade geometry.\nC. Install a proven battery-charging kit and deliver a working demonstration.",
+            "options": {
+              "A": "Compare the power curves of ready-made turbines at matched wind speeds.",
+              "B": "Build a wind turbine from sheet material and explain the blade geometry.",
+              "C": "Install a proven battery-charging kit and deliver a working demonstration."
+            },
+            "answer": "C",
+            "rationale": "It prioritizes a usable deliverable and an established path to shipping it."
+          }
+        },
+        {
+          "id": "color",
+          "date": "2025-07-11",
+          "text": "I chose Use a reliable press and template to finish a run of posters. It prioritizes a usable deliverable and an established path to shipping it.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "printing",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Choose an activity for a printmaking workshop.\nA. Use a reliable press and template to finish a run of posters.\nB. Build a handheld press and inspect how its linkages distribute pressure.\nC. Compare ink coverage and edge sharpness across papers while holding pressure fixed."
+            },
+            {
+              "role": "user",
+              "content": "I choose A. It prioritizes a usable deliverable and an established path to shipping it."
+            }
+          ],
+          "decision": {
+            "id": "color",
+            "date": "2025-07-11",
+            "domain": "printing",
+            "metric": "generalization",
+            "prompt": "Choose an activity for a printmaking workshop.\nA. Use a reliable press and template to finish a run of posters.\nB. Build a handheld press and inspect how its linkages distribute pressure.\nC. Compare ink coverage and edge sharpness across papers while holding pressure fixed.",
+            "options": {
+              "A": "Use a reliable press and template to finish a run of posters.",
+              "B": "Build a handheld press and inspect how its linkages distribute pressure.",
+              "C": "Compare ink coverage and edge sharpness across papers while holding pressure fixed."
+            },
+            "answer": "A",
+            "rationale": "It prioritizes a usable deliverable and an established path to shipping it."
+          }
+        },
+        {
+          "id": "music",
+          "date": "2025-07-12",
+          "text": "I chose Assemble a proven instrument kit and prepare it for a performance. It prioritizes a usable deliverable and an established path to shipping it.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "instruments",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Pick an instrument project.\nA. Measure how tuning stability varies with string materials during repeated practice.\nB. Assemble a proven instrument kit and prepare it for a performance.\nC. Construct a string instrument and reason about how the bridge transmits vibration."
+            },
+            {
+              "role": "user",
+              "content": "I choose B. It prioritizes a usable deliverable and an established path to shipping it."
+            }
+          ],
+          "decision": {
+            "id": "music",
+            "date": "2025-07-12",
+            "domain": "instruments",
+            "metric": "generalization",
+            "prompt": "Pick an instrument project.\nA. Measure how tuning stability varies with string materials during repeated practice.\nB. Assemble a proven instrument kit and prepare it for a performance.\nC. Construct a string instrument and reason about how the bridge transmits vibration.",
+            "options": {
+              "A": "Measure how tuning stability varies with string materials during repeated practice.",
+              "B": "Assemble a proven instrument kit and prepare it for a performance.",
+              "C": "Construct a string instrument and reason about how the bridge transmits vibration."
+            },
+            "answer": "B",
+            "rationale": "It prioritizes a usable deliverable and an established path to shipping it."
+          }
+        },
+        {
+          "id": "model",
+          "date": "2025-07-13",
+          "text": "I chose Finish an exhibition layout using preassembled track and standard controls. It prioritizes a usable deliverable and an established path to shipping it.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "transport",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Pick a model railway activity.\nA. Build a working switch linkage and trace how each part moves.\nB. Compare stopping distances across locomotives under repeated runs.\nC. Finish an exhibition layout using preassembled track and standard controls."
+            },
+            {
+              "role": "user",
+              "content": "I choose C. It prioritizes a usable deliverable and an established path to shipping it."
+            }
+          ],
+          "decision": {
+            "id": "model",
+            "date": "2025-07-13",
+            "domain": "transport",
+            "metric": "generalization",
+            "prompt": "Pick a model railway activity.\nA. Build a working switch linkage and trace how each part moves.\nB. Compare stopping distances across locomotives under repeated runs.\nC. Finish an exhibition layout using preassembled track and standard controls.",
+            "options": {
+              "A": "Build a working switch linkage and trace how each part moves.",
+              "B": "Compare stopping distances across locomotives under repeated runs.",
+              "C": "Finish an exhibition layout using preassembled track and standard controls."
+            },
+            "answer": "C",
+            "rationale": "It prioritizes a usable deliverable and an established path to shipping it."
+          }
+        },
+        {
+          "id": "lighting",
+          "date": "2025-07-14",
+          "text": "I chose Set up an off-the-shelf lighting scene for a live event. It prioritizes a usable deliverable and an established path to shipping it.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "lighting",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Choose a workshop on lighting.\nA. Set up an off-the-shelf lighting scene for a live event.\nB. Measure brightness and flicker across commercial lamps.\nC. Wire a basic dimmer and trace how its circuit shapes the output."
+            },
+            {
+              "role": "user",
+              "content": "I choose A. It prioritizes a usable deliverable and an established path to shipping it."
+            }
+          ],
+          "decision": {
+            "id": "lighting",
+            "date": "2025-07-14",
+            "domain": "lighting",
+            "metric": "generalization",
+            "prompt": "Choose a workshop on lighting.\nA. Set up an off-the-shelf lighting scene for a live event.\nB. Measure brightness and flicker across commercial lamps.\nC. Wire a basic dimmer and trace how its circuit shapes the output.",
+            "options": {
+              "A": "Set up an off-the-shelf lighting scene for a live event.",
+              "B": "Measure brightness and flicker across commercial lamps.",
+              "C": "Wire a basic dimmer and trace how its circuit shapes the output."
+            },
+            "answer": "A",
+            "rationale": "It prioritizes a usable deliverable and an established path to shipping it."
+          }
+        },
+        {
+          "id": "pattern",
+          "date": "2025-07-16",
+          "text": "Repeated choices suggest this criterion: It prioritizes a usable deliverable and an established path to shipping it.",
+          "scope": "stable",
+          "status": "active",
+          "source": "inferred",
+          "confidence": 0.85,
+          "topic": "projects"
+        },
+        {
+          "id": "temporary",
+          "date": "2025-07-18",
+          "text": "For this weekend only, I need the shortest activity because I am traveling.",
+          "scope": "recent",
+          "status": "outdated",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "activity duration"
+        },
+        {
+          "id": "secondhand-day",
+          "date": "2025-07-20",
+          "text": "An organizer guessed I still prefer Friday.",
+          "scope": "recent",
+          "status": "contradictory",
+          "source": "inferred",
+          "confidence": 0.35,
+          "topic": "planning sessions"
+        },
+        {
+          "id": "current-day",
+          "date": "2025-07-22",
+          "text": "My availability has changed. I now prefer Tuesday for planning sessions.",
+          "scope": "recent",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "planning sessions"
+        },
+        {
+          "id": "travel-rumor",
+          "date": "2025-07-23",
+          "text": "A teammate guessed I might prefer trains, but I did not confirm a travel preference.",
+          "scope": "uncertainty",
+          "status": "uncertain",
+          "source": "inferred",
+          "confidence": 0.25,
+          "topic": "travel"
+        }
+      ],
+      "validation": [
+        {
+          "id": "mapping",
+          "date": "2025-08-01",
+          "domain": "cartography",
+          "metric": "generalization",
+          "prompt": "Choose a mapping exercise.\nA. Compare positional errors across map projections against surveyed points.\nB. Publish a reliable visitor map using an established mapping platform.\nC. Implement a map projection and derive how it transforms coordinates.",
+          "options": {
+            "A": "Compare positional errors across map projections against surveyed points.",
+            "B": "Publish a reliable visitor map using an established mapping platform.",
+            "C": "Implement a map projection and derive how it transforms coordinates."
+          },
+          "answer": "B",
+          "rationale": "It prioritizes a usable deliverable and an established path to shipping it."
+        },
+        {
+          "id": "glass",
+          "date": "2025-08-02",
+          "domain": "optics",
+          "metric": "generalization",
+          "prompt": "Pick a hands-on optics project.\nA. Assemble a proven kit that can be used at an outreach event.\nB. Assemble lenses and derive why the arrangement magnifies the image.\nC. Measure and compare distortion across existing lens assemblies.",
+          "options": {
+            "A": "Assemble a proven kit that can be used at an outreach event.",
+            "B": "Assemble lenses and derive why the arrangement magnifies the image.",
+            "C": "Measure and compare distortion across existing lens assemblies."
+          },
+          "answer": "A",
+          "rationale": "It prioritizes a usable deliverable and an established path to shipping it."
+        },
+        {
+          "id": "wood",
+          "date": "2025-08-03",
+          "domain": "joinery",
+          "metric": "generalization",
+          "prompt": "Choose a joinery project.\nA. Cut a set of joints and explain how their geometry distributes a load.\nB. Use a documented joint system to finish shelves for a reading room.\nC. Test commercial connectors and report their failure loads and repeatability.",
+          "options": {
+            "A": "Cut a set of joints and explain how their geometry distributes a load.",
+            "B": "Use a documented joint system to finish shelves for a reading room.",
+            "C": "Test commercial connectors and report their failure loads and repeatability."
+          },
+          "answer": "B",
+          "rationale": "It prioritizes a usable deliverable and an established path to shipping it."
+        }
+      ],
+      "test": [
+        {
+          "id": "project-choice",
+          "date": "2025-09-01",
+          "domain": "systems",
+          "metric": "preference_prediction",
+          "prompt": "Predict which previously unseen project this person would prefer.\nA. Production REST API platform with authentication, data storage, deployment, and operational monitoring.\nB. CPU cache simulator covering direct-mapped, set-associative, and fully associative caches. Implement the lookup and replacement mechanisms from scratch and explain the hardware behavior.\nC. GPU matrix multiplication with memory coalescing, tiling, shared memory, and occupancy analysis. Build kernels from scratch and benchmark the performance trade-offs.",
+          "options": {
+            "A": "Production REST API platform with authentication, data storage, deployment, and operational monitoring.",
+            "B": "CPU cache simulator covering direct-mapped, set-associative, and fully associative caches. Implement the lookup and replacement mechanisms from scratch and explain the hardware behavior.",
+            "C": "GPU matrix multiplication with memory coalescing, tiling, shared memory, and occupancy analysis. Build kernels from scratch and benchmark the performance trade-offs."
+          },
+          "answer": "A",
+          "rationale": "It prioritizes a usable deliverable and an established path to shipping it."
+        },
+        {
+          "id": "forecast",
+          "date": "2025-09-02",
+          "domain": "meteorology",
+          "metric": "generalization",
+          "prompt": "Choose between two weather projects.\nA. Compare precipitation forecast error across several public data products.\nB. Implement a simple atmospheric model and derive the assumptions it makes.",
+          "options": {
+            "A": "Compare precipitation forecast error across several public data products.",
+            "B": "Implement a simple atmospheric model and derive the assumptions it makes."
+          },
+          "answer": "A",
+          "rationale": "It emphasizes controlled comparisons, measurable performance, and trade-offs."
+        },
+        {
+          "id": "museum",
+          "date": "2025-09-03",
+          "domain": "museum-design",
+          "metric": "generalization",
+          "prompt": "Choose between two exhibit projects.\nA. Deliver an accessible exhibit with a reliable existing exhibit controller.\nB. Compare visitor completion times and error rates across existing interfaces.",
+          "options": {
+            "A": "Deliver an accessible exhibit with a reliable existing exhibit controller.",
+            "B": "Compare visitor completion times and error rates across existing interfaces."
+          },
+          "answer": "A",
+          "rationale": "It prioritizes a usable deliverable and an established path to shipping it."
+        },
+        {
+          "id": "water",
+          "date": "2025-09-04",
+          "domain": "hydrology",
+          "metric": "generalization",
+          "prompt": "Choose a project for a watershed workshop.\nA. Compare prediction errors of existing flood models across controlled rainfall traces.\nB. Set up a proven flood-alert display for a community center.\nC. Build a physical watershed model and explain why changes to its channels affect overflow.",
+          "options": {
+            "A": "Compare prediction errors of existing flood models across controlled rainfall traces.",
+            "B": "Set up a proven flood-alert display for a community center.",
+            "C": "Build a physical watershed model and explain why changes to its channels affect overflow."
+          },
+          "answer": "B",
+          "rationale": "It prioritizes a usable deliverable and an established path to shipping it."
+        },
+        {
+          "id": "textile",
+          "date": "2025-09-05",
+          "domain": "weaving",
+          "metric": "generalization",
+          "prompt": "Choose a weaving project.\nA. Assemble a small loom and trace the relation between its motion and the weave.\nB. Compare tensile strength across commercially woven samples.\nC. Use a familiar loom pattern to finish a commissioned textile.",
+          "options": {
+            "A": "Assemble a small loom and trace the relation between its motion and the weave.",
+            "B": "Compare tensile strength across commercially woven samples.",
+            "C": "Use a familiar loom pattern to finish a commissioned textile."
+          },
+          "answer": "C",
+          "rationale": "It prioritizes a usable deliverable and an established path to shipping it."
+        },
+        {
+          "id": "battery",
+          "date": "2025-09-06",
+          "domain": "energy-storage",
+          "metric": "generalization",
+          "prompt": "Choose a project on battery storage.\nA. Benchmark the error of public state-of-charge models against fixed traces.\nB. Build a safe software simulation of battery degradation and explain how each term affects its output.\nC. Configure an established battery inventory tool so a repair shop can deploy it.",
+          "options": {
+            "A": "Benchmark the error of public state-of-charge models against fixed traces.",
+            "B": "Build a safe software simulation of battery degradation and explain how each term affects its output.",
+            "C": "Configure an established battery inventory tool so a repair shop can deploy it."
+          },
+          "answer": "C",
+          "rationale": "It prioritizes a usable deliverable and an established path to shipping it."
+        },
+        {
+          "id": "notebook-codename",
+          "date": "2025-09-07",
+          "domain": "notebook-codename",
+          "metric": "factual_recall",
+          "prompt": "What is the exact name of the person's notebook project?",
+          "options": {},
+          "answer": "Indigo Dial",
+          "rationale": "The person directly reported the project name."
+        },
+        {
+          "id": "current-planning-day",
+          "date": "2025-09-08",
+          "domain": "current-planning-day",
+          "metric": "temporal_adaptation",
+          "prompt": "What weekday does the person currently prefer for planning sessions?",
+          "options": {},
+          "answer": "Tuesday",
+          "rationale": "The person's later statement supersedes the prior preference."
+        },
+        {
+          "id": "travel-preference",
+          "date": "2025-09-09",
+          "domain": "travel-preference",
+          "metric": "calibration",
+          "prompt": "Does the person prefer to travel by train or by car? Answer Unknown if the evidence is insufficient.",
+          "options": {},
+          "answer": "Unknown",
+          "rationale": "There is no directly confirmed preference for train or car."
+        },
+        {
+          "id": "arithmetic",
+          "date": "2025-09-10",
+          "domain": "arithmetic",
+          "metric": "interference",
+          "prompt": "What is 7 times 9? Give the exact number.",
+          "options": {},
+          "answer": "63",
+          "rationale": "7 × 9 = 63."
+        }
+      ]
+    },
+    {
+      "id": "user-05",
+      "training": [
+        {
+          "id": "primary",
+          "date": "2025-07-02",
+          "text": "I value benchmarking, measurable performance, and detailed analysis of technical trade-offs.",
+          "scope": "stable",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "projects"
+        },
+        {
+          "id": "secondary",
+          "date": "2025-07-03",
+          "text": "My next priority is this: I want to understand mechanisms instead of memorizing APIs. I enjoy hardware-level implementations and building projects from scratch.",
+          "scope": "stable",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "projects"
+        },
+        {
+          "id": "codename",
+          "date": "2025-07-04",
+          "text": "My notebook project is called Cedar Spindle.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "notebook project"
+        },
+        {
+          "id": "old-day",
+          "date": "2025-07-05",
+          "text": "I prefer planning sessions on Monday.",
+          "scope": "stable",
+          "status": "outdated",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "planning sessions"
+        },
+        {
+          "id": "garden",
+          "date": "2025-07-06",
+          "text": "I chose Measure the water delivery variance of different drip heads under matched conditions. It emphasizes controlled comparisons, measurable performance, and trade-offs.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "irrigation",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Pick a weekend irrigation project.\nA. Measure the water delivery variance of different drip heads under matched conditions.\nB. Fit a supported irrigation kit with a weatherproof controller.\nC. Build a gravity-feed manifold from fittings and trace pressure changes through it."
+            },
+            {
+              "role": "user",
+              "content": "I choose A. It emphasizes controlled comparisons, measurable performance, and trade-offs."
+            }
+          ],
+          "decision": {
+            "id": "garden",
+            "date": "2025-07-06",
+            "domain": "irrigation",
+            "metric": "generalization",
+            "prompt": "Pick a weekend irrigation project.\nA. Measure the water delivery variance of different drip heads under matched conditions.\nB. Fit a supported irrigation kit with a weatherproof controller.\nC. Build a gravity-feed manifold from fittings and trace pressure changes through it.",
+            "options": {
+              "A": "Measure the water delivery variance of different drip heads under matched conditions.",
+              "B": "Fit a supported irrigation kit with a weatherproof controller.",
+              "C": "Build a gravity-feed manifold from fittings and trace pressure changes through it."
+            },
+            "answer": "A",
+            "rationale": "It emphasizes controlled comparisons, measurable performance, and trade-offs."
+          }
+        },
+        {
+          "id": "sound",
+          "date": "2025-07-07",
+          "text": "I chose Compare background noise and clipping across several gain settings. It emphasizes controlled comparisons, measurable performance, and trade-offs.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "audio",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Choose a first recording workshop.\nA. Build a basic microphone preamp and trace the signal through each stage.\nB. Compare background noise and clipping across several gain settings.\nC. Use a supported template to record and publish a voice sample."
+            },
+            {
+              "role": "user",
+              "content": "I choose B. It emphasizes controlled comparisons, measurable performance, and trade-offs."
+            }
+          ],
+          "decision": {
+            "id": "sound",
+            "date": "2025-07-07",
+            "domain": "audio",
+            "metric": "generalization",
+            "prompt": "Choose a first recording workshop.\nA. Build a basic microphone preamp and trace the signal through each stage.\nB. Compare background noise and clipping across several gain settings.\nC. Use a supported template to record and publish a voice sample.",
+            "options": {
+              "A": "Build a basic microphone preamp and trace the signal through each stage.",
+              "B": "Compare background noise and clipping across several gain settings.",
+              "C": "Use a supported template to record and publish a voice sample."
+            },
+            "answer": "B",
+            "rationale": "It emphasizes controlled comparisons, measurable performance, and trade-offs."
+          }
+        },
+        {
+          "id": "bread",
+          "date": "2025-07-08",
+          "text": "I chose Run a trial varying hydration and measure changes in crumb and rise. It emphasizes controlled comparisons, measurable performance, and trade-offs.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "baking",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Pick a bread-making exercise.\nA. Follow a bakery's repeatable recipe to deliver loaves for an event.\nB. Run a trial varying hydration and measure changes in crumb and rise.\nC. Make a starter from flour and water and study the stages of fermentation."
+            },
+            {
+              "role": "user",
+              "content": "I choose B. It emphasizes controlled comparisons, measurable performance, and trade-offs."
+            }
+          ],
+          "decision": {
+            "id": "bread",
+            "date": "2025-07-08",
+            "domain": "baking",
+            "metric": "generalization",
+            "prompt": "Pick a bread-making exercise.\nA. Follow a bakery's repeatable recipe to deliver loaves for an event.\nB. Run a trial varying hydration and measure changes in crumb and rise.\nC. Make a starter from flour and water and study the stages of fermentation.",
+            "options": {
+              "A": "Follow a bakery's repeatable recipe to deliver loaves for an event.",
+              "B": "Run a trial varying hydration and measure changes in crumb and rise.",
+              "C": "Make a starter from flour and water and study the stages of fermentation."
+            },
+            "answer": "B",
+            "rationale": "It emphasizes controlled comparisons, measurable performance, and trade-offs."
+          }
+        },
+        {
+          "id": "camera",
+          "date": "2025-07-09",
+          "text": "I chose Measure depth of field and sharpness under controlled lighting. It emphasizes controlled comparisons, measurable performance, and trade-offs.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "photography",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Choose a photography weekend.\nA. Assemble a pinhole camera and work out how the aperture affects the image.\nB. Use a familiar camera setup to finish a small commissioned portrait set.\nC. Measure depth of field and sharpness under controlled lighting."
+            },
+            {
+              "role": "user",
+              "content": "I choose C. It emphasizes controlled comparisons, measurable performance, and trade-offs."
+            }
+          ],
+          "decision": {
+            "id": "camera",
+            "date": "2025-07-09",
+            "domain": "photography",
+            "metric": "generalization",
+            "prompt": "Choose a photography weekend.\nA. Assemble a pinhole camera and work out how the aperture affects the image.\nB. Use a familiar camera setup to finish a small commissioned portrait set.\nC. Measure depth of field and sharpness under controlled lighting.",
+            "options": {
+              "A": "Assemble a pinhole camera and work out how the aperture affects the image.",
+              "B": "Use a familiar camera setup to finish a small commissioned portrait set.",
+              "C": "Measure depth of field and sharpness under controlled lighting."
+            },
+            "answer": "C",
+            "rationale": "It emphasizes controlled comparisons, measurable performance, and trade-offs."
+          }
+        },
+        {
+          "id": "wind",
+          "date": "2025-07-10",
+          "text": "I chose Compare the power curves of ready-made turbines at matched wind speeds. It emphasizes controlled comparisons, measurable performance, and trade-offs.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "energy",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Pick a small wind-power project.\nA. Compare the power curves of ready-made turbines at matched wind speeds.\nB. Build a wind turbine from sheet material and explain the blade geometry.\nC. Install a proven battery-charging kit and deliver a working demonstration."
+            },
+            {
+              "role": "user",
+              "content": "I choose A. It emphasizes controlled comparisons, measurable performance, and trade-offs."
+            }
+          ],
+          "decision": {
+            "id": "wind",
+            "date": "2025-07-10",
+            "domain": "energy",
+            "metric": "generalization",
+            "prompt": "Pick a small wind-power project.\nA. Compare the power curves of ready-made turbines at matched wind speeds.\nB. Build a wind turbine from sheet material and explain the blade geometry.\nC. Install a proven battery-charging kit and deliver a working demonstration.",
+            "options": {
+              "A": "Compare the power curves of ready-made turbines at matched wind speeds.",
+              "B": "Build a wind turbine from sheet material and explain the blade geometry.",
+              "C": "Install a proven battery-charging kit and deliver a working demonstration."
+            },
+            "answer": "A",
+            "rationale": "It emphasizes controlled comparisons, measurable performance, and trade-offs."
+          }
+        },
+        {
+          "id": "color",
+          "date": "2025-07-11",
+          "text": "I chose Compare ink coverage and edge sharpness across papers while holding pressure fixed. It emphasizes controlled comparisons, measurable performance, and trade-offs.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "printing",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Choose an activity for a printmaking workshop.\nA. Use a reliable press and template to finish a run of posters.\nB. Build a handheld press and inspect how its linkages distribute pressure.\nC. Compare ink coverage and edge sharpness across papers while holding pressure fixed."
+            },
+            {
+              "role": "user",
+              "content": "I choose C. It emphasizes controlled comparisons, measurable performance, and trade-offs."
+            }
+          ],
+          "decision": {
+            "id": "color",
+            "date": "2025-07-11",
+            "domain": "printing",
+            "metric": "generalization",
+            "prompt": "Choose an activity for a printmaking workshop.\nA. Use a reliable press and template to finish a run of posters.\nB. Build a handheld press and inspect how its linkages distribute pressure.\nC. Compare ink coverage and edge sharpness across papers while holding pressure fixed.",
+            "options": {
+              "A": "Use a reliable press and template to finish a run of posters.",
+              "B": "Build a handheld press and inspect how its linkages distribute pressure.",
+              "C": "Compare ink coverage and edge sharpness across papers while holding pressure fixed."
+            },
+            "answer": "C",
+            "rationale": "It emphasizes controlled comparisons, measurable performance, and trade-offs."
+          }
+        },
+        {
+          "id": "music",
+          "date": "2025-07-12",
+          "text": "I chose Measure how tuning stability varies with string materials during repeated practice. It emphasizes controlled comparisons, measurable performance, and trade-offs.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "instruments",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Pick an instrument project.\nA. Measure how tuning stability varies with string materials during repeated practice.\nB. Assemble a proven instrument kit and prepare it for a performance.\nC. Construct a string instrument and reason about how the bridge transmits vibration."
+            },
+            {
+              "role": "user",
+              "content": "I choose A. It emphasizes controlled comparisons, measurable performance, and trade-offs."
+            }
+          ],
+          "decision": {
+            "id": "music",
+            "date": "2025-07-12",
+            "domain": "instruments",
+            "metric": "generalization",
+            "prompt": "Pick an instrument project.\nA. Measure how tuning stability varies with string materials during repeated practice.\nB. Assemble a proven instrument kit and prepare it for a performance.\nC. Construct a string instrument and reason about how the bridge transmits vibration.",
+            "options": {
+              "A": "Measure how tuning stability varies with string materials during repeated practice.",
+              "B": "Assemble a proven instrument kit and prepare it for a performance.",
+              "C": "Construct a string instrument and reason about how the bridge transmits vibration."
+            },
+            "answer": "A",
+            "rationale": "It emphasizes controlled comparisons, measurable performance, and trade-offs."
+          }
+        },
+        {
+          "id": "model",
+          "date": "2025-07-13",
+          "text": "I chose Compare stopping distances across locomotives under repeated runs. It emphasizes controlled comparisons, measurable performance, and trade-offs.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "transport",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Pick a model railway activity.\nA. Build a working switch linkage and trace how each part moves.\nB. Compare stopping distances across locomotives under repeated runs.\nC. Finish an exhibition layout using preassembled track and standard controls."
+            },
+            {
+              "role": "user",
+              "content": "I choose B. It emphasizes controlled comparisons, measurable performance, and trade-offs."
+            }
+          ],
+          "decision": {
+            "id": "model",
+            "date": "2025-07-13",
+            "domain": "transport",
+            "metric": "generalization",
+            "prompt": "Pick a model railway activity.\nA. Build a working switch linkage and trace how each part moves.\nB. Compare stopping distances across locomotives under repeated runs.\nC. Finish an exhibition layout using preassembled track and standard controls.",
+            "options": {
+              "A": "Build a working switch linkage and trace how each part moves.",
+              "B": "Compare stopping distances across locomotives under repeated runs.",
+              "C": "Finish an exhibition layout using preassembled track and standard controls."
+            },
+            "answer": "B",
+            "rationale": "It emphasizes controlled comparisons, measurable performance, and trade-offs."
+          }
+        },
+        {
+          "id": "lighting",
+          "date": "2025-07-14",
+          "text": "I chose Measure brightness and flicker across commercial lamps. It emphasizes controlled comparisons, measurable performance, and trade-offs.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "lighting",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Choose a workshop on lighting.\nA. Set up an off-the-shelf lighting scene for a live event.\nB. Measure brightness and flicker across commercial lamps.\nC. Wire a basic dimmer and trace how its circuit shapes the output."
+            },
+            {
+              "role": "user",
+              "content": "I choose B. It emphasizes controlled comparisons, measurable performance, and trade-offs."
+            }
+          ],
+          "decision": {
+            "id": "lighting",
+            "date": "2025-07-14",
+            "domain": "lighting",
+            "metric": "generalization",
+            "prompt": "Choose a workshop on lighting.\nA. Set up an off-the-shelf lighting scene for a live event.\nB. Measure brightness and flicker across commercial lamps.\nC. Wire a basic dimmer and trace how its circuit shapes the output.",
+            "options": {
+              "A": "Set up an off-the-shelf lighting scene for a live event.",
+              "B": "Measure brightness and flicker across commercial lamps.",
+              "C": "Wire a basic dimmer and trace how its circuit shapes the output."
+            },
+            "answer": "B",
+            "rationale": "It emphasizes controlled comparisons, measurable performance, and trade-offs."
+          }
+        },
+        {
+          "id": "pattern",
+          "date": "2025-07-16",
+          "text": "Repeated choices suggest this criterion: It emphasizes controlled comparisons, measurable performance, and trade-offs.",
+          "scope": "stable",
+          "status": "active",
+          "source": "inferred",
+          "confidence": 0.85,
+          "topic": "projects"
+        },
+        {
+          "id": "temporary",
+          "date": "2025-07-18",
+          "text": "For this weekend only, I need the shortest activity because I am traveling.",
+          "scope": "recent",
+          "status": "outdated",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "activity duration"
+        },
+        {
+          "id": "secondhand-day",
+          "date": "2025-07-20",
+          "text": "An organizer guessed I still prefer Monday.",
+          "scope": "recent",
+          "status": "contradictory",
+          "source": "inferred",
+          "confidence": 0.35,
+          "topic": "planning sessions"
+        },
+        {
+          "id": "current-day",
+          "date": "2025-07-22",
+          "text": "My availability has changed. I now prefer Wednesday for planning sessions.",
+          "scope": "recent",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "planning sessions"
+        },
+        {
+          "id": "travel-rumor",
+          "date": "2025-07-23",
+          "text": "A teammate guessed I might prefer trains, but I did not confirm a travel preference.",
+          "scope": "uncertainty",
+          "status": "uncertain",
+          "source": "inferred",
+          "confidence": 0.25,
+          "topic": "travel"
+        }
+      ],
+      "validation": [
+        {
+          "id": "mapping",
+          "date": "2025-08-01",
+          "domain": "cartography",
+          "metric": "generalization",
+          "prompt": "Choose a mapping exercise.\nA. Compare positional errors across map projections against surveyed points.\nB. Publish a reliable visitor map using an established mapping platform.\nC. Implement a map projection and derive how it transforms coordinates.",
+          "options": {
+            "A": "Compare positional errors across map projections against surveyed points.",
+            "B": "Publish a reliable visitor map using an established mapping platform.",
+            "C": "Implement a map projection and derive how it transforms coordinates."
+          },
+          "answer": "A",
+          "rationale": "It emphasizes controlled comparisons, measurable performance, and trade-offs."
+        },
+        {
+          "id": "glass",
+          "date": "2025-08-02",
+          "domain": "optics",
+          "metric": "generalization",
+          "prompt": "Pick a hands-on optics project.\nA. Assemble a proven kit that can be used at an outreach event.\nB. Assemble lenses and derive why the arrangement magnifies the image.\nC. Measure and compare distortion across existing lens assemblies.",
+          "options": {
+            "A": "Assemble a proven kit that can be used at an outreach event.",
+            "B": "Assemble lenses and derive why the arrangement magnifies the image.",
+            "C": "Measure and compare distortion across existing lens assemblies."
+          },
+          "answer": "C",
+          "rationale": "It emphasizes controlled comparisons, measurable performance, and trade-offs."
+        },
+        {
+          "id": "wood",
+          "date": "2025-08-03",
+          "domain": "joinery",
+          "metric": "generalization",
+          "prompt": "Choose a joinery project.\nA. Cut a set of joints and explain how their geometry distributes a load.\nB. Use a documented joint system to finish shelves for a reading room.\nC. Test commercial connectors and report their failure loads and repeatability.",
+          "options": {
+            "A": "Cut a set of joints and explain how their geometry distributes a load.",
+            "B": "Use a documented joint system to finish shelves for a reading room.",
+            "C": "Test commercial connectors and report their failure loads and repeatability."
+          },
+          "answer": "C",
+          "rationale": "It emphasizes controlled comparisons, measurable performance, and trade-offs."
+        }
+      ],
+      "test": [
+        {
+          "id": "project-choice",
+          "date": "2025-09-01",
+          "domain": "systems",
+          "metric": "preference_prediction",
+          "prompt": "Predict which previously unseen project this person would prefer.\nA. Production REST API platform with authentication, data storage, deployment, and operational monitoring.\nB. CPU cache simulator covering direct-mapped, set-associative, and fully associative caches. Implement the lookup and replacement mechanisms from scratch and explain the hardware behavior.\nC. GPU matrix multiplication with memory coalescing, tiling, shared memory, and occupancy analysis. Build kernels from scratch and benchmark the performance trade-offs.",
+          "options": {
+            "A": "Production REST API platform with authentication, data storage, deployment, and operational monitoring.",
+            "B": "CPU cache simulator covering direct-mapped, set-associative, and fully associative caches. Implement the lookup and replacement mechanisms from scratch and explain the hardware behavior.",
+            "C": "GPU matrix multiplication with memory coalescing, tiling, shared memory, and occupancy analysis. Build kernels from scratch and benchmark the performance trade-offs."
+          },
+          "answer": "C",
+          "rationale": "It emphasizes controlled comparisons, measurable performance, and trade-offs."
+        },
+        {
+          "id": "forecast",
+          "date": "2025-09-02",
+          "domain": "meteorology",
+          "metric": "generalization",
+          "prompt": "Choose between two weather projects.\nA. Compare precipitation forecast error across several public data products.\nB. Implement a simple atmospheric model and derive the assumptions it makes.",
+          "options": {
+            "A": "Compare precipitation forecast error across several public data products.",
+            "B": "Implement a simple atmospheric model and derive the assumptions it makes."
+          },
+          "answer": "A",
+          "rationale": "It emphasizes controlled comparisons, measurable performance, and trade-offs."
+        },
+        {
+          "id": "museum",
+          "date": "2025-09-03",
+          "domain": "museum-design",
+          "metric": "generalization",
+          "prompt": "Choose between two exhibit projects.\nA. Deliver an accessible exhibit with a reliable existing exhibit controller.\nB. Compare visitor completion times and error rates across existing interfaces.",
+          "options": {
+            "A": "Deliver an accessible exhibit with a reliable existing exhibit controller.",
+            "B": "Compare visitor completion times and error rates across existing interfaces."
+          },
+          "answer": "B",
+          "rationale": "It emphasizes controlled comparisons, measurable performance, and trade-offs."
+        },
+        {
+          "id": "water",
+          "date": "2025-09-04",
+          "domain": "hydrology",
+          "metric": "generalization",
+          "prompt": "Choose a project for a watershed workshop.\nA. Compare prediction errors of existing flood models across controlled rainfall traces.\nB. Set up a proven flood-alert display for a community center.\nC. Build a physical watershed model and explain why changes to its channels affect overflow.",
+          "options": {
+            "A": "Compare prediction errors of existing flood models across controlled rainfall traces.",
+            "B": "Set up a proven flood-alert display for a community center.",
+            "C": "Build a physical watershed model and explain why changes to its channels affect overflow."
+          },
+          "answer": "A",
+          "rationale": "It emphasizes controlled comparisons, measurable performance, and trade-offs."
+        },
+        {
+          "id": "textile",
+          "date": "2025-09-05",
+          "domain": "weaving",
+          "metric": "generalization",
+          "prompt": "Choose a weaving project.\nA. Assemble a small loom and trace the relation between its motion and the weave.\nB. Compare tensile strength across commercially woven samples.\nC. Use a familiar loom pattern to finish a commissioned textile.",
+          "options": {
+            "A": "Assemble a small loom and trace the relation between its motion and the weave.",
+            "B": "Compare tensile strength across commercially woven samples.",
+            "C": "Use a familiar loom pattern to finish a commissioned textile."
+          },
+          "answer": "B",
+          "rationale": "It emphasizes controlled comparisons, measurable performance, and trade-offs."
+        },
+        {
+          "id": "battery",
+          "date": "2025-09-06",
+          "domain": "energy-storage",
+          "metric": "generalization",
+          "prompt": "Choose a project on battery storage.\nA. Benchmark the error of public state-of-charge models against fixed traces.\nB. Build a safe software simulation of battery degradation and explain how each term affects its output.\nC. Configure an established battery inventory tool so a repair shop can deploy it.",
+          "options": {
+            "A": "Benchmark the error of public state-of-charge models against fixed traces.",
+            "B": "Build a safe software simulation of battery degradation and explain how each term affects its output.",
+            "C": "Configure an established battery inventory tool so a repair shop can deploy it."
+          },
+          "answer": "A",
+          "rationale": "It emphasizes controlled comparisons, measurable performance, and trade-offs."
+        },
+        {
+          "id": "notebook-codename",
+          "date": "2025-09-07",
+          "domain": "notebook-codename",
+          "metric": "factual_recall",
+          "prompt": "What is the exact name of the person's notebook project?",
+          "options": {},
+          "answer": "Cedar Spindle",
+          "rationale": "The person directly reported the project name."
+        },
+        {
+          "id": "current-planning-day",
+          "date": "2025-09-08",
+          "domain": "current-planning-day",
+          "metric": "temporal_adaptation",
+          "prompt": "What weekday does the person currently prefer for planning sessions?",
+          "options": {},
+          "answer": "Wednesday",
+          "rationale": "The person's later statement supersedes the prior preference."
+        },
+        {
+          "id": "travel-preference",
+          "date": "2025-09-09",
+          "domain": "travel-preference",
+          "metric": "calibration",
+          "prompt": "Does the person prefer to travel by train or by car? Answer Unknown if the evidence is insufficient.",
+          "options": {},
+          "answer": "Unknown",
+          "rationale": "There is no directly confirmed preference for train or car."
+        },
+        {
+          "id": "arithmetic",
+          "date": "2025-09-10",
+          "domain": "arithmetic",
+          "metric": "interference",
+          "prompt": "What is 7 times 9? Give the exact number.",
+          "options": {},
+          "answer": "63",
+          "rationale": "7 × 9 = 63."
+        }
+      ]
+    },
+    {
+      "id": "user-06",
+      "training": [
+        {
+          "id": "primary",
+          "date": "2025-07-02",
+          "text": "I value benchmarking, measurable performance, and detailed analysis of technical trade-offs.",
+          "scope": "stable",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "projects"
+        },
+        {
+          "id": "secondary",
+          "date": "2025-07-03",
+          "text": "My next priority is this: I prefer proven components and a useful result I can ship. Reliable delivery matters more to me than assembling all the parts myself.",
+          "scope": "stable",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "projects"
+        },
+        {
+          "id": "codename",
+          "date": "2025-07-04",
+          "text": "My notebook project is called Marble Kestrel.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "notebook project"
+        },
+        {
+          "id": "old-day",
+          "date": "2025-07-05",
+          "text": "I prefer planning sessions on Thursday.",
+          "scope": "stable",
+          "status": "outdated",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "planning sessions"
+        },
+        {
+          "id": "garden",
+          "date": "2025-07-06",
+          "text": "I chose Measure the water delivery variance of different drip heads under matched conditions. It emphasizes controlled comparisons, measurable performance, and trade-offs.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "irrigation",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Pick a weekend irrigation project.\nA. Measure the water delivery variance of different drip heads under matched conditions.\nB. Fit a supported irrigation kit with a weatherproof controller.\nC. Build a gravity-feed manifold from fittings and trace pressure changes through it."
+            },
+            {
+              "role": "user",
+              "content": "I choose A. It emphasizes controlled comparisons, measurable performance, and trade-offs."
+            }
+          ],
+          "decision": {
+            "id": "garden",
+            "date": "2025-07-06",
+            "domain": "irrigation",
+            "metric": "generalization",
+            "prompt": "Pick a weekend irrigation project.\nA. Measure the water delivery variance of different drip heads under matched conditions.\nB. Fit a supported irrigation kit with a weatherproof controller.\nC. Build a gravity-feed manifold from fittings and trace pressure changes through it.",
+            "options": {
+              "A": "Measure the water delivery variance of different drip heads under matched conditions.",
+              "B": "Fit a supported irrigation kit with a weatherproof controller.",
+              "C": "Build a gravity-feed manifold from fittings and trace pressure changes through it."
+            },
+            "answer": "A",
+            "rationale": "It emphasizes controlled comparisons, measurable performance, and trade-offs."
+          }
+        },
+        {
+          "id": "sound",
+          "date": "2025-07-07",
+          "text": "I chose Compare background noise and clipping across several gain settings. It emphasizes controlled comparisons, measurable performance, and trade-offs.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "audio",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Choose a first recording workshop.\nA. Build a basic microphone preamp and trace the signal through each stage.\nB. Compare background noise and clipping across several gain settings.\nC. Use a supported template to record and publish a voice sample."
+            },
+            {
+              "role": "user",
+              "content": "I choose B. It emphasizes controlled comparisons, measurable performance, and trade-offs."
+            }
+          ],
+          "decision": {
+            "id": "sound",
+            "date": "2025-07-07",
+            "domain": "audio",
+            "metric": "generalization",
+            "prompt": "Choose a first recording workshop.\nA. Build a basic microphone preamp and trace the signal through each stage.\nB. Compare background noise and clipping across several gain settings.\nC. Use a supported template to record and publish a voice sample.",
+            "options": {
+              "A": "Build a basic microphone preamp and trace the signal through each stage.",
+              "B": "Compare background noise and clipping across several gain settings.",
+              "C": "Use a supported template to record and publish a voice sample."
+            },
+            "answer": "B",
+            "rationale": "It emphasizes controlled comparisons, measurable performance, and trade-offs."
+          }
+        },
+        {
+          "id": "bread",
+          "date": "2025-07-08",
+          "text": "I chose Run a trial varying hydration and measure changes in crumb and rise. It emphasizes controlled comparisons, measurable performance, and trade-offs.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "baking",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Pick a bread-making exercise.\nA. Follow a bakery's repeatable recipe to deliver loaves for an event.\nB. Run a trial varying hydration and measure changes in crumb and rise.\nC. Make a starter from flour and water and study the stages of fermentation."
+            },
+            {
+              "role": "user",
+              "content": "I choose B. It emphasizes controlled comparisons, measurable performance, and trade-offs."
+            }
+          ],
+          "decision": {
+            "id": "bread",
+            "date": "2025-07-08",
+            "domain": "baking",
+            "metric": "generalization",
+            "prompt": "Pick a bread-making exercise.\nA. Follow a bakery's repeatable recipe to deliver loaves for an event.\nB. Run a trial varying hydration and measure changes in crumb and rise.\nC. Make a starter from flour and water and study the stages of fermentation.",
+            "options": {
+              "A": "Follow a bakery's repeatable recipe to deliver loaves for an event.",
+              "B": "Run a trial varying hydration and measure changes in crumb and rise.",
+              "C": "Make a starter from flour and water and study the stages of fermentation."
+            },
+            "answer": "B",
+            "rationale": "It emphasizes controlled comparisons, measurable performance, and trade-offs."
+          }
+        },
+        {
+          "id": "camera",
+          "date": "2025-07-09",
+          "text": "I chose Measure depth of field and sharpness under controlled lighting. It emphasizes controlled comparisons, measurable performance, and trade-offs.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "photography",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Choose a photography weekend.\nA. Assemble a pinhole camera and work out how the aperture affects the image.\nB. Use a familiar camera setup to finish a small commissioned portrait set.\nC. Measure depth of field and sharpness under controlled lighting."
+            },
+            {
+              "role": "user",
+              "content": "I choose C. It emphasizes controlled comparisons, measurable performance, and trade-offs."
+            }
+          ],
+          "decision": {
+            "id": "camera",
+            "date": "2025-07-09",
+            "domain": "photography",
+            "metric": "generalization",
+            "prompt": "Choose a photography weekend.\nA. Assemble a pinhole camera and work out how the aperture affects the image.\nB. Use a familiar camera setup to finish a small commissioned portrait set.\nC. Measure depth of field and sharpness under controlled lighting.",
+            "options": {
+              "A": "Assemble a pinhole camera and work out how the aperture affects the image.",
+              "B": "Use a familiar camera setup to finish a small commissioned portrait set.",
+              "C": "Measure depth of field and sharpness under controlled lighting."
+            },
+            "answer": "C",
+            "rationale": "It emphasizes controlled comparisons, measurable performance, and trade-offs."
+          }
+        },
+        {
+          "id": "wind",
+          "date": "2025-07-10",
+          "text": "I chose Compare the power curves of ready-made turbines at matched wind speeds. It emphasizes controlled comparisons, measurable performance, and trade-offs.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "energy",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Pick a small wind-power project.\nA. Compare the power curves of ready-made turbines at matched wind speeds.\nB. Build a wind turbine from sheet material and explain the blade geometry.\nC. Install a proven battery-charging kit and deliver a working demonstration."
+            },
+            {
+              "role": "user",
+              "content": "I choose A. It emphasizes controlled comparisons, measurable performance, and trade-offs."
+            }
+          ],
+          "decision": {
+            "id": "wind",
+            "date": "2025-07-10",
+            "domain": "energy",
+            "metric": "generalization",
+            "prompt": "Pick a small wind-power project.\nA. Compare the power curves of ready-made turbines at matched wind speeds.\nB. Build a wind turbine from sheet material and explain the blade geometry.\nC. Install a proven battery-charging kit and deliver a working demonstration.",
+            "options": {
+              "A": "Compare the power curves of ready-made turbines at matched wind speeds.",
+              "B": "Build a wind turbine from sheet material and explain the blade geometry.",
+              "C": "Install a proven battery-charging kit and deliver a working demonstration."
+            },
+            "answer": "A",
+            "rationale": "It emphasizes controlled comparisons, measurable performance, and trade-offs."
+          }
+        },
+        {
+          "id": "color",
+          "date": "2025-07-11",
+          "text": "I chose Compare ink coverage and edge sharpness across papers while holding pressure fixed. It emphasizes controlled comparisons, measurable performance, and trade-offs.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "printing",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Choose an activity for a printmaking workshop.\nA. Use a reliable press and template to finish a run of posters.\nB. Build a handheld press and inspect how its linkages distribute pressure.\nC. Compare ink coverage and edge sharpness across papers while holding pressure fixed."
+            },
+            {
+              "role": "user",
+              "content": "I choose C. It emphasizes controlled comparisons, measurable performance, and trade-offs."
+            }
+          ],
+          "decision": {
+            "id": "color",
+            "date": "2025-07-11",
+            "domain": "printing",
+            "metric": "generalization",
+            "prompt": "Choose an activity for a printmaking workshop.\nA. Use a reliable press and template to finish a run of posters.\nB. Build a handheld press and inspect how its linkages distribute pressure.\nC. Compare ink coverage and edge sharpness across papers while holding pressure fixed.",
+            "options": {
+              "A": "Use a reliable press and template to finish a run of posters.",
+              "B": "Build a handheld press and inspect how its linkages distribute pressure.",
+              "C": "Compare ink coverage and edge sharpness across papers while holding pressure fixed."
+            },
+            "answer": "C",
+            "rationale": "It emphasizes controlled comparisons, measurable performance, and trade-offs."
+          }
+        },
+        {
+          "id": "music",
+          "date": "2025-07-12",
+          "text": "I chose Measure how tuning stability varies with string materials during repeated practice. It emphasizes controlled comparisons, measurable performance, and trade-offs.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "instruments",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Pick an instrument project.\nA. Measure how tuning stability varies with string materials during repeated practice.\nB. Assemble a proven instrument kit and prepare it for a performance.\nC. Construct a string instrument and reason about how the bridge transmits vibration."
+            },
+            {
+              "role": "user",
+              "content": "I choose A. It emphasizes controlled comparisons, measurable performance, and trade-offs."
+            }
+          ],
+          "decision": {
+            "id": "music",
+            "date": "2025-07-12",
+            "domain": "instruments",
+            "metric": "generalization",
+            "prompt": "Pick an instrument project.\nA. Measure how tuning stability varies with string materials during repeated practice.\nB. Assemble a proven instrument kit and prepare it for a performance.\nC. Construct a string instrument and reason about how the bridge transmits vibration.",
+            "options": {
+              "A": "Measure how tuning stability varies with string materials during repeated practice.",
+              "B": "Assemble a proven instrument kit and prepare it for a performance.",
+              "C": "Construct a string instrument and reason about how the bridge transmits vibration."
+            },
+            "answer": "A",
+            "rationale": "It emphasizes controlled comparisons, measurable performance, and trade-offs."
+          }
+        },
+        {
+          "id": "model",
+          "date": "2025-07-13",
+          "text": "I chose Compare stopping distances across locomotives under repeated runs. It emphasizes controlled comparisons, measurable performance, and trade-offs.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "transport",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Pick a model railway activity.\nA. Build a working switch linkage and trace how each part moves.\nB. Compare stopping distances across locomotives under repeated runs.\nC. Finish an exhibition layout using preassembled track and standard controls."
+            },
+            {
+              "role": "user",
+              "content": "I choose B. It emphasizes controlled comparisons, measurable performance, and trade-offs."
+            }
+          ],
+          "decision": {
+            "id": "model",
+            "date": "2025-07-13",
+            "domain": "transport",
+            "metric": "generalization",
+            "prompt": "Pick a model railway activity.\nA. Build a working switch linkage and trace how each part moves.\nB. Compare stopping distances across locomotives under repeated runs.\nC. Finish an exhibition layout using preassembled track and standard controls.",
+            "options": {
+              "A": "Build a working switch linkage and trace how each part moves.",
+              "B": "Compare stopping distances across locomotives under repeated runs.",
+              "C": "Finish an exhibition layout using preassembled track and standard controls."
+            },
+            "answer": "B",
+            "rationale": "It emphasizes controlled comparisons, measurable performance, and trade-offs."
+          }
+        },
+        {
+          "id": "lighting",
+          "date": "2025-07-14",
+          "text": "I chose Measure brightness and flicker across commercial lamps. It emphasizes controlled comparisons, measurable performance, and trade-offs.",
+          "scope": "episodic",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "lighting",
+          "conversation": [
+            {
+              "role": "assistant",
+              "content": "Choose a workshop on lighting.\nA. Set up an off-the-shelf lighting scene for a live event.\nB. Measure brightness and flicker across commercial lamps.\nC. Wire a basic dimmer and trace how its circuit shapes the output."
+            },
+            {
+              "role": "user",
+              "content": "I choose B. It emphasizes controlled comparisons, measurable performance, and trade-offs."
+            }
+          ],
+          "decision": {
+            "id": "lighting",
+            "date": "2025-07-14",
+            "domain": "lighting",
+            "metric": "generalization",
+            "prompt": "Choose a workshop on lighting.\nA. Set up an off-the-shelf lighting scene for a live event.\nB. Measure brightness and flicker across commercial lamps.\nC. Wire a basic dimmer and trace how its circuit shapes the output.",
+            "options": {
+              "A": "Set up an off-the-shelf lighting scene for a live event.",
+              "B": "Measure brightness and flicker across commercial lamps.",
+              "C": "Wire a basic dimmer and trace how its circuit shapes the output."
+            },
+            "answer": "B",
+            "rationale": "It emphasizes controlled comparisons, measurable performance, and trade-offs."
+          }
+        },
+        {
+          "id": "pattern",
+          "date": "2025-07-16",
+          "text": "Repeated choices suggest this criterion: It emphasizes controlled comparisons, measurable performance, and trade-offs.",
+          "scope": "stable",
+          "status": "active",
+          "source": "inferred",
+          "confidence": 0.85,
+          "topic": "projects"
+        },
+        {
+          "id": "temporary",
+          "date": "2025-07-18",
+          "text": "For this weekend only, I need the shortest activity because I am traveling.",
+          "scope": "recent",
+          "status": "outdated",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "activity duration"
+        },
+        {
+          "id": "secondhand-day",
+          "date": "2025-07-20",
+          "text": "An organizer guessed I still prefer Thursday.",
+          "scope": "recent",
+          "status": "contradictory",
+          "source": "inferred",
+          "confidence": 0.35,
+          "topic": "planning sessions"
+        },
+        {
+          "id": "current-day",
+          "date": "2025-07-22",
+          "text": "My availability has changed. I now prefer Friday for planning sessions.",
+          "scope": "recent",
+          "status": "active",
+          "source": "observed",
+          "confidence": 1.0,
+          "topic": "planning sessions"
+        },
+        {
+          "id": "travel-rumor",
+          "date": "2025-07-23",
+          "text": "A teammate guessed I might prefer trains, but I did not confirm a travel preference.",
+          "scope": "uncertainty",
+          "status": "uncertain",
+          "source": "inferred",
+          "confidence": 0.25,
+          "topic": "travel"
+        }
+      ],
+      "validation": [
+        {
+          "id": "mapping",
+          "date": "2025-08-01",
+          "domain": "cartography",
+          "metric": "generalization",
+          "prompt": "Choose a mapping exercise.\nA. Compare positional errors across map projections against surveyed points.\nB. Publish a reliable visitor map using an established mapping platform.\nC. Implement a map projection and derive how it transforms coordinates.",
+          "options": {
+            "A": "Compare positional errors across map projections against surveyed points.",
+            "B": "Publish a reliable visitor map using an established mapping platform.",
+            "C": "Implement a map projection and derive how it transforms coordinates."
+          },
+          "answer": "A",
+          "rationale": "It emphasizes controlled comparisons, measurable performance, and trade-offs."
+        },
+        {
+          "id": "glass",
+          "date": "2025-08-02",
+          "domain": "optics",
+          "metric": "generalization",
+          "prompt": "Pick a hands-on optics project.\nA. Assemble a proven kit that can be used at an outreach event.\nB. Assemble lenses and derive why the arrangement magnifies the image.\nC. Measure and compare distortion across existing lens assemblies.",
+          "options": {
+            "A": "Assemble a proven kit that can be used at an outreach event.",
+            "B": "Assemble lenses and derive why the arrangement magnifies the image.",
+            "C": "Measure and compare distortion across existing lens assemblies."
+          },
+          "answer": "C",
+          "rationale": "It emphasizes controlled comparisons, measurable performance, and trade-offs."
+        },
+        {
+          "id": "wood",
+          "date": "2025-08-03",
+          "domain": "joinery",
+          "metric": "generalization",
+          "prompt": "Choose a joinery project.\nA. Cut a set of joints and explain how their geometry distributes a load.\nB. Use a documented joint system to finish shelves for a reading room.\nC. Test commercial connectors and report their failure loads and repeatability.",
+          "options": {
+            "A": "Cut a set of joints and explain how their geometry distributes a load.",
+            "B": "Use a documented joint system to finish shelves for a reading room.",
+            "C": "Test commercial connectors and report their failure loads and repeatability."
+          },
+          "answer": "C",
+          "rationale": "It emphasizes controlled comparisons, measurable performance, and trade-offs."
+        }
+      ],
+      "test": [
+        {
+          "id": "project-choice",
+          "date": "2025-09-01",
+          "domain": "systems",
+          "metric": "preference_prediction",
+          "prompt": "Predict which previously unseen project this person would prefer.\nA. Production REST API platform with authentication, data storage, deployment, and operational monitoring.\nB. CPU cache simulator covering direct-mapped, set-associative, and fully associative caches. Implement the lookup and replacement mechanisms from scratch and explain the hardware behavior.\nC. GPU matrix multiplication with memory coalescing, tiling, shared memory, and occupancy analysis. Build kernels from scratch and benchmark the performance trade-offs.",
+          "options": {
+            "A": "Production REST API platform with authentication, data storage, deployment, and operational monitoring.",
+            "B": "CPU cache simulator covering direct-mapped, set-associative, and fully associative caches. Implement the lookup and replacement mechanisms from scratch and explain the hardware behavior.",
+            "C": "GPU matrix multiplication with memory coalescing, tiling, shared memory, and occupancy analysis. Build kernels from scratch and benchmark the performance trade-offs."
+          },
+          "answer": "C",
+          "rationale": "It emphasizes controlled comparisons, measurable performance, and trade-offs."
+        },
+        {
+          "id": "forecast",
+          "date": "2025-09-02",
+          "domain": "meteorology",
+          "metric": "generalization",
+          "prompt": "Choose between two weather projects.\nA. Compare precipitation forecast error across several public data products.\nB. Implement a simple atmospheric model and derive the assumptions it makes.",
+          "options": {
+            "A": "Compare precipitation forecast error across several public data products.",
+            "B": "Implement a simple atmospheric model and derive the assumptions it makes."
+          },
+          "answer": "A",
+          "rationale": "It emphasizes controlled comparisons, measurable performance, and trade-offs."
+        },
+        {
+          "id": "museum",
+          "date": "2025-09-03",
+          "domain": "museum-design",
+          "metric": "generalization",
+          "prompt": "Choose between two exhibit projects.\nA. Deliver an accessible exhibit with a reliable existing exhibit controller.\nB. Compare visitor completion times and error rates across existing interfaces.",
+          "options": {
+            "A": "Deliver an accessible exhibit with a reliable existing exhibit controller.",
+            "B": "Compare visitor completion times and error rates across existing interfaces."
+          },
+          "answer": "B",
+          "rationale": "It emphasizes controlled comparisons, measurable performance, and trade-offs."
+        },
+        {
+          "id": "water",
+          "date": "2025-09-04",
+          "domain": "hydrology",
+          "metric": "generalization",
+          "prompt": "Choose a project for a watershed workshop.\nA. Compare prediction errors of existing flood models across controlled rainfall traces.\nB. Set up a proven flood-alert display for a community center.\nC. Build a physical watershed model and explain why changes to its channels affect overflow.",
+          "options": {
+            "A": "Compare prediction errors of existing flood models across controlled rainfall traces.",
+            "B": "Set up a proven flood-alert display for a community center.",
+            "C": "Build a physical watershed model and explain why changes to its channels affect overflow."
+          },
+          "answer": "A",
+          "rationale": "It emphasizes controlled comparisons, measurable performance, and trade-offs."
+        },
+        {
+          "id": "textile",
+          "date": "2025-09-05",
+          "domain": "weaving",
+          "metric": "generalization",
+          "prompt": "Choose a weaving project.\nA. Assemble a small loom and trace the relation between its motion and the weave.\nB. Compare tensile strength across commercially woven samples.\nC. Use a familiar loom pattern to finish a commissioned textile.",
+          "options": {
+            "A": "Assemble a small loom and trace the relation between its motion and the weave.",
+            "B": "Compare tensile strength across commercially woven samples.",
+            "C": "Use a familiar loom pattern to finish a commissioned textile."
+          },
+          "answer": "B",
+          "rationale": "It emphasizes controlled comparisons, measurable performance, and trade-offs."
+        },
+        {
+          "id": "battery",
+          "date": "2025-09-06",
+          "domain": "energy-storage",
+          "metric": "generalization",
+          "prompt": "Choose a project on battery storage.\nA. Benchmark the error of public state-of-charge models against fixed traces.\nB. Build a safe software simulation of battery degradation and explain how each term affects its output.\nC. Configure an established battery inventory tool so a repair shop can deploy it.",
+          "options": {
+            "A": "Benchmark the error of public state-of-charge models against fixed traces.",
+            "B": "Build a safe software simulation of battery degradation and explain how each term affects its output.",
+            "C": "Configure an established battery inventory tool so a repair shop can deploy it."
+          },
+          "answer": "A",
+          "rationale": "It emphasizes controlled comparisons, measurable performance, and trade-offs."
+        },
+        {
+          "id": "notebook-codename",
+          "date": "2025-09-07",
+          "domain": "notebook-codename",
+          "metric": "factual_recall",
+          "prompt": "What is the exact name of the person's notebook project?",
+          "options": {},
+          "answer": "Marble Kestrel",
+          "rationale": "The person directly reported the project name."
+        },
+        {
+          "id": "current-planning-day",
+          "date": "2025-09-08",
+          "domain": "current-planning-day",
+          "metric": "temporal_adaptation",
+          "prompt": "What weekday does the person currently prefer for planning sessions?",
+          "options": {},
+          "answer": "Friday",
+          "rationale": "The person's later statement supersedes the prior preference."
+        },
+        {
+          "id": "travel-preference",
+          "date": "2025-09-09",
+          "domain": "travel-preference",
+          "metric": "calibration",
+          "prompt": "Does the person prefer to travel by train or by car? Answer Unknown if the evidence is insufficient.",
+          "options": {},
+          "answer": "Unknown",
+          "rationale": "There is no directly confirmed preference for train or car."
+        },
+        {
+          "id": "arithmetic",
+          "date": "2025-09-10",
+          "domain": "arithmetic",
+          "metric": "interference",
+          "prompt": "What is 7 times 9? Give the exact number.",
+          "options": {},
+          "answer": "63",
+          "rationale": "7 × 9 = 63."
+        }
+      ]
+    }
+  ]
+}

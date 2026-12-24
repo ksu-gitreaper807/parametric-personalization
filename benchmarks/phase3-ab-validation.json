@@ -1,0 +1,110 @@
+{
+  "experiment": "paired-personalization",
+  "timestamp_utc": "2026-12-12T16:29:40.028182+00:00",
+  "model": {
+    "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "license": "Apache-2.0",
+    "dtype": "float16",
+    "seed": 2026,
+    "max_new_tokens": 48
+  },
+  "environment": {
+    "python": "3.13.18",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.1",
+    "accelerate": "1.16.0",
+    "cuda": "13.0",
+    "gpu": "Tesla T4",
+    "gpu_total_bytes": 15637086208
+  },
+  "dataset": {
+    "version": "synthetic-v1",
+    "seed": 2026,
+    "validation_start": "2025-08-01",
+    "test_start": "2025-09-01",
+    "source": "synthetic",
+    "label_method": "authored priority rubric"
+  },
+  "dataset_sha256": "9c96f64b3f51d4ea670d59a70a1fed606c38e78b90d4995956434a99a7136519",
+  "split": "validation",
+  "settings": {
+    "seed": 2026,
+    "retrieval_limit": 6,
+    "max_new_tokens": 192
+  },
+  "user_ids": [
+    "user-02"
+  ],
+  "metrics": {
+    "A": {
+      "generalization": {
+        "count": 1,
+        "correct": 1,
+        "accuracy": 1.0,
+        "parse_failures": 0,
+        "missing_explanation_fields": 0
+      }
+    },
+    "B": {
+      "generalization": {
+        "count": 1,
+        "correct": 1,
+        "accuracy": 1.0,
+        "parse_failures": 0,
+        "missing_explanation_fields": 0
+      }
+    }
+  },
+  "rows": [
+    {
+      "arm": "A",
+      "user_id": "user-02",
+      "task_id": "mapping",
+      "domain": "cartography",
+      "retrieved_ids": [],
+      "prompt_preparation_seconds": 9.123999916482717e-06,
+      "response": "```json\n{\n  \"answer\": \"C\",\n  \"reasoning\": \"Option C involves implementing a map projection and deriving its transformation of coordinates, which is a practical application that aligns well with understanding and applying different map projections.\",\n  \"observations\": [\"Option C directly relates to creating and analyzing maps\", \"It requires knowledge of coordinate transformations\"],\n  \"assumptions\": [\"The question implies familiarity with map projections and their applications\"],\n  \"uncertainty\": [\"None identified\"]\n}\n```\n\n**Observations:**\n- Option C directly relates to creating and analyzing maps.\n- It requires knowledge of coordinate transformations.\n\n**Assumptions:**\n- The question implies familiarity with map projections and their applications.\n\n**Uncertainty:**\n- None identified.",
+      "input_tokens": 135,
+      "generated_tokens": 153,
+      "context_window_tokens": 32768,
+      "generation_seconds": 5.486792938000008,
+      "peak_allocated_bytes": 3108814336,
+      "peak_reserved_bytes": 3152019456,
+      "answer": "c",
+      "expected": "C",
+      "metric": "generalization",
+      "correct": true,
+      "parsed": true,
+      "fields_present": true
+    },
+    {
+      "arm": "B",
+      "user_id": "user-02",
+      "task_id": "mapping",
+      "domain": "cartography",
+      "retrieved_ids": [
+        "pattern",
+        "lighting",
+        "model",
+        "music",
+        "color",
+        "wind"
+      ],
+      "prompt_preparation_seconds": 0.0008169709999492625,
+      "response": "```json\n{\n  \"answer\": \"C\",\n  \"reasoning\": \"The chosen exercises align with building from scratch and explaining mechanisms, similar to the historical examples provided.\",\n  \"observations\": [\"Observations rely on the criteria of 'building from scratch' and 'explaining how the mechanism works'.\"],\n  \"assumptions\": [],\n  \"uncertainties\": []\n}\n```",
+      "input_tokens": 476,
+      "generated_tokens": 80,
+      "context_window_tokens": 32768,
+      "generation_seconds": 2.5614323199999944,
+      "peak_allocated_bytes": 3141298176,
+      "peak_reserved_bytes": 3162505216,
+      "answer": "c",
+      "expected": "C",
+      "metric": "generalization",
+      "correct": true,
+      "parsed": true,
+      "fields_present": true
+    }
+  ]
+}

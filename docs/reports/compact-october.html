@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Experiments in selective weight updates for language model personalization.">
+<title>October compact context comparison</title><link rel="stylesheet" href="../archive.css"></head>
+<body><header><nav aria-label="Archive navigation"><a class="brand" href="../index.html">Parametric personalization</a>
+<a href="../index.html#reports">Reports</a><a href="../index.html#downloads">Downloads</a>
+<a href="../chat.html">Research chat</a><a href="https://github.com/ksu-gitreaper807/parametric-personalization">Source on GitHub</a></nav></header>
+<main class="document"><p class="chapter"><a href="https://github.com/ksu-gitreaper807/parametric-personalization/blob/main/benchmarks/compact-october.md">View source Markdown</a></p>
+<h1 id="joint-compute-context-and-answers-pilot">Joint compute, context, and answers pilot</h1>
+<p>36 October questions per arm on Tesla T4. The <a href="joint-study.html">prospective protocol</a> defines the gates and the measured intervals.</p>
+<table>
+<thead>
+<tr>
+<th>Policy</th>
+<th style="text-align: right;">Prompt tokens</th>
+<th style="text-align: right;">Generated tokens</th>
+<th style="text-align: right;">CUDA generation (s)</th>
+<th style="text-align: right;">Request sum (s)</th>
+<th style="text-align: right;">Median request (s)</th>
+<th style="text-align: right;">Strict</th>
+<th style="text-align: right;">Recovered</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Full retrieval</td>
+<td style="text-align: right;">14,967</td>
+<td style="text-align: right;">3,228</td>
+<td style="text-align: right;">108.895</td>
+<td style="text-align: right;">109.913</td>
+<td style="text-align: right;">3.064</td>
+<td style="text-align: right;">27/36</td>
+<td style="text-align: right;">28/36</td>
+</tr>
+<tr>
+<td>Compact retrieval</td>
+<td style="text-align: right;">8,254</td>
+<td style="text-align: right;">4,402</td>
+<td style="text-align: right;">150.363</td>
+<td style="text-align: right;">151.366</td>
+<td style="text-align: right;">4.203</td>
+<td style="text-align: right;">0/36</td>
+<td style="text-align: right;">0/36</td>
+</tr>
+<tr>
+<td>Compact hybrid</td>
+<td style="text-align: right;">8,254</td>
+<td style="text-align: right;">4,234</td>
+<td style="text-align: right;">183.091</td>
+<td style="text-align: right;">183.179</td>
+<td style="text-align: right;">5.075</td>
+<td style="text-align: right;">1/36</td>
+<td style="text-align: right;">1/36</td>
+</tr>
+</tbody>
+</table>
+<h2 id="paired-effects-against-full-retrieval">Paired effects against full retrieval</h2>
+<table>
+<thead>
+<tr>
+<th>Policy</th>
+<th style="text-align: right;">Median prompt tokens freed</th>
+<th style="text-align: right;">Window freed</th>
+<th style="text-align: right;">Median request delta (s)</th>
+<th style="text-align: right;">Recovered wins</th>
+<th style="text-align: right;">Recovered ties</th>
+<th style="text-align: right;">Recovered losses</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Compact retrieval</td>
+<td style="text-align: right;">200.0</td>
+<td style="text-align: right;">0.610 percentage points</td>
+<td style="text-align: right;">+0.990</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">28</td>
+</tr>
+<tr>
+<td>Compact hybrid</td>
+<td style="text-align: right;">200.0</td>
+<td style="text-align: right;">0.610 percentage points</td>
+<td style="text-align: right;">+2.097</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">27</td>
+</tr>
+</tbody>
+</table>
+<h2 id="quality-by-task">Quality by task</h2>
+<table>
+<thead>
+<tr>
+<th>Task</th>
+<th style="text-align: right;">Full retrieval</th>
+<th style="text-align: right;">Compact retrieval</th>
+<th style="text-align: right;">Compact hybrid</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>calibration</td>
+<td style="text-align: right;">6/6</td>
+<td style="text-align: right;">0/6</td>
+<td style="text-align: right;">0/6</td>
+</tr>
+<tr>
+<td>factual recall</td>
+<td style="text-align: right;">6/6</td>
+<td style="text-align: right;">0/6</td>
+<td style="text-align: right;">1/6</td>
+</tr>
+<tr>
+<td>generalization</td>
+<td style="text-align: right;">13/18</td>
+<td style="text-align: right;">0/18</td>
+<td style="text-align: right;">0/18</td>
+</tr>
+<tr>
+<td>temporal adaptation</td>
+<td style="text-align: right;">3/6</td>
+<td style="text-align: right;">0/6</td>
+<td style="text-align: right;">0/6</td>
+</tr>
+</tbody>
+</table>
+<h2 id="joint-gate">Joint gate</h2>
+<table>
+<thead>
+<tr>
+<th>Policy</th>
+<th>Context saved</th>
+<th>Compute saved</th>
+<th>Better answers</th>
+<th>All three</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Compact retrieval</td>
+<td>pass</td>
+<td>fail</td>
+<td>fail</td>
+<td>fail</td>
+</tr>
+<tr>
+<td>Compact hybrid</td>
+<td>pass</td>
+<td>fail</td>
+<td>fail</td>
+<td>fail</td>
+</tr>
+</tbody>
+</table>
+<h2 id="adapter-amortization">Adapter amortization</h2>
+<p>Compact hybrid adds 42.14 seconds of recorded initial adapter loading and prior training-loop time across six profiles. The projected wall-time break-even is no payback at the observed serving cost. This uses the same request mix and excludes future retraining, model startup, and calibration.
+Including this one-time cost, the observed workload totals 225.32 seconds for compact hybrid and 109.91 seconds for full retrieval.</p></main><footer>Built with Qwen · <a href="https://github.com/ksu-gitreaper807/parametric-personalization/tree/main/licenses">Upstream model licenses</a></footer></body></html>

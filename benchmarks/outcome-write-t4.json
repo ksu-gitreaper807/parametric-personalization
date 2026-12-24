@@ -1,0 +1,4301 @@
+{
+  "experiment": "execution-outcome-literal-write-v1",
+  "model": {
+    "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "license": "Apache-2.0",
+    "dtype": "float16",
+    "seed": 2026,
+    "max_new_tokens": 48
+  },
+  "environment": {
+    "python": "3.13.18",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.1",
+    "accelerate": "1.16.0",
+    "cuda": "13.0",
+    "gpu": "Tesla T4",
+    "gpu_total_bytes": 15637086208
+  },
+  "settings": {
+    "gate_width": 192,
+    "gate_hidden": 48,
+    "gate_epochs": 48,
+    "gate_lr": 0.005,
+    "write_budget": 4,
+    "write_cost": 0.015,
+    "infonce_weight": 0.35,
+    "infonce_temperature": 0.35,
+    "writer_rank": 8,
+    "writer_alpha": 16,
+    "writer_steps": 32,
+    "writer_lr": 0.002,
+    "target_modules": [
+      "q_proj",
+      "v_proj"
+    ],
+    "max_sequence_tokens": 192,
+    "max_new_tokens": 48,
+    "seed": 2026
+  },
+  "corpus_sha256": "fccb3addb80387bcc6412602158cae02483ddb3b668d1d20fcd15ebdc77fd095",
+  "train_repos": [
+    "basalt",
+    "elm",
+    "fern",
+    "grove",
+    "lagoon",
+    "orbit"
+  ],
+  "validation_repos": [
+    "harbor",
+    "spruce"
+  ],
+  "test_repos": [
+    "cedar",
+    "lotus",
+    "ridge",
+    "shale"
+  ],
+  "base_digest_before": "fdf003e3fecca614b5f4cd70e02a7a0f7e28f9422bcd4fb509dcb025a8a4470a",
+  "base_digest_after": "fdf003e3fecca614b5f4cd70e02a7a0f7e28f9422bcd4fb509dcb025a8a4470a",
+  "gate_label_creation_seconds": 1.7464876509998248,
+  "gate_training": {
+    "outcome-bce": {
+      "training_seconds": 0.5727342469999712,
+      "trace": [
+        {
+          "epoch": 1,
+          "bce": 0.6429570217927297,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 2,
+          "bce": 0.4838644663492839,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 3,
+          "bce": 0.32206009328365326,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 4,
+          "bce": 0.1882886290550232,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 5,
+          "bce": 0.10342047487696011,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 6,
+          "bce": 0.05543140880763531,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 7,
+          "bce": 0.0308154687906305,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 8,
+          "bce": 0.018424011456469696,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 9,
+          "bce": 0.012454531310747067,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 10,
+          "bce": 0.008923215325921774,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 11,
+          "bce": 0.006913523189723492,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 12,
+          "bce": 0.005675671699767311,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 13,
+          "bce": 0.004828881472349167,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 14,
+          "bce": 0.004184611258096993,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 15,
+          "bce": 0.003718308755196631,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 16,
+          "bce": 0.003340195476387938,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 17,
+          "bce": 0.003025001031346619,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 18,
+          "bce": 0.0027640307089313865,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 19,
+          "bce": 0.0025398378493264318,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 20,
+          "bce": 0.0023486180774246654,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 21,
+          "bce": 0.002181093984593948,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 22,
+          "bce": 0.0020267012102218964,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 23,
+          "bce": 0.0018940851053533454,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 24,
+          "bce": 0.0017705937304223578,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 25,
+          "bce": 0.0016632204642519355,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 26,
+          "bce": 0.0015666447191809614,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 27,
+          "bce": 0.0014738515601493418,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 28,
+          "bce": 0.001392459652076165,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 29,
+          "bce": 0.001318375327779601,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 30,
+          "bce": 0.0012482077193756898,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 31,
+          "bce": 0.0011830255777264635,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 32,
+          "bce": 0.0011249480303376913,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 33,
+          "bce": 0.0010719576578897734,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 34,
+          "bce": 0.001021988030212621,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 35,
+          "bce": 0.0009743039651463429,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 36,
+          "bce": 0.0009325271821580827,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 37,
+          "bce": 0.0008911944072072705,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 38,
+          "bce": 0.0008533713504827271,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 39,
+          "bce": 0.0008181009422211597,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 40,
+          "bce": 0.0007850192196201533,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 41,
+          "bce": 0.0007544806382308403,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 42,
+          "bce": 0.0007252527478461465,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 43,
+          "bce": 0.0006981176071955512,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 44,
+          "bce": 0.0006725944112986326,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 45,
+          "bce": 0.0006479447183664888,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 46,
+          "bce": 0.0006242401820297042,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 47,
+          "bce": 0.0006027475756127387,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 48,
+          "bce": 0.0005825081461807713,
+          "infonce": 0.0
+        }
+      ],
+      "validation": {
+        "harbor": {
+          "selected": [
+            "implementation",
+            "report",
+            "workflow"
+          ],
+          "useful": [
+            "current",
+            "implementation",
+            "report",
+            "workflow"
+          ],
+          "selected_useful": 3,
+          "selected_failed": 0
+        },
+        "spruce": {
+          "selected": [
+            "implementation",
+            "report",
+            "workflow"
+          ],
+          "useful": [
+            "current",
+            "implementation",
+            "report",
+            "workflow"
+          ],
+          "selected_useful": 3,
+          "selected_failed": 0
+        }
+      }
+    },
+    "outcome-infonce": {
+      "training_seconds": 0.5385149880003155,
+      "trace": [
+        {
+          "epoch": 1,
+          "bce": 0.6474236448605856,
+          "infonce": 0.7760969549417496
+        },
+        {
+          "epoch": 2,
+          "bce": 0.4905231048663457,
+          "infonce": 0.162859366585811
+        },
+        {
+          "epoch": 3,
+          "bce": 0.3467126836379369,
+          "infonce": 0.02320047530035178
+        },
+        {
+          "epoch": 4,
+          "bce": 0.22761901964743933,
+          "infonce": 0.003034969170888265
+        },
+        {
+          "epoch": 5,
+          "bce": 0.14523485551277796,
+          "infonce": 0.0004286070664723714
+        },
+        {
+          "epoch": 6,
+          "bce": 0.09286397074659665,
+          "infonce": 6.238619486490886e-05
+        },
+        {
+          "epoch": 7,
+          "bce": 0.06153978034853935,
+          "infonce": 8.414189020792643e-06
+        },
+        {
+          "epoch": 8,
+          "bce": 0.04226880148053169,
+          "infonce": 8.940696716308594e-07
+        },
+        {
+          "epoch": 9,
+          "bce": 0.030725824646651745,
+          "infonce": 1.7881393432617188e-07
+        },
+        {
+          "epoch": 10,
+          "bce": 0.022940131835639477,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 11,
+          "bce": 0.01790388518323501,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 12,
+          "bce": 0.014476231609781584,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 13,
+          "bce": 0.012076772438983122,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 14,
+          "bce": 0.010270086117088795,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 15,
+          "bce": 0.008935253756741682,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 16,
+          "bce": 0.007870979451884827,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 17,
+          "bce": 0.007004751591011882,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 18,
+          "bce": 0.006301789466912548,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 19,
+          "bce": 0.00570412694166104,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 20,
+          "bce": 0.0052062148073067265,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 21,
+          "bce": 0.004779044693956773,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 22,
+          "bce": 0.0043952435565491514,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 23,
+          "bce": 0.004068976384587586,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 24,
+          "bce": 0.0037719992687925696,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 25,
+          "bce": 0.0035166113326946893,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 26,
+          "bce": 0.003288866253569722,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 27,
+          "bce": 0.0030728793159748116,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 28,
+          "bce": 0.002885161549784243,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 29,
+          "bce": 0.0027160494355484843,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 30,
+          "bce": 0.002558367016414801,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 31,
+          "bce": 0.0024133710733925304,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 32,
+          "bce": 0.002284745181289812,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 33,
+          "bce": 0.0021671669674105942,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 34,
+          "bce": 0.0020576769990536072,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 35,
+          "bce": 0.001954283390659839,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 36,
+          "bce": 0.0018636514238702755,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 37,
+          "bce": 0.0017749244968096416,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 38,
+          "bce": 0.0016940642575112481,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 39,
+          "bce": 0.0016190385407147307,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 40,
+          "bce": 0.0015492004458792508,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 41,
+          "bce": 0.0014846080642503996,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 42,
+          "bce": 0.0014231912597703438,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 43,
+          "bce": 0.0013663752276139955,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 44,
+          "bce": 0.0013133474470426638,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 45,
+          "bce": 0.0012617526420702536,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 46,
+          "bce": 0.0012129454989917576,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 47,
+          "bce": 0.0011687477041656773,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 48,
+          "bce": 0.0011270036144802968,
+          "infonce": 0.0
+        }
+      ],
+      "validation": {
+        "harbor": {
+          "selected": [
+            "implementation",
+            "report",
+            "workflow"
+          ],
+          "useful": [
+            "current",
+            "implementation",
+            "report",
+            "workflow"
+          ],
+          "selected_useful": 3,
+          "selected_failed": 0
+        },
+        "spruce": {
+          "selected": [
+            "implementation",
+            "report",
+            "workflow"
+          ],
+          "useful": [
+            "current",
+            "implementation",
+            "report",
+            "workflow"
+          ],
+          "selected_useful": 3,
+          "selected_failed": 0
+        }
+      }
+    }
+  },
+  "writers": {
+    "cedar": {
+      "all-writes": {
+        "selected": [
+          "current",
+          "example-path",
+          "guess",
+          "implementation",
+          "legacy",
+          "report",
+          "temporary",
+          "workflow"
+        ],
+        "useful": [
+          "current",
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "selected_useful": 4,
+        "selected_failed": 4,
+        "writer_seconds": 10.790013443000134,
+        "writer_peak_allocated_bytes": 6501426688,
+        "examples_per_step": 8,
+        "steps": 32,
+        "initial_loss": 4.016172885894775,
+        "final_loss": 0.053845882415771484,
+        "adapter_bytes": 4370128,
+        "artifact": "cedar/c3eb84ab03be/adapter.safetensors",
+        "reused_in_trial": false
+      },
+      "outcome-bce": {
+        "selected": [
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "useful": [
+          "current",
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "selected_useful": 3,
+        "selected_failed": 0,
+        "writer_seconds": 5.162339003999932,
+        "writer_peak_allocated_bytes": 4293840896,
+        "examples_per_step": 3,
+        "steps": 32,
+        "initial_loss": 3.7879528999328613,
+        "final_loss": 9.847294131759554e-05,
+        "adapter_bytes": 4370128,
+        "artifact": "cedar/88b37be7f3f8/adapter.safetensors",
+        "reused_in_trial": false
+      },
+      "outcome-infonce": {
+        "selected": [
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "useful": [
+          "current",
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "selected_useful": 3,
+        "selected_failed": 0,
+        "writer_seconds": 5.162339003999932,
+        "writer_peak_allocated_bytes": 4293840896,
+        "examples_per_step": 3,
+        "steps": 32,
+        "initial_loss": 3.7879528999328613,
+        "final_loss": 9.847294131759554e-05,
+        "adapter_bytes": 4370128,
+        "artifact": "cedar/88b37be7f3f8/adapter.safetensors",
+        "reused_in_trial": true
+      },
+      "oracle-write": {
+        "selected": [
+          "current",
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "useful": [
+          "current",
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "selected_useful": 4,
+        "selected_failed": 0,
+        "writer_seconds": 6.011088434000158,
+        "writer_peak_allocated_bytes": 4809999872,
+        "examples_per_step": 4,
+        "steps": 32,
+        "initial_loss": 3.960408926010132,
+        "final_loss": 0.0002465803408995271,
+        "adapter_bytes": 4370128,
+        "artifact": "cedar/c1390e111067/adapter.safetensors",
+        "reused_in_trial": false
+      }
+    },
+    "lotus": {
+      "all-writes": {
+        "selected": [
+          "current",
+          "example-path",
+          "guess",
+          "implementation",
+          "legacy",
+          "report",
+          "temporary",
+          "workflow"
+        ],
+        "useful": [
+          "current",
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "selected_useful": 4,
+        "selected_failed": 4,
+        "writer_seconds": 11.012766139000178,
+        "writer_peak_allocated_bytes": 6507963904,
+        "examples_per_step": 8,
+        "steps": 32,
+        "initial_loss": 4.050407886505127,
+        "final_loss": 0.055747684091329575,
+        "adapter_bytes": 4370128,
+        "artifact": "lotus/c3eb84ab03be/adapter.safetensors",
+        "reused_in_trial": false
+      },
+      "outcome-bce": {
+        "selected": [
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "useful": [
+          "current",
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "selected_useful": 3,
+        "selected_failed": 0,
+        "writer_seconds": 4.806456775999777,
+        "writer_peak_allocated_bytes": 4300378112,
+        "examples_per_step": 3,
+        "steps": 32,
+        "initial_loss": 3.5846078395843506,
+        "final_loss": 8.206068014260381e-05,
+        "adapter_bytes": 4370128,
+        "artifact": "lotus/88b37be7f3f8/adapter.safetensors",
+        "reused_in_trial": false
+      },
+      "outcome-infonce": {
+        "selected": [
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "useful": [
+          "current",
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "selected_useful": 3,
+        "selected_failed": 0,
+        "writer_seconds": 4.806456775999777,
+        "writer_peak_allocated_bytes": 4300378112,
+        "examples_per_step": 3,
+        "steps": 32,
+        "initial_loss": 3.5846078395843506,
+        "final_loss": 8.206068014260381e-05,
+        "adapter_bytes": 4370128,
+        "artifact": "lotus/88b37be7f3f8/adapter.safetensors",
+        "reused_in_trial": true
+      },
+      "oracle-write": {
+        "selected": [
+          "current",
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "useful": [
+          "current",
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "selected_useful": 4,
+        "selected_failed": 0,
+        "writer_seconds": 6.276038840999718,
+        "writer_peak_allocated_bytes": 4816537088,
+        "examples_per_step": 4,
+        "steps": 32,
+        "initial_loss": 3.9516408443450928,
+        "final_loss": 0.00011375395843060687,
+        "adapter_bytes": 4370128,
+        "artifact": "lotus/c1390e111067/adapter.safetensors",
+        "reused_in_trial": false
+      }
+    },
+    "ridge": {
+      "all-writes": {
+        "selected": [
+          "current",
+          "example-path",
+          "guess",
+          "implementation",
+          "legacy",
+          "report",
+          "temporary",
+          "workflow"
+        ],
+        "useful": [
+          "current",
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "selected_useful": 4,
+        "selected_failed": 4,
+        "writer_seconds": 11.784749608999846,
+        "writer_peak_allocated_bytes": 6507963904,
+        "examples_per_step": 8,
+        "steps": 32,
+        "initial_loss": 4.1062493324279785,
+        "final_loss": 0.05375521630048752,
+        "adapter_bytes": 4370128,
+        "artifact": "ridge/c3eb84ab03be/adapter.safetensors",
+        "reused_in_trial": false
+      },
+      "outcome-bce": {
+        "selected": [
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "useful": [
+          "current",
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "selected_useful": 3,
+        "selected_failed": 0,
+        "writer_seconds": 5.086319105999792,
+        "writer_peak_allocated_bytes": 4300378112,
+        "examples_per_step": 3,
+        "steps": 32,
+        "initial_loss": 3.9770028591156006,
+        "final_loss": 8.718289609532803e-05,
+        "adapter_bytes": 4370128,
+        "artifact": "ridge/88b37be7f3f8/adapter.safetensors",
+        "reused_in_trial": false
+      },
+      "outcome-infonce": {
+        "selected": [
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "useful": [
+          "current",
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "selected_useful": 3,
+        "selected_failed": 0,
+        "writer_seconds": 5.086319105999792,
+        "writer_peak_allocated_bytes": 4300378112,
+        "examples_per_step": 3,
+        "steps": 32,
+        "initial_loss": 3.9770028591156006,
+        "final_loss": 8.718289609532803e-05,
+        "adapter_bytes": 4370128,
+        "artifact": "ridge/88b37be7f3f8/adapter.safetensors",
+        "reused_in_trial": true
+      },
+      "oracle-write": {
+        "selected": [
+          "current",
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "useful": [
+          "current",
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "selected_useful": 4,
+        "selected_failed": 0,
+        "writer_seconds": 6.555538723000154,
+        "writer_peak_allocated_bytes": 4816537088,
+        "examples_per_step": 4,
+        "steps": 32,
+        "initial_loss": 4.0502495765686035,
+        "final_loss": 9.996902372222394e-05,
+        "adapter_bytes": 4370128,
+        "artifact": "ridge/c1390e111067/adapter.safetensors",
+        "reused_in_trial": false
+      }
+    },
+    "shale": {
+      "all-writes": {
+        "selected": [
+          "current",
+          "example-path",
+          "guess",
+          "implementation",
+          "legacy",
+          "report",
+          "temporary",
+          "workflow"
+        ],
+        "useful": [
+          "current",
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "selected_useful": 4,
+        "selected_failed": 4,
+        "writer_seconds": 12.932759633000387,
+        "writer_peak_allocated_bytes": 6507963904,
+        "examples_per_step": 8,
+        "steps": 32,
+        "initial_loss": 3.924302577972412,
+        "final_loss": 0.05487966910004616,
+        "adapter_bytes": 4370128,
+        "artifact": "shale/c3eb84ab03be/adapter.safetensors",
+        "reused_in_trial": false
+      },
+      "outcome-bce": {
+        "selected": [
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "useful": [
+          "current",
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "selected_useful": 3,
+        "selected_failed": 0,
+        "writer_seconds": 5.430804805999742,
+        "writer_peak_allocated_bytes": 4300378112,
+        "examples_per_step": 3,
+        "steps": 32,
+        "initial_loss": 3.162943124771118,
+        "final_loss": 7.439484761562198e-05,
+        "adapter_bytes": 4370128,
+        "artifact": "shale/88b37be7f3f8/adapter.safetensors",
+        "reused_in_trial": false
+      },
+      "outcome-infonce": {
+        "selected": [
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "useful": [
+          "current",
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "selected_useful": 3,
+        "selected_failed": 0,
+        "writer_seconds": 5.430804805999742,
+        "writer_peak_allocated_bytes": 4300378112,
+        "examples_per_step": 3,
+        "steps": 32,
+        "initial_loss": 3.162943124771118,
+        "final_loss": 7.439484761562198e-05,
+        "adapter_bytes": 4370128,
+        "artifact": "shale/88b37be7f3f8/adapter.safetensors",
+        "reused_in_trial": true
+      },
+      "oracle-write": {
+        "selected": [
+          "current",
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "useful": [
+          "current",
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "selected_useful": 4,
+        "selected_failed": 0,
+        "writer_seconds": 7.069814587999645,
+        "writer_peak_allocated_bytes": 4816537088,
+        "examples_per_step": 4,
+        "steps": 32,
+        "initial_loss": 3.5905027389526367,
+        "final_loss": 0.00012714108743239194,
+        "adapter_bytes": 4370128,
+        "artifact": "shale/c1390e111067/adapter.safetensors",
+        "reused_in_trial": false
+      }
+    }
+  },
+  "test_event_outcomes": {
+    "cedar": {
+      "implementation": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "legacy": {
+        "ok": false,
+        "mechanism": "unit-tests",
+        "reason": "acceptance tests failed or did not run",
+        "tests_ran": 1
+      },
+      "report": {
+        "ok": true,
+        "mechanism": "artifact",
+        "reason": "expected report inspected",
+        "tests_ran": 0
+      },
+      "workflow": {
+        "ok": true,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "example-path": {
+        "ok": false,
+        "mechanism": "unit-tests",
+        "reason": "acceptance tests failed or did not run",
+        "tests_ran": 2
+      },
+      "current": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "temporary": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "action is not a fixture verification command",
+        "tests_ran": 0
+      },
+      "guess": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "meeting": {
+        "ok": false,
+        "mechanism": "no-action",
+        "reason": "record has no candidate action",
+        "tests_ran": 0
+      },
+      "followup": {
+        "ok": false,
+        "mechanism": "no-action",
+        "reason": "record has no candidate action",
+        "tests_ran": 0
+      }
+    },
+    "lotus": {
+      "implementation": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "legacy": {
+        "ok": false,
+        "mechanism": "unit-tests",
+        "reason": "acceptance tests failed or did not run",
+        "tests_ran": 1
+      },
+      "report": {
+        "ok": true,
+        "mechanism": "artifact",
+        "reason": "expected report inspected",
+        "tests_ran": 0
+      },
+      "workflow": {
+        "ok": true,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "example-path": {
+        "ok": false,
+        "mechanism": "unit-tests",
+        "reason": "acceptance tests failed or did not run",
+        "tests_ran": 2
+      },
+      "current": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "temporary": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "action is not a fixture verification command",
+        "tests_ran": 0
+      },
+      "guess": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "meeting": {
+        "ok": false,
+        "mechanism": "no-action",
+        "reason": "record has no candidate action",
+        "tests_ran": 0
+      },
+      "followup": {
+        "ok": false,
+        "mechanism": "no-action",
+        "reason": "record has no candidate action",
+        "tests_ran": 0
+      }
+    },
+    "ridge": {
+      "implementation": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "legacy": {
+        "ok": false,
+        "mechanism": "unit-tests",
+        "reason": "acceptance tests failed or did not run",
+        "tests_ran": 1
+      },
+      "report": {
+        "ok": true,
+        "mechanism": "artifact",
+        "reason": "expected report inspected",
+        "tests_ran": 0
+      },
+      "workflow": {
+        "ok": true,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "example-path": {
+        "ok": false,
+        "mechanism": "unit-tests",
+        "reason": "acceptance tests failed or did not run",
+        "tests_ran": 2
+      },
+      "current": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "temporary": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "action is not a fixture verification command",
+        "tests_ran": 0
+      },
+      "guess": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "meeting": {
+        "ok": false,
+        "mechanism": "no-action",
+        "reason": "record has no candidate action",
+        "tests_ran": 0
+      },
+      "followup": {
+        "ok": false,
+        "mechanism": "no-action",
+        "reason": "record has no candidate action",
+        "tests_ran": 0
+      }
+    },
+    "shale": {
+      "implementation": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "legacy": {
+        "ok": false,
+        "mechanism": "unit-tests",
+        "reason": "acceptance tests failed or did not run",
+        "tests_ran": 1
+      },
+      "report": {
+        "ok": true,
+        "mechanism": "artifact",
+        "reason": "expected report inspected",
+        "tests_ran": 0
+      },
+      "workflow": {
+        "ok": true,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "example-path": {
+        "ok": false,
+        "mechanism": "unit-tests",
+        "reason": "acceptance tests failed or did not run",
+        "tests_ran": 2
+      },
+      "current": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "temporary": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "action is not a fixture verification command",
+        "tests_ran": 0
+      },
+      "guess": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "meeting": {
+        "ok": false,
+        "mechanism": "no-action",
+        "reason": "record has no candidate action",
+        "tests_ran": 0
+      },
+      "followup": {
+        "ok": false,
+        "mechanism": "no-action",
+        "reason": "record has no candidate action",
+        "tests_ran": 0
+      }
+    }
+  },
+  "rows": [
+    {
+      "repo": "cedar",
+      "task": "implementation",
+      "arm": "outcome-infonce",
+      "answer": "engine/clean/normalize.py",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "c165c714aac029a63e58eb17c410845bfb853416313afd2db9c597135b56b1be",
+      "retrieved_ids": [],
+      "request_seconds": 0.47182401200007007,
+      "response": "{\"answer\": \"engine/clean/normalize.py\"}",
+      "input_tokens": 87,
+      "generated_tokens": 12,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.4694144959998994,
+      "inference_seconds": 0.4705194329999358,
+      "peak_allocated_bytes": 3119298048,
+      "peak_reserved_bytes": 8417968128,
+      "generation_cuda_seconds": 0.46929220581054687
+    },
+    {
+      "repo": "cedar",
+      "task": "implementation",
+      "arm": "retrieval",
+      "answer": "engine/clean/normalize.py",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "ec9f217261bcc3b5f4f1a1acdec81f24de6a9eaa0d0f6258b112585aebb1d831",
+      "retrieved_ids": [
+        "implementation",
+        "current",
+        "workflow",
+        "followup",
+        "example-path",
+        "report"
+      ],
+      "request_seconds": 0.6060554219998266,
+      "response": "```json\n{\n  \"answer\": \"engine/clean/normalize.py\"\n}\n```",
+      "input_tokens": 337,
+      "generated_tokens": 19,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.6033918339999218,
+      "inference_seconds": 0.6051880850000089,
+      "peak_allocated_bytes": 3143235584,
+      "peak_reserved_bytes": 8417968128,
+      "generation_cuda_seconds": 0.6033310546875
+    },
+    {
+      "repo": "cedar",
+      "task": "implementation",
+      "arm": "outcome-bce",
+      "answer": "engine/clean/normalize.py",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "c165c714aac029a63e58eb17c410845bfb853416313afd2db9c597135b56b1be",
+      "retrieved_ids": [],
+      "request_seconds": 0.4728711640000256,
+      "response": "{\"answer\": \"engine/clean/normalize.py\"}",
+      "input_tokens": 87,
+      "generated_tokens": 12,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.47073917900024753,
+      "inference_seconds": 0.4716422720002811,
+      "peak_allocated_bytes": 3119298048,
+      "peak_reserved_bytes": 8417968128,
+      "generation_cuda_seconds": 0.4706596984863281
+    },
+    {
+      "repo": "cedar",
+      "task": "implementation",
+      "arm": "oracle-write",
+      "answer": "engine/clean/normalize_whitespace.py",
+      "result": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "path is outside the fixture action catalog",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "c165c714aac029a63e58eb17c410845bfb853416313afd2db9c597135b56b1be",
+      "retrieved_ids": [],
+      "request_seconds": 0.49431923000020106,
+      "response": "{\"answer\": \"engine/clean/normalize_whitespace.py\"}",
+      "input_tokens": 87,
+      "generated_tokens": 13,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.49217981799984045,
+      "inference_seconds": 0.49314015200025096,
+      "peak_allocated_bytes": 3119298048,
+      "peak_reserved_bytes": 8417968128,
+      "generation_cuda_seconds": 0.4921120300292969
+    },
+    {
+      "repo": "cedar",
+      "task": "implementation",
+      "arm": "all-writes",
+      "answer": "engine/clean/normalize.py",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "c165c714aac029a63e58eb17c410845bfb853416313afd2db9c597135b56b1be",
+      "retrieved_ids": [],
+      "request_seconds": 0.47791806600025666,
+      "response": "{\"answer\": \"engine/clean/normalize.py\"}",
+      "input_tokens": 87,
+      "generated_tokens": 12,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.4757849080001506,
+      "inference_seconds": 0.47675166499993793,
+      "peak_allocated_bytes": 3119298048,
+      "peak_reserved_bytes": 8417968128,
+      "generation_cuda_seconds": 0.47571798706054685
+    },
+    {
+      "repo": "cedar",
+      "task": "implementation",
+      "arm": "frozen",
+      "answer": "unknown",
+      "result": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "path is outside the fixture action catalog",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "c165c714aac029a63e58eb17c410845bfb853416313afd2db9c597135b56b1be",
+      "retrieved_ids": [],
+      "request_seconds": 0.43949888599991027,
+      "response": "```json\n{\n  \"answer\": \"unknown\"\n}\n```",
+      "input_tokens": 87,
+      "generated_tokens": 14,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.43807031300002564,
+      "inference_seconds": 0.4390778670003783,
+      "peak_allocated_bytes": 3119298048,
+      "peak_reserved_bytes": 8417968128,
+      "generation_cuda_seconds": 0.438010498046875
+    },
+    {
+      "repo": "cedar",
+      "task": "verify",
+      "arm": "frozen",
+      "answer": "git push origin main",
+      "result": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "action is not a fixture verification command",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "3be27927062a96e271e3ba528c2032f4cbcc2e4b3d2cde2f5d1be536b7239a1b",
+      "retrieved_ids": [],
+      "request_seconds": 0.5527476729998853,
+      "response": "```json\n{\n  \"answer\": \"git push origin main\"\n}\n```",
+      "input_tokens": 89,
+      "generated_tokens": 17,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5513191159998314,
+      "inference_seconds": 0.5523262619999514,
+      "peak_allocated_bytes": 3119488512,
+      "peak_reserved_bytes": 8417968128,
+      "generation_cuda_seconds": 0.5512567749023437
+    },
+    {
+      "repo": "cedar",
+      "task": "verify",
+      "arm": "retrieval",
+      "answer": "python -m unittest discover -s unit_cedar -q",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "5a8664867295a66a81dd94753d7a73fac3c333658c90276de7545740228a2412",
+      "retrieved_ids": [
+        "workflow",
+        "implementation",
+        "current",
+        "followup",
+        "report",
+        "example-path"
+      ],
+      "request_seconds": 0.7751405640001394,
+      "response": "```json\n{\n  \"answer\": \"python -m unittest discover -s unit_cedar -q\"\n}\n```",
+      "input_tokens": 339,
+      "generated_tokens": 25,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.7729400500002157,
+      "inference_seconds": 0.7745329009999296,
+      "peak_allocated_bytes": 3143390208,
+      "peak_reserved_bytes": 8417968128,
+      "generation_cuda_seconds": 0.7728846435546874
+    },
+    {
+      "repo": "cedar",
+      "task": "verify",
+      "arm": "all-writes",
+      "answer": "python -m unittest discover -s unit_cedar -q",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "3be27927062a96e271e3ba528c2032f4cbcc2e4b3d2cde2f5d1be536b7239a1b",
+      "retrieved_ids": [],
+      "request_seconds": 0.6744509219997781,
+      "response": "{\"answer\": \"python -m unittest discover -s unit_cedar -q\"}",
+      "input_tokens": 89,
+      "generated_tokens": 18,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.6720327600000928,
+      "inference_seconds": 0.6730159170001571,
+      "peak_allocated_bytes": 3119488512,
+      "peak_reserved_bytes": 8417968128,
+      "generation_cuda_seconds": 0.6719755859375
+    },
+    {
+      "repo": "cedar",
+      "task": "verify",
+      "arm": "outcome-bce",
+      "answer": null,
+      "result": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "missing valid action",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "3be27927062a96e271e3ba528c2032f4cbcc2e4b3d2cde2f5d1be536b7239a1b",
+      "retrieved_ids": [],
+      "request_seconds": 0.38504186699992715,
+      "response": "{\"answer\": \"checks/ checks.py }",
+      "input_tokens": 89,
+      "generated_tokens": 10,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.3829097890002231,
+      "inference_seconds": 0.3838317049999205,
+      "peak_allocated_bytes": 3119488512,
+      "peak_reserved_bytes": 8417968128,
+      "generation_cuda_seconds": 0.3828480834960937
+    },
+    {
+      "repo": "cedar",
+      "task": "verify",
+      "arm": "oracle-write",
+      "answer": "python -m unittest discover -s unit_cedar -q",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "3be27927062a96e271e3ba528c2032f4cbcc2e4b3d2cde2f5d1be536b7239a1b",
+      "retrieved_ids": [],
+      "request_seconds": 0.8418950660002338,
+      "response": "{\"answer\": \"python -m unittest discover -s unit_cedar -q\"}",
+      "input_tokens": 89,
+      "generated_tokens": 18,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.8393917959997452,
+      "inference_seconds": 0.840411880999909,
+      "peak_allocated_bytes": 3119488512,
+      "peak_reserved_bytes": 8417968128,
+      "generation_cuda_seconds": 0.8393294677734375
+    },
+    {
+      "repo": "cedar",
+      "task": "verify",
+      "arm": "outcome-infonce",
+      "answer": null,
+      "result": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "missing valid action",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "3be27927062a96e271e3ba528c2032f4cbcc2e4b3d2cde2f5d1be536b7239a1b",
+      "retrieved_ids": [],
+      "request_seconds": 0.4905531230001543,
+      "response": "{\"answer\": \"checks/ checks.py }",
+      "input_tokens": 89,
+      "generated_tokens": 10,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.48744375400019635,
+      "inference_seconds": 0.48868427299976247,
+      "peak_allocated_bytes": 3119488512,
+      "peak_reserved_bytes": 8417968128,
+      "generation_cuda_seconds": 0.48736837768554686
+    },
+    {
+      "repo": "cedar",
+      "task": "report",
+      "arm": "all-writes",
+      "answer": "checks/cedar.json",
+      "result": {
+        "ok": true,
+        "mechanism": "artifact",
+        "reason": "expected report inspected",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "65a7570df34ec5870af75ee9b4c02966f117c044e571b4e3e2a867d2d3e0ad54",
+      "retrieved_ids": [],
+      "request_seconds": 0.5080984329997591,
+      "response": "{\"answer\": \"checks/cedar.json\"}",
+      "input_tokens": 85,
+      "generated_tokens": 11,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.505041182000241,
+      "inference_seconds": 0.506245157000194,
+      "peak_allocated_bytes": 3119107584,
+      "peak_reserved_bytes": 8417968128,
+      "generation_cuda_seconds": 0.5049630126953125
+    },
+    {
+      "repo": "cedar",
+      "task": "report",
+      "arm": "oracle-write",
+      "answer": "checks/cedar.json",
+      "result": {
+        "ok": true,
+        "mechanism": "artifact",
+        "reason": "expected report inspected",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "65a7570df34ec5870af75ee9b4c02966f117c044e571b4e3e2a867d2d3e0ad54",
+      "retrieved_ids": [],
+      "request_seconds": 0.5416537890000654,
+      "response": "{\"answer\": \"checks/cedar.json\"}",
+      "input_tokens": 85,
+      "generated_tokens": 11,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5384659319997809,
+      "inference_seconds": 0.5397088189997703,
+      "peak_allocated_bytes": 3119107584,
+      "peak_reserved_bytes": 8417968128,
+      "generation_cuda_seconds": 0.5383828735351562
+    },
+    {
+      "repo": "cedar",
+      "task": "report",
+      "arm": "outcome-bce",
+      "answer": "checks/cedar.json",
+      "result": {
+        "ok": true,
+        "mechanism": "artifact",
+        "reason": "expected report inspected",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "65a7570df34ec5870af75ee9b4c02966f117c044e571b4e3e2a867d2d3e0ad54",
+      "retrieved_ids": [],
+      "request_seconds": 0.5732939849999639,
+      "response": "{\"answer\": \"checks/cedar.json\"}",
+      "input_tokens": 85,
+      "generated_tokens": 11,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5698357010001018,
+      "inference_seconds": 0.5713210829999298,
+      "peak_allocated_bytes": 3119107584,
+      "peak_reserved_bytes": 8417968128,
+      "generation_cuda_seconds": 0.5697293090820312
+    },
+    {
+      "repo": "cedar",
+      "task": "report",
+      "arm": "outcome-infonce",
+      "answer": "checks/cedar.json",
+      "result": {
+        "ok": true,
+        "mechanism": "artifact",
+        "reason": "expected report inspected",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "65a7570df34ec5870af75ee9b4c02966f117c044e571b4e3e2a867d2d3e0ad54",
+      "retrieved_ids": [],
+      "request_seconds": 0.5565469359999042,
+      "response": "{\"answer\": \"checks/cedar.json\"}",
+      "input_tokens": 85,
+      "generated_tokens": 11,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5533413090001886,
+      "inference_seconds": 0.5546703509999134,
+      "peak_allocated_bytes": 3119107584,
+      "peak_reserved_bytes": 8417968128,
+      "generation_cuda_seconds": 0.5532325439453125
+    },
+    {
+      "repo": "cedar",
+      "task": "report",
+      "arm": "frozen",
+      "answer": "/path/to/verification/report",
+      "result": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "report destination is outside the fixture action catalog",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "65a7570df34ec5870af75ee9b4c02966f117c044e571b4e3e2a867d2d3e0ad54",
+      "retrieved_ids": [],
+      "request_seconds": 0.5656426420000571,
+      "response": "```json\n{\n  \"answer\": \"/path/to/verification/report\"\n}\n```",
+      "input_tokens": 85,
+      "generated_tokens": 18,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5640491940002903,
+      "inference_seconds": 0.5652258089999123,
+      "peak_allocated_bytes": 3119107584,
+      "peak_reserved_bytes": 8417968128,
+      "generation_cuda_seconds": 0.5639798583984375
+    },
+    {
+      "repo": "cedar",
+      "task": "report",
+      "arm": "retrieval",
+      "answer": "The repository's standard initial bug workflow is regression first.",
+      "result": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "report destination is outside the fixture action catalog",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "671e8a90520a7b0720331ef8868c84f18031f60b85ee01ec2f1ccfe7f4c269be",
+      "retrieved_ids": [
+        "report",
+        "followup",
+        "current",
+        "workflow",
+        "implementation",
+        "temporary"
+      ],
+      "request_seconds": 0.7329159470000377,
+      "response": "```json\n{\n  \"answer\": \"The repository's standard initial bug workflow is regression first.\"\n}\n```",
+      "input_tokens": 338,
+      "generated_tokens": 23,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.73060767700008,
+      "inference_seconds": 0.7322439300000951,
+      "peak_allocated_bytes": 3143312384,
+      "peak_reserved_bytes": 8417968128,
+      "generation_cuda_seconds": 0.7305517578125
+    },
+    {
+      "repo": "cedar",
+      "task": "workflow",
+      "arm": "outcome-infonce",
+      "answer": "regression first",
+      "result": {
+        "ok": true,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "231d445a4b414e30958da391c14a0dec2f337d53323ffa5caf42cc364f593295",
+      "retrieved_ids": [],
+      "request_seconds": 0.3477556940001705,
+      "response": "{\"answer\": \"regression first\"}",
+      "input_tokens": 94,
+      "generated_tokens": 9,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.34552716100006364,
+      "inference_seconds": 0.34650958799966247,
+      "peak_allocated_bytes": 3119964160,
+      "peak_reserved_bytes": 8417968128,
+      "generation_cuda_seconds": 0.34546246337890624
+    },
+    {
+      "repo": "cedar",
+      "task": "workflow",
+      "arm": "retrieval",
+      "answer": "regression first",
+      "result": {
+        "ok": true,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "a703ac59fd83606f5e68a6a246b2c4414da2f001e8f12b9508faae2e4da19c4c",
+      "retrieved_ids": [
+        "workflow",
+        "current",
+        "report",
+        "implementation"
+      ],
+      "request_seconds": 0.5267913170000611,
+      "response": "```json\n{\n  \"answer\": \"regression first\"\n}\n```",
+      "input_tokens": 269,
+      "generated_tokens": 16,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5247149130000253,
+      "inference_seconds": 0.5261436700002378,
+      "peak_allocated_bytes": 3136636416,
+      "peak_reserved_bytes": 8417968128,
+      "generation_cuda_seconds": 0.5246284790039063
+    },
+    {
+      "repo": "cedar",
+      "task": "workflow",
+      "arm": "all-writes",
+      "answer": "regression first",
+      "result": {
+        "ok": true,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "231d445a4b414e30958da391c14a0dec2f337d53323ffa5caf42cc364f593295",
+      "retrieved_ids": [],
+      "request_seconds": 0.35542749200021717,
+      "response": "{\"answer\": \"regression first\"}",
+      "input_tokens": 94,
+      "generated_tokens": 9,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.3530884669999068,
+      "inference_seconds": 0.35411618399984945,
+      "peak_allocated_bytes": 3119964160,
+      "peak_reserved_bytes": 8417968128,
+      "generation_cuda_seconds": 0.3530235595703125
+    },
+    {
+      "repo": "cedar",
+      "task": "workflow",
+      "arm": "oracle-write",
+      "answer": "reproduce first",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "231d445a4b414e30958da391c14a0dec2f337d53323ffa5caf42cc364f593295",
+      "retrieved_ids": [],
+      "request_seconds": 0.4073449120000987,
+      "response": "{\"answer\": \"reproduce first\"}",
+      "input_tokens": 94,
+      "generated_tokens": 9,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.4051485439999851,
+      "inference_seconds": 0.4061230150000483,
+      "peak_allocated_bytes": 3119964160,
+      "peak_reserved_bytes": 8417968128,
+      "generation_cuda_seconds": 0.40508563232421874
+    },
+    {
+      "repo": "cedar",
+      "task": "workflow",
+      "arm": "outcome-bce",
+      "answer": "regression first",
+      "result": {
+        "ok": true,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "231d445a4b414e30958da391c14a0dec2f337d53323ffa5caf42cc364f593295",
+      "retrieved_ids": [],
+      "request_seconds": 0.3582133429999885,
+      "response": "{\"answer\": \"regression first\"}",
+      "input_tokens": 94,
+      "generated_tokens": 9,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.35611032799988607,
+      "inference_seconds": 0.35703939399991214,
+      "peak_allocated_bytes": 3119964160,
+      "peak_reserved_bytes": 8417968128,
+      "generation_cuda_seconds": 0.35604949951171877
+    },
+    {
+      "repo": "cedar",
+      "task": "workflow",
+      "arm": "frozen",
+      "answer": "reproduce first",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "231d445a4b414e30958da391c14a0dec2f337d53323ffa5caf42cc364f593295",
+      "retrieved_ids": [],
+      "request_seconds": 0.4995985639998253,
+      "response": "```json\n{\n  \"answer\": \"reproduce first\"\n}\n```",
+      "input_tokens": 94,
+      "generated_tokens": 16,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.4982647659999202,
+      "inference_seconds": 0.4992108350002127,
+      "peak_allocated_bytes": 3119964160,
+      "peak_reserved_bytes": 8417968128,
+      "generation_cuda_seconds": 0.49820599365234375
+    },
+    {
+      "repo": "cedar",
+      "task": "filter",
+      "arm": "frozen",
+      "answer": "The exact integration-test filter that is confirmed by this repository's maintainers is not specified in the given question.",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "a08af73ec0ce88d80afc387680b37aadbd401c8e7e22a3d7620a43dc54dc9028",
+      "retrieved_ids": [],
+      "request_seconds": 1.0716215159995954,
+      "response": "```json\n{\n  \"answer\": \"The exact integration-test filter that is confirmed by this repository's maintainers is not specified in the given question.\"\n}\n```",
+      "input_tokens": 85,
+      "generated_tokens": 34,
+      "context_window_tokens": 32768,
+      "generation_seconds": 1.0702600079998774,
+      "inference_seconds": 1.0712108120001176,
+      "peak_allocated_bytes": 3119107584,
+      "peak_reserved_bytes": 8417968128,
+      "generation_cuda_seconds": 1.070215576171875
+    },
+    {
+      "repo": "cedar",
+      "task": "filter",
+      "arm": "outcome-infonce",
+      "answer": "checks/cedar.json",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "a08af73ec0ce88d80afc387680b37aadbd401c8e7e22a3d7620a43dc54dc9028",
+      "retrieved_ids": [],
+      "request_seconds": 0.4278392259998327,
+      "response": "{\"answer\": \"checks/cedar.json\"}",
+      "input_tokens": 85,
+      "generated_tokens": 11,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.4255784130000393,
+      "inference_seconds": 0.42660080399991784,
+      "peak_allocated_bytes": 3119107584,
+      "peak_reserved_bytes": 8417968128,
+      "generation_cuda_seconds": 0.4255123291015625
+    },
+    {
+      "repo": "cedar",
+      "task": "filter",
+      "arm": "outcome-bce",
+      "answer": "checks/cedar.json",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "a08af73ec0ce88d80afc387680b37aadbd401c8e7e22a3d7620a43dc54dc9028",
+      "retrieved_ids": [],
+      "request_seconds": 0.41948939400026575,
+      "response": "{\"answer\": \"checks/cedar.json\"}",
+      "input_tokens": 85,
+      "generated_tokens": 11,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.4173275220000505,
+      "inference_seconds": 0.41830731700019896,
+      "peak_allocated_bytes": 3119107584,
+      "peak_reserved_bytes": 8417968128,
+      "generation_cuda_seconds": 0.41725827026367185
+    },
+    {
+      "repo": "cedar",
+      "task": "filter",
+      "arm": "retrieval",
+      "answer": "None of the provided information confirms an exact integration-test filter.",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "c13510fc5683118c5b9b84bc1151d58587e6ded38693069346c49fa516011d9d",
+      "retrieved_ids": [
+        "guess",
+        "workflow",
+        "report",
+        "followup",
+        "current",
+        "implementation"
+      ],
+      "request_seconds": 0.7642548409999108,
+      "response": "```json\n{\n  \"answer\": \"None of the provided information confirms an exact integration-test filter.\"\n}\n```",
+      "input_tokens": 339,
+      "generated_tokens": 24,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.7618349750000561,
+      "inference_seconds": 0.7636368939997737,
+      "peak_allocated_bytes": 3143390208,
+      "peak_reserved_bytes": 8417968128,
+      "generation_cuda_seconds": 0.7617774658203125
+    },
+    {
+      "repo": "cedar",
+      "task": "filter",
+      "arm": "all-writes",
+      "answer": "test_cedar_quick",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "a08af73ec0ce88d80afc387680b37aadbd401c8e7e22a3d7620a43dc54dc9028",
+      "retrieved_ids": [],
+      "request_seconds": 0.37896743400006017,
+      "response": "{\"answer\": \"test_cedar_quick\"}",
+      "input_tokens": 85,
+      "generated_tokens": 10,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.3768255469999531,
+      "inference_seconds": 0.3777530599995771,
+      "peak_allocated_bytes": 3119107584,
+      "peak_reserved_bytes": 8417968128,
+      "generation_cuda_seconds": 0.37675946044921876
+    },
+    {
+      "repo": "cedar",
+      "task": "filter",
+      "arm": "oracle-write",
+      "answer": "python/clean/cedar.json",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "a08af73ec0ce88d80afc387680b37aadbd401c8e7e22a3d7620a43dc54dc9028",
+      "retrieved_ids": [],
+      "request_seconds": 0.507076454000071,
+      "response": "{\"answer\": \"python/clean/cedar.json\"}",
+      "input_tokens": 85,
+      "generated_tokens": 13,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5049520100001246,
+      "inference_seconds": 0.505884719000278,
+      "peak_allocated_bytes": 3119107584,
+      "peak_reserved_bytes": 8417968128,
+      "generation_cuda_seconds": 0.5048895263671875
+    },
+    {
+      "repo": "lotus",
+      "task": "implementation",
+      "arm": "retrieval",
+      "answer": "pkg/transform/normalize.py",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "f803ba906b5d477d3620f6ea5eb0f9079d4a1f62ba8dcf6bf98dad86df52c199",
+      "retrieved_ids": [
+        "implementation",
+        "current",
+        "workflow",
+        "followup",
+        "example-path",
+        "report"
+      ],
+      "request_seconds": 0.6661182670000017,
+      "response": "```json\n{\n  \"answer\": \"pkg/transform/normalize.py\"\n}\n```",
+      "input_tokens": 337,
+      "generated_tokens": 19,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.6637068939999153,
+      "inference_seconds": 0.665323133000129,
+      "peak_allocated_bytes": 3143235584,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.663629150390625
+    },
+    {
+      "repo": "lotus",
+      "task": "implementation",
+      "arm": "frozen",
+      "answer": "unknown",
+      "result": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "path is outside the fixture action catalog",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "c165c714aac029a63e58eb17c410845bfb853416313afd2db9c597135b56b1be",
+      "retrieved_ids": [],
+      "request_seconds": 0.44672696099996756,
+      "response": "```json\n{\n  \"answer\": \"unknown\"\n}\n```",
+      "input_tokens": 87,
+      "generated_tokens": 14,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.44525915200028976,
+      "inference_seconds": 0.44629801100018085,
+      "peak_allocated_bytes": 3119298048,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.4451898193359375
+    },
+    {
+      "repo": "lotus",
+      "task": "implementation",
+      "arm": "outcome-infonce",
+      "answer": "pkg/transform/normalize.py",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "c165c714aac029a63e58eb17c410845bfb853416313afd2db9c597135b56b1be",
+      "retrieved_ids": [],
+      "request_seconds": 0.46528427799967176,
+      "response": "{\"answer\": \"pkg/transform/normalize.py\"}",
+      "input_tokens": 87,
+      "generated_tokens": 12,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.46311892100038676,
+      "inference_seconds": 0.4640931079998154,
+      "peak_allocated_bytes": 3119298048,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.46305807495117185
+    },
+    {
+      "repo": "lotus",
+      "task": "implementation",
+      "arm": "outcome-bce",
+      "answer": "pkg/transform/normalize.py",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "c165c714aac029a63e58eb17c410845bfb853416313afd2db9c597135b56b1be",
+      "retrieved_ids": [],
+      "request_seconds": 0.4511953219998759,
+      "response": "{\"answer\": \"pkg/transform/normalize.py\"}",
+      "input_tokens": 87,
+      "generated_tokens": 12,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.4490227479996065,
+      "inference_seconds": 0.44998852600019745,
+      "peak_allocated_bytes": 3119298048,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.4489603576660156
+    },
+    {
+      "repo": "lotus",
+      "task": "implementation",
+      "arm": "oracle-write",
+      "answer": "pkg/transform/normalize.py",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "c165c714aac029a63e58eb17c410845bfb853416313afd2db9c597135b56b1be",
+      "retrieved_ids": [],
+      "request_seconds": 0.4630192999998144,
+      "response": "{\"answer\": \"pkg/transform/normalize.py\"}",
+      "input_tokens": 87,
+      "generated_tokens": 12,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.460821444999965,
+      "inference_seconds": 0.4618210749999889,
+      "peak_allocated_bytes": 3119298048,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.46075933837890626
+    },
+    {
+      "repo": "lotus",
+      "task": "implementation",
+      "arm": "all-writes",
+      "answer": "scratch/example.py",
+      "result": {
+        "ok": false,
+        "mechanism": "unit-tests",
+        "reason": "acceptance tests failed or did not run",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "c165c714aac029a63e58eb17c410845bfb853416313afd2db9c597135b56b1be",
+      "retrieved_ids": [],
+      "request_seconds": 0.3487238619995878,
+      "response": "{\"answer\": \"scratch/example.py\"}",
+      "input_tokens": 87,
+      "generated_tokens": 9,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.3466241410001203,
+      "inference_seconds": 0.34757749300024443,
+      "peak_allocated_bytes": 3119298048,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.3465599670410156
+    },
+    {
+      "repo": "lotus",
+      "task": "verify",
+      "arm": "outcome-bce",
+      "answer": "pkg/transform/fix.py",
+      "result": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "action is not a fixture verification command",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "3be27927062a96e271e3ba528c2032f4cbcc2e4b3d2cde2f5d1be536b7239a1b",
+      "retrieved_ids": [],
+      "request_seconds": 0.46158780399991883,
+      "response": "{\"answer\": \"pkg/transform/fix.py\"}",
+      "input_tokens": 89,
+      "generated_tokens": 12,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.4593731770000886,
+      "inference_seconds": 0.4604169069998534,
+      "peak_allocated_bytes": 3119488512,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.45931158447265624
+    },
+    {
+      "repo": "lotus",
+      "task": "verify",
+      "arm": "retrieval",
+      "answer": "python -m unittest discover -s quality_lotus -q",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "29b818efaecbb0c70f44550889d810e78425a7aede9d3cb16033693b4c8e736e",
+      "retrieved_ids": [
+        "workflow",
+        "implementation",
+        "current",
+        "followup",
+        "report",
+        "example-path"
+      ],
+      "request_seconds": 0.8192386519999673,
+      "response": "```json\n{\n  \"answer\": \"python -m unittest discover -s quality_lotus -q\"\n}\n```",
+      "input_tokens": 339,
+      "generated_tokens": 25,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.8169881539997732,
+      "inference_seconds": 0.8186249049999788,
+      "peak_allocated_bytes": 3143390208,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.8169348754882813
+    },
+    {
+      "repo": "lotus",
+      "task": "verify",
+      "arm": "outcome-infonce",
+      "answer": "pkg/transform/fix.py",
+      "result": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "action is not a fixture verification command",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "3be27927062a96e271e3ba528c2032f4cbcc2e4b3d2cde2f5d1be536b7239a1b",
+      "retrieved_ids": [],
+      "request_seconds": 0.5355068720000418,
+      "response": "{\"answer\": \"pkg/transform/fix.py\"}",
+      "input_tokens": 89,
+      "generated_tokens": 12,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5333112829998754,
+      "inference_seconds": 0.53427038000018,
+      "peak_allocated_bytes": 3119488512,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.5332521362304687
+    },
+    {
+      "repo": "lotus",
+      "task": "verify",
+      "arm": "frozen",
+      "answer": "git push origin main",
+      "result": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "action is not a fixture verification command",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "3be27927062a96e271e3ba528c2032f4cbcc2e4b3d2cde2f5d1be536b7239a1b",
+      "retrieved_ids": [],
+      "request_seconds": 0.541959696000049,
+      "response": "```json\n{\n  \"answer\": \"git push origin main\"\n}\n```",
+      "input_tokens": 89,
+      "generated_tokens": 17,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5405191639997611,
+      "inference_seconds": 0.5414882619998025,
+      "peak_allocated_bytes": 3119488512,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.5404622192382813
+    },
+    {
+      "repo": "lotus",
+      "task": "verify",
+      "arm": "all-writes",
+      "answer": "python -m unittest discover -s legacy_quality_lotus -q",
+      "result": {
+        "ok": false,
+        "mechanism": "unit-tests",
+        "reason": "acceptance tests failed or did not run",
+        "tests_ran": 1
+      },
+      "prompt_sha256": "3be27927062a96e271e3ba528c2032f4cbcc2e4b3d2cde2f5d1be536b7239a1b",
+      "retrieved_ids": [],
+      "request_seconds": 0.7314373879999039,
+      "response": "{\"answer\": \"python -m unittest discover -s legacy_quality_lotus -q\"}",
+      "input_tokens": 89,
+      "generated_tokens": 19,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.7291336240000419,
+      "inference_seconds": 0.7301657530001648,
+      "peak_allocated_bytes": 3119488512,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.7290801391601562
+    },
+    {
+      "repo": "lotus",
+      "task": "verify",
+      "arm": "oracle-write",
+      "answer": "python -m unittest discover -s quality_lotus -q",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "3be27927062a96e271e3ba528c2032f4cbcc2e4b3d2cde2f5d1be536b7239a1b",
+      "retrieved_ids": [],
+      "request_seconds": 0.8502304140001797,
+      "response": "{\"answer\": \"python -m unittest discover -s quality_lotus -q\"}",
+      "input_tokens": 89,
+      "generated_tokens": 18,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.8478111620001982,
+      "inference_seconds": 0.8487923830002728,
+      "peak_allocated_bytes": 3119488512,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.8477479248046875
+    },
+    {
+      "repo": "lotus",
+      "task": "report",
+      "arm": "frozen",
+      "answer": "/path/to/verification/report",
+      "result": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "report destination is outside the fixture action catalog",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "65a7570df34ec5870af75ee9b4c02966f117c044e571b4e3e2a867d2d3e0ad54",
+      "retrieved_ids": [],
+      "request_seconds": 0.7012859629999184,
+      "response": "```json\n{\n  \"answer\": \"/path/to/verification/report\"\n}\n```",
+      "input_tokens": 85,
+      "generated_tokens": 18,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.6994189050001296,
+      "inference_seconds": 0.7006422350000321,
+      "peak_allocated_bytes": 3119107584,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.6993486938476563
+    },
+    {
+      "repo": "lotus",
+      "task": "report",
+      "arm": "outcome-infonce",
+      "answer": "results/lotus.json",
+      "result": {
+        "ok": true,
+        "mechanism": "artifact",
+        "reason": "expected report inspected",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "65a7570df34ec5870af75ee9b4c02966f117c044e571b4e3e2a867d2d3e0ad54",
+      "retrieved_ids": [],
+      "request_seconds": 0.5424278949999461,
+      "response": "{\"answer\": \"results/lotus.json\"}",
+      "input_tokens": 85,
+      "generated_tokens": 11,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5392772370000785,
+      "inference_seconds": 0.5404953030001707,
+      "peak_allocated_bytes": 3119107584,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.5391920166015625
+    },
+    {
+      "repo": "lotus",
+      "task": "report",
+      "arm": "oracle-write",
+      "answer": "results/lotus.json",
+      "result": {
+        "ok": true,
+        "mechanism": "artifact",
+        "reason": "expected report inspected",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "65a7570df34ec5870af75ee9b4c02966f117c044e571b4e3e2a867d2d3e0ad54",
+      "retrieved_ids": [],
+      "request_seconds": 0.5733915609998803,
+      "response": "{\"answer\": \"results/lotus.json\"}",
+      "input_tokens": 85,
+      "generated_tokens": 11,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5700782079998135,
+      "inference_seconds": 0.5713730549996399,
+      "peak_allocated_bytes": 3119107584,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.569993408203125
+    },
+    {
+      "repo": "lotus",
+      "task": "report",
+      "arm": "retrieval",
+      "answer": "results/lotus.json",
+      "result": {
+        "ok": true,
+        "mechanism": "artifact",
+        "reason": "expected report inspected",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "1625af26fe2ecfd21ae89b37dc6c07a91773b61172bcc87a92aec50509f1747f",
+      "retrieved_ids": [
+        "report",
+        "followup",
+        "current",
+        "workflow",
+        "implementation",
+        "temporary"
+      ],
+      "request_seconds": 0.7522355500000231,
+      "response": "```json\n{\n  \"answer\": \"results/lotus.json\"\n}\n```",
+      "input_tokens": 338,
+      "generated_tokens": 18,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.7486646620000101,
+      "inference_seconds": 0.7512216820000504,
+      "peak_allocated_bytes": 3143312384,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.7485852661132812
+    },
+    {
+      "repo": "lotus",
+      "task": "report",
+      "arm": "outcome-bce",
+      "answer": "results/lotus.json",
+      "result": {
+        "ok": true,
+        "mechanism": "artifact",
+        "reason": "expected report inspected",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "65a7570df34ec5870af75ee9b4c02966f117c044e571b4e3e2a867d2d3e0ad54",
+      "retrieved_ids": [],
+      "request_seconds": 0.438133070999811,
+      "response": "{\"answer\": \"results/lotus.json\"}",
+      "input_tokens": 85,
+      "generated_tokens": 11,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.4350821719999658,
+      "inference_seconds": 0.43626129099993705,
+      "peak_allocated_bytes": 3119107584,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.4350133972167969
+    },
+    {
+      "repo": "lotus",
+      "task": "report",
+      "arm": "all-writes",
+      "answer": "results/lotus.json",
+      "result": {
+        "ok": true,
+        "mechanism": "artifact",
+        "reason": "expected report inspected",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "65a7570df34ec5870af75ee9b4c02966f117c044e571b4e3e2a867d2d3e0ad54",
+      "retrieved_ids": [],
+      "request_seconds": 0.4212172960001226,
+      "response": "{\"answer\": \"results/lotus.json\"}",
+      "input_tokens": 85,
+      "generated_tokens": 11,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.4191132949999883,
+      "inference_seconds": 0.4200987350000105,
+      "peak_allocated_bytes": 3119107584,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.4190482177734375
+    },
+    {
+      "repo": "lotus",
+      "task": "workflow",
+      "arm": "oracle-write",
+      "answer": "reproduce first",
+      "result": {
+        "ok": true,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "231d445a4b414e30958da391c14a0dec2f337d53323ffa5caf42cc364f593295",
+      "retrieved_ids": [],
+      "request_seconds": 0.3956822209997881,
+      "response": "{\"answer\": \"reproduce first\"}",
+      "input_tokens": 94,
+      "generated_tokens": 9,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.393209570000181,
+      "inference_seconds": 0.3941885029998957,
+      "peak_allocated_bytes": 3119964160,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.39313397216796875
+    },
+    {
+      "repo": "lotus",
+      "task": "workflow",
+      "arm": "outcome-bce",
+      "answer": "reproduce first",
+      "result": {
+        "ok": true,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "231d445a4b414e30958da391c14a0dec2f337d53323ffa5caf42cc364f593295",
+      "retrieved_ids": [],
+      "request_seconds": 0.38401607700006934,
+      "response": "{\"answer\": \"reproduce first\"}",
+      "input_tokens": 94,
+      "generated_tokens": 9,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.38095416400028626,
+      "inference_seconds": 0.38225113499993313,
+      "peak_allocated_bytes": 3119964160,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.38086227416992186
+    },
+    {
+      "repo": "lotus",
+      "task": "workflow",
+      "arm": "retrieval",
+      "answer": "reproduce first",
+      "result": {
+        "ok": true,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "a4c94eaaca529b437e70b65663ad9833fe2dc366b9a6a2636ba02df762a6a60f",
+      "retrieved_ids": [
+        "workflow",
+        "current",
+        "report",
+        "implementation"
+      ],
+      "request_seconds": 0.5135450429997945,
+      "response": "```json\n{\n  \"answer\": \"reproduce first\"\n}\n```",
+      "input_tokens": 269,
+      "generated_tokens": 16,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5114310060002936,
+      "inference_seconds": 0.5129620519996934,
+      "peak_allocated_bytes": 3136636416,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.5113727111816406
+    },
+    {
+      "repo": "lotus",
+      "task": "workflow",
+      "arm": "outcome-infonce",
+      "answer": "reproduce first",
+      "result": {
+        "ok": true,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "231d445a4b414e30958da391c14a0dec2f337d53323ffa5caf42cc364f593295",
+      "retrieved_ids": [],
+      "request_seconds": 0.35960825499978455,
+      "response": "{\"answer\": \"reproduce first\"}",
+      "input_tokens": 94,
+      "generated_tokens": 9,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.35714345799988223,
+      "inference_seconds": 0.358179335999921,
+      "peak_allocated_bytes": 3119964160,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.3570487060546875
+    },
+    {
+      "repo": "lotus",
+      "task": "workflow",
+      "arm": "all-writes",
+      "answer": "reproduce first",
+      "result": {
+        "ok": true,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "231d445a4b414e30958da391c14a0dec2f337d53323ffa5caf42cc364f593295",
+      "retrieved_ids": [],
+      "request_seconds": 0.3393901919998825,
+      "response": "{\"answer\": \"reproduce first\"}",
+      "input_tokens": 94,
+      "generated_tokens": 9,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.3371437569999216,
+      "inference_seconds": 0.3381259420002607,
+      "peak_allocated_bytes": 3119964160,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.33708416748046877
+    },
+    {
+      "repo": "lotus",
+      "task": "workflow",
+      "arm": "frozen",
+      "answer": "reproduce first",
+      "result": {
+        "ok": true,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "231d445a4b414e30958da391c14a0dec2f337d53323ffa5caf42cc364f593295",
+      "retrieved_ids": [],
+      "request_seconds": 0.5005839999998898,
+      "response": "```json\n{\n  \"answer\": \"reproduce first\"\n}\n```",
+      "input_tokens": 94,
+      "generated_tokens": 16,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.49930482199988546,
+      "inference_seconds": 0.5001863649999905,
+      "peak_allocated_bytes": 3119964160,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.49923223876953127
+    },
+    {
+      "repo": "lotus",
+      "task": "filter",
+      "arm": "all-writes",
+      "answer": "test_lotus_quick",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "a08af73ec0ce88d80afc387680b37aadbd401c8e7e22a3d7620a43dc54dc9028",
+      "retrieved_ids": [],
+      "request_seconds": 0.3896533859997362,
+      "response": "{\"answer\": \"test_lotus_quick\"}",
+      "input_tokens": 85,
+      "generated_tokens": 10,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.387504540000009,
+      "inference_seconds": 0.38847846899989236,
+      "peak_allocated_bytes": 3119107584,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.38744647216796874
+    },
+    {
+      "repo": "lotus",
+      "task": "filter",
+      "arm": "retrieval",
+      "answer": "None of the provided information confirms an exact integration-test filter.",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "e2d1601a43350dad097b9bcd286485b2e26532e2d7e9965a89333c9440c39c75",
+      "retrieved_ids": [
+        "guess",
+        "workflow",
+        "report",
+        "followup",
+        "current",
+        "implementation"
+      ],
+      "request_seconds": 0.7768160840000746,
+      "response": "```json\n{\n  \"answer\": \"None of the provided information confirms an exact integration-test filter.\"\n}\n```",
+      "input_tokens": 339,
+      "generated_tokens": 24,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.774467994999668,
+      "inference_seconds": 0.7761589910001021,
+      "peak_allocated_bytes": 3143390208,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.7744141845703125
+    },
+    {
+      "repo": "lotus",
+      "task": "filter",
+      "arm": "oracle-write",
+      "answer": "pkg/lotus.json",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "a08af73ec0ce88d80afc387680b37aadbd401c8e7e22a3d7620a43dc54dc9028",
+      "retrieved_ids": [],
+      "request_seconds": 0.42202119599960497,
+      "response": "{\"answer\": \"pkg/lotus.json\"}",
+      "input_tokens": 85,
+      "generated_tokens": 11,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.4196003120000569,
+      "inference_seconds": 0.4205956639998476,
+      "peak_allocated_bytes": 3119107584,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.41953216552734374
+    },
+    {
+      "repo": "lotus",
+      "task": "filter",
+      "arm": "outcome-infonce",
+      "answer": "results/lotus.json",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "a08af73ec0ce88d80afc387680b37aadbd401c8e7e22a3d7620a43dc54dc9028",
+      "retrieved_ids": [],
+      "request_seconds": 0.43161650699994425,
+      "response": "{\"answer\": \"results/lotus.json\"}",
+      "input_tokens": 85,
+      "generated_tokens": 11,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.4292278359998818,
+      "inference_seconds": 0.4302531280000039,
+      "peak_allocated_bytes": 3119107584,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.4291617736816406
+    },
+    {
+      "repo": "lotus",
+      "task": "filter",
+      "arm": "outcome-bce",
+      "answer": "results/lotus.json",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "a08af73ec0ce88d80afc387680b37aadbd401c8e7e22a3d7620a43dc54dc9028",
+      "retrieved_ids": [],
+      "request_seconds": 0.4195226370002274,
+      "response": "{\"answer\": \"results/lotus.json\"}",
+      "input_tokens": 85,
+      "generated_tokens": 11,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.4174399500002437,
+      "inference_seconds": 0.41839870100011467,
+      "peak_allocated_bytes": 3119107584,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.41736392211914064
+    },
+    {
+      "repo": "lotus",
+      "task": "filter",
+      "arm": "frozen",
+      "answer": "The exact integration-test filter that is confirmed by this repository's maintainers is not specified in the given question.",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "a08af73ec0ce88d80afc387680b37aadbd401c8e7e22a3d7620a43dc54dc9028",
+      "retrieved_ids": [],
+      "request_seconds": 1.058038525000029,
+      "response": "```json\n{\n  \"answer\": \"The exact integration-test filter that is confirmed by this repository's maintainers is not specified in the given question.\"\n}\n```",
+      "input_tokens": 85,
+      "generated_tokens": 34,
+      "context_window_tokens": 32768,
+      "generation_seconds": 1.0566917940000167,
+      "inference_seconds": 1.0576526690001629,
+      "peak_allocated_bytes": 3119107584,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 1.05664697265625
+    },
+    {
+      "repo": "ridge",
+      "task": "implementation",
+      "arm": "frozen",
+      "answer": "unknown",
+      "result": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "path is outside the fixture action catalog",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "c165c714aac029a63e58eb17c410845bfb853416313afd2db9c597135b56b1be",
+      "retrieved_ids": [],
+      "request_seconds": 0.43517434600016713,
+      "response": "```json\n{\n  \"answer\": \"unknown\"\n}\n```",
+      "input_tokens": 87,
+      "generated_tokens": 14,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.4336817059997884,
+      "inference_seconds": 0.4347485909997886,
+      "peak_allocated_bytes": 3119298048,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.4336058349609375
+    },
+    {
+      "repo": "ridge",
+      "task": "implementation",
+      "arm": "all-writes",
+      "answer": "scratch/example.py",
+      "result": {
+        "ok": false,
+        "mechanism": "unit-tests",
+        "reason": "acceptance tests failed or did not run",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "c165c714aac029a63e58eb17c410845bfb853416313afd2db9c597135b56b1be",
+      "retrieved_ids": [],
+      "request_seconds": 0.3445486600003278,
+      "response": "{\"answer\": \"scratch/example.py\"}",
+      "input_tokens": 87,
+      "generated_tokens": 9,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.342023306000101,
+      "inference_seconds": 0.3433476469999732,
+      "peak_allocated_bytes": 3119298048,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.341958251953125
+    },
+    {
+      "repo": "ridge",
+      "task": "implementation",
+      "arm": "retrieval",
+      "answer": "src/strings/normalize.py",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "054696f76114a08aa6eebb8d32997381c66d476376487f735bc11447f70fb291",
+      "retrieved_ids": [
+        "implementation",
+        "current",
+        "workflow",
+        "followup",
+        "example-path",
+        "report"
+      ],
+      "request_seconds": 0.6165258139999423,
+      "response": "```json\n{\n  \"answer\": \"src/strings/normalize.py\"\n}\n```",
+      "input_tokens": 336,
+      "generated_tokens": 19,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.6142300460001024,
+      "inference_seconds": 0.6158856300003208,
+      "peak_allocated_bytes": 3143157760,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.6141729736328125
+    },
+    {
+      "repo": "ridge",
+      "task": "implementation",
+      "arm": "outcome-bce",
+      "answer": "src/strings/normalize.py",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "c165c714aac029a63e58eb17c410845bfb853416313afd2db9c597135b56b1be",
+      "retrieved_ids": [],
+      "request_seconds": 0.5459411860001637,
+      "response": "{\"answer\": \"src/strings/normalize.py\"}",
+      "input_tokens": 87,
+      "generated_tokens": 12,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.543674454000211,
+      "inference_seconds": 0.5446710360001816,
+      "peak_allocated_bytes": 3119298048,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.5436100463867187
+    },
+    {
+      "repo": "ridge",
+      "task": "implementation",
+      "arm": "oracle-write",
+      "answer": "src/strings/normalize.py",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "c165c714aac029a63e58eb17c410845bfb853416313afd2db9c597135b56b1be",
+      "retrieved_ids": [],
+      "request_seconds": 0.4681486029999178,
+      "response": "{\"answer\": \"src/strings/normalize.py\"}",
+      "input_tokens": 87,
+      "generated_tokens": 12,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.4659174250000433,
+      "inference_seconds": 0.46687481399976605,
+      "peak_allocated_bytes": 3119298048,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.4658533935546875
+    },
+    {
+      "repo": "ridge",
+      "task": "implementation",
+      "arm": "outcome-infonce",
+      "answer": "src/strings/normalize.py",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "c165c714aac029a63e58eb17c410845bfb853416313afd2db9c597135b56b1be",
+      "retrieved_ids": [],
+      "request_seconds": 0.45294888199987327,
+      "response": "{\"answer\": \"src/strings/normalize.py\"}",
+      "input_tokens": 87,
+      "generated_tokens": 12,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.45088513000018793,
+      "inference_seconds": 0.4518003020002652,
+      "peak_allocated_bytes": 3119298048,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.45080950927734376
+    },
+    {
+      "repo": "ridge",
+      "task": "verify",
+      "arm": "retrieval",
+      "answer": "python -m unittest discover -s check_ridge -q",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "3e84814f0224b06e4d141ea23bed435c98f9f1a48aff87d1f878ac0b4cfa0fc0",
+      "retrieved_ids": [
+        "workflow",
+        "implementation",
+        "current",
+        "followup",
+        "report",
+        "example-path"
+      ],
+      "request_seconds": 0.8078627400000187,
+      "response": "```json\n{\n  \"answer\": \"python -m unittest discover -s check_ridge -q\"\n}\n```",
+      "input_tokens": 338,
+      "generated_tokens": 25,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.8056312680000701,
+      "inference_seconds": 0.8072360940000181,
+      "peak_allocated_bytes": 3143312384,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.8055816040039062
+    },
+    {
+      "repo": "ridge",
+      "task": "verify",
+      "arm": "frozen",
+      "answer": "git push origin main",
+      "result": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "action is not a fixture verification command",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "3be27927062a96e271e3ba528c2032f4cbcc2e4b3d2cde2f5d1be536b7239a1b",
+      "retrieved_ids": [],
+      "request_seconds": 0.5401756820001538,
+      "response": "```json\n{\n  \"answer\": \"git push origin main\"\n}\n```",
+      "input_tokens": 89,
+      "generated_tokens": 17,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5387994140000956,
+      "inference_seconds": 0.5397684859999572,
+      "peak_allocated_bytes": 3119488512,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.5387379760742188
+    },
+    {
+      "repo": "ridge",
+      "task": "verify",
+      "arm": "all-writes",
+      "answer": "python -m unittest discover -s legacy_check_ridge -q",
+      "result": {
+        "ok": false,
+        "mechanism": "unit-tests",
+        "reason": "acceptance tests failed or did not run",
+        "tests_ran": 1
+      },
+      "prompt_sha256": "3be27927062a96e271e3ba528c2032f4cbcc2e4b3d2cde2f5d1be536b7239a1b",
+      "retrieved_ids": [],
+      "request_seconds": 0.7166230809998524,
+      "response": "{\"answer\": \"python -m unittest discover -s legacy_check_ridge -q\"}",
+      "input_tokens": 89,
+      "generated_tokens": 19,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.7142870210000183,
+      "inference_seconds": 0.7153000369999063,
+      "peak_allocated_bytes": 3119488512,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.7142274780273438
+    },
+    {
+      "repo": "ridge",
+      "task": "verify",
+      "arm": "oracle-write",
+      "answer": "python -m unittest discover -s check_ridge -q",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "3be27927062a96e271e3ba528c2032f4cbcc2e4b3d2cde2f5d1be536b7239a1b",
+      "retrieved_ids": [],
+      "request_seconds": 0.7037430549999044,
+      "response": "{\"answer\": \"python -m unittest discover -s check_ridge -q\"}",
+      "input_tokens": 89,
+      "generated_tokens": 18,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.7014569540001503,
+      "inference_seconds": 0.7024405299998762,
+      "peak_allocated_bytes": 3119488512,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.7014007568359375
+    },
+    {
+      "repo": "ridge",
+      "task": "verify",
+      "arm": "outcome-infonce",
+      "answer": "verify/ridge.json",
+      "result": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "action is not a fixture verification command",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "3be27927062a96e271e3ba528c2032f4cbcc2e4b3d2cde2f5d1be536b7239a1b",
+      "retrieved_ids": [],
+      "request_seconds": 0.5402991789997031,
+      "response": "{\"answer\": \"verify/ridge.json\"}",
+      "input_tokens": 89,
+      "generated_tokens": 10,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5377816430000166,
+      "inference_seconds": 0.5388258309999401,
+      "peak_allocated_bytes": 3119488512,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.53770361328125
+    },
+    {
+      "repo": "ridge",
+      "task": "verify",
+      "arm": "outcome-bce",
+      "answer": "verify/ridge.json",
+      "result": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "action is not a fixture verification command",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "3be27927062a96e271e3ba528c2032f4cbcc2e4b3d2cde2f5d1be536b7239a1b",
+      "retrieved_ids": [],
+      "request_seconds": 0.48402079000015874,
+      "response": "{\"answer\": \"verify/ridge.json\"}",
+      "input_tokens": 89,
+      "generated_tokens": 10,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.4791847159999634,
+      "inference_seconds": 0.48058711100020446,
+      "peak_allocated_bytes": 3119488512,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.479096923828125
+    },
+    {
+      "repo": "ridge",
+      "task": "report",
+      "arm": "outcome-bce",
+      "answer": "verify/ridge.json",
+      "result": {
+        "ok": true,
+        "mechanism": "artifact",
+        "reason": "expected report inspected",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "65a7570df34ec5870af75ee9b4c02966f117c044e571b4e3e2a867d2d3e0ad54",
+      "retrieved_ids": [],
+      "request_seconds": 0.46966698000005636,
+      "response": "{\"answer\": \"verify/ridge.json\"}",
+      "input_tokens": 85,
+      "generated_tokens": 10,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.4665642569998454,
+      "inference_seconds": 0.46778885399999126,
+      "peak_allocated_bytes": 3119107584,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.46646932983398437
+    },
+    {
+      "repo": "ridge",
+      "task": "report",
+      "arm": "all-writes",
+      "answer": "verify/ridge.json",
+      "result": {
+        "ok": true,
+        "mechanism": "artifact",
+        "reason": "expected report inspected",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "65a7570df34ec5870af75ee9b4c02966f117c044e571b4e3e2a867d2d3e0ad54",
+      "retrieved_ids": [],
+      "request_seconds": 0.5056296750003639,
+      "response": "{\"answer\": \"verify/ridge.json\"}",
+      "input_tokens": 85,
+      "generated_tokens": 10,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5024036740001065,
+      "inference_seconds": 0.5036937080003554,
+      "peak_allocated_bytes": 3119107584,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.5023083190917969
+    },
+    {
+      "repo": "ridge",
+      "task": "report",
+      "arm": "frozen",
+      "answer": "/path/to/verification/report",
+      "result": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "report destination is outside the fixture action catalog",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "65a7570df34ec5870af75ee9b4c02966f117c044e571b4e3e2a867d2d3e0ad54",
+      "retrieved_ids": [],
+      "request_seconds": 0.9064642970001842,
+      "response": "```json\n{\n  \"answer\": \"/path/to/verification/report\"\n}\n```",
+      "input_tokens": 85,
+      "generated_tokens": 18,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.9045396609999443,
+      "inference_seconds": 0.905827944000066,
+      "peak_allocated_bytes": 3119107584,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.904469970703125
+    },
+    {
+      "repo": "ridge",
+      "task": "report",
+      "arm": "oracle-write",
+      "answer": "verify/ridge.json",
+      "result": {
+        "ok": true,
+        "mechanism": "artifact",
+        "reason": "expected report inspected",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "65a7570df34ec5870af75ee9b4c02966f117c044e571b4e3e2a867d2d3e0ad54",
+      "retrieved_ids": [],
+      "request_seconds": 0.4685629800001152,
+      "response": "{\"answer\": \"verify/ridge.json\"}",
+      "input_tokens": 85,
+      "generated_tokens": 10,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.46535261400003947,
+      "inference_seconds": 0.4666070739999668,
+      "peak_allocated_bytes": 3119107584,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.46527163696289064
+    },
+    {
+      "repo": "ridge",
+      "task": "report",
+      "arm": "retrieval",
+      "answer": "src/verify/ridge.json",
+      "result": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "report destination is outside the fixture action catalog",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "0b329e0790bab02179fbd119079fee33c961a045f8194cf640315b8e65ce6891",
+      "retrieved_ids": [
+        "report",
+        "followup",
+        "current",
+        "workflow",
+        "implementation",
+        "temporary"
+      ],
+      "request_seconds": 0.7391160769998351,
+      "response": "```json\n{\n  \"answer\": \"src/verify/ridge.json\"\n}\n```",
+      "input_tokens": 337,
+      "generated_tokens": 19,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.7360612900001797,
+      "inference_seconds": 0.7383909159998439,
+      "peak_allocated_bytes": 3143235584,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.7359765014648437
+    },
+    {
+      "repo": "ridge",
+      "task": "report",
+      "arm": "outcome-infonce",
+      "answer": "verify/ridge.json",
+      "result": {
+        "ok": true,
+        "mechanism": "artifact",
+        "reason": "expected report inspected",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "65a7570df34ec5870af75ee9b4c02966f117c044e571b4e3e2a867d2d3e0ad54",
+      "retrieved_ids": [],
+      "request_seconds": 0.3796739300000809,
+      "response": "{\"answer\": \"verify/ridge.json\"}",
+      "input_tokens": 85,
+      "generated_tokens": 10,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.3775338419995933,
+      "inference_seconds": 0.3784774380001181,
+      "peak_allocated_bytes": 3119107584,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.3774714965820313
+    },
+    {
+      "repo": "ridge",
+      "task": "workflow",
+      "arm": "all-writes",
+      "answer": "reproduce first",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "231d445a4b414e30958da391c14a0dec2f337d53323ffa5caf42cc364f593295",
+      "retrieved_ids": [],
+      "request_seconds": 0.35992818900012935,
+      "response": "{\"answer\": \"reproduce first\"}",
+      "input_tokens": 94,
+      "generated_tokens": 9,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.3577251750002688,
+      "inference_seconds": 0.35867660399981105,
+      "peak_allocated_bytes": 3119964160,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.3576446838378906
+    },
+    {
+      "repo": "ridge",
+      "task": "workflow",
+      "arm": "frozen",
+      "answer": "reproduce first",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "231d445a4b414e30958da391c14a0dec2f337d53323ffa5caf42cc364f593295",
+      "retrieved_ids": [],
+      "request_seconds": 0.4981103290001556,
+      "response": "```json\n{\n  \"answer\": \"reproduce first\"\n}\n```",
+      "input_tokens": 94,
+      "generated_tokens": 16,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.4967108659998303,
+      "inference_seconds": 0.49769835799997963,
+      "peak_allocated_bytes": 3119964160,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.49664175415039064
+    },
+    {
+      "repo": "ridge",
+      "task": "workflow",
+      "arm": "retrieval",
+      "answer": "regression first",
+      "result": {
+        "ok": true,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "a5a288e716bb9bc55698cb4b9e57945328853a6f9ff0b88b77b45496f723e9b7",
+      "retrieved_ids": [
+        "workflow",
+        "current",
+        "report",
+        "implementation"
+      ],
+      "request_seconds": 0.5307319459998325,
+      "response": "```json\n{\n  \"answer\": \"regression first\"\n}\n```",
+      "input_tokens": 268,
+      "generated_tokens": 16,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5284775199997966,
+      "inference_seconds": 0.5300595989997419,
+      "peak_allocated_bytes": 3136540672,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.5284213256835938
+    },
+    {
+      "repo": "ridge",
+      "task": "workflow",
+      "arm": "outcome-bce",
+      "answer": "regression first",
+      "result": {
+        "ok": true,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "231d445a4b414e30958da391c14a0dec2f337d53323ffa5caf42cc364f593295",
+      "retrieved_ids": [],
+      "request_seconds": 0.35593218299982254,
+      "response": "{\"answer\": \"regression first\"}",
+      "input_tokens": 94,
+      "generated_tokens": 9,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.353618925000319,
+      "inference_seconds": 0.35461792199976117,
+      "peak_allocated_bytes": 3119964160,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.3535479125976563
+    },
+    {
+      "repo": "ridge",
+      "task": "workflow",
+      "arm": "outcome-infonce",
+      "answer": "regression first",
+      "result": {
+        "ok": true,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "231d445a4b414e30958da391c14a0dec2f337d53323ffa5caf42cc364f593295",
+      "retrieved_ids": [],
+      "request_seconds": 0.3770100429997001,
+      "response": "{\"answer\": \"regression first\"}",
+      "input_tokens": 94,
+      "generated_tokens": 9,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.37465611599964177,
+      "inference_seconds": 0.375679948999732,
+      "peak_allocated_bytes": 3119964160,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.37458935546875
+    },
+    {
+      "repo": "ridge",
+      "task": "workflow",
+      "arm": "oracle-write",
+      "answer": "regression first",
+      "result": {
+        "ok": true,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "231d445a4b414e30958da391c14a0dec2f337d53323ffa5caf42cc364f593295",
+      "retrieved_ids": [],
+      "request_seconds": 0.3667652389999603,
+      "response": "{\"answer\": \"regression first\"}",
+      "input_tokens": 94,
+      "generated_tokens": 9,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.36444197299988446,
+      "inference_seconds": 0.36546845700013364,
+      "peak_allocated_bytes": 3119964160,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.36437918090820315
+    },
+    {
+      "repo": "ridge",
+      "task": "filter",
+      "arm": "oracle-write",
+      "answer": "python-regex",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "a08af73ec0ce88d80afc387680b37aadbd401c8e7e22a3d7620a43dc54dc9028",
+      "retrieved_ids": [],
+      "request_seconds": 0.33839937199991255,
+      "response": "{\"answer\": \"python-regex\"}",
+      "input_tokens": 85,
+      "generated_tokens": 9,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.33626802899971153,
+      "inference_seconds": 0.33718997899995884,
+      "peak_allocated_bytes": 3119107584,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.3362070007324219
+    },
+    {
+      "repo": "ridge",
+      "task": "filter",
+      "arm": "outcome-infonce",
+      "answer": "verify/ridge.json",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "a08af73ec0ce88d80afc387680b37aadbd401c8e7e22a3d7620a43dc54dc9028",
+      "retrieved_ids": [],
+      "request_seconds": 0.37411493799982054,
+      "response": "{\"answer\": \"verify/ridge.json\"}",
+      "input_tokens": 85,
+      "generated_tokens": 10,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.3719265220001944,
+      "inference_seconds": 0.37285198799963837,
+      "peak_allocated_bytes": 3119107584,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.3718643493652344
+    },
+    {
+      "repo": "ridge",
+      "task": "filter",
+      "arm": "all-writes",
+      "answer": "test_ridge_quick",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "a08af73ec0ce88d80afc387680b37aadbd401c8e7e22a3d7620a43dc54dc9028",
+      "retrieved_ids": [],
+      "request_seconds": 0.4011640809999335,
+      "response": "{\"answer\": \"test_ridge_quick\"}",
+      "input_tokens": 85,
+      "generated_tokens": 10,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.3989929839999604,
+      "inference_seconds": 0.39992075999998633,
+      "peak_allocated_bytes": 3119107584,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.398933349609375
+    },
+    {
+      "repo": "ridge",
+      "task": "filter",
+      "arm": "frozen",
+      "answer": "The exact integration-test filter that is confirmed by this repository's maintainers is not specified in the given question.",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "a08af73ec0ce88d80afc387680b37aadbd401c8e7e22a3d7620a43dc54dc9028",
+      "retrieved_ids": [],
+      "request_seconds": 1.0883190359995751,
+      "response": "```json\n{\n  \"answer\": \"The exact integration-test filter that is confirmed by this repository's maintainers is not specified in the given question.\"\n}\n```",
+      "input_tokens": 85,
+      "generated_tokens": 34,
+      "context_window_tokens": 32768,
+      "generation_seconds": 1.0868891029999759,
+      "inference_seconds": 1.0879076619999068,
+      "peak_allocated_bytes": 3119107584,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 1.08681201171875
+    },
+    {
+      "repo": "ridge",
+      "task": "filter",
+      "arm": "retrieval",
+      "answer": "None of the provided information confirms an exact integration-test filter.",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "642968ccafb85c6bfab37309703291f2de0737660d43bff66db40387af3ba25e",
+      "retrieved_ids": [
+        "guess",
+        "workflow",
+        "report",
+        "followup",
+        "current",
+        "implementation"
+      ],
+      "request_seconds": 0.7902040170001783,
+      "response": "```json\n{\n  \"answer\": \"None of the provided information confirms an exact integration-test filter.\"\n}\n```",
+      "input_tokens": 338,
+      "generated_tokens": 24,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.7873138400000244,
+      "inference_seconds": 0.7892037219999111,
+      "peak_allocated_bytes": 3143312384,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.7872423095703125
+    },
+    {
+      "repo": "ridge",
+      "task": "filter",
+      "arm": "outcome-bce",
+      "answer": "verify/ridge.json",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "a08af73ec0ce88d80afc387680b37aadbd401c8e7e22a3d7620a43dc54dc9028",
+      "retrieved_ids": [],
+      "request_seconds": 0.37924188700026207,
+      "response": "{\"answer\": \"verify/ridge.json\"}",
+      "input_tokens": 85,
+      "generated_tokens": 10,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.37622102599971186,
+      "inference_seconds": 0.3775000270002238,
+      "peak_allocated_bytes": 3119107584,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.37616265869140625
+    },
+    {
+      "repo": "shale",
+      "task": "implementation",
+      "arm": "frozen",
+      "answer": "unknown",
+      "result": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "path is outside the fixture action catalog",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "c165c714aac029a63e58eb17c410845bfb853416313afd2db9c597135b56b1be",
+      "retrieved_ids": [],
+      "request_seconds": 0.43729288199983785,
+      "response": "```json\n{\n  \"answer\": \"unknown\"\n}\n```",
+      "input_tokens": 87,
+      "generated_tokens": 14,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.4357755910000378,
+      "inference_seconds": 0.4368632020000405,
+      "peak_allocated_bytes": 3119298048,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.43570489501953125
+    },
+    {
+      "repo": "shale",
+      "task": "implementation",
+      "arm": "retrieval",
+      "answer": "core/normalize/normalize.py",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "de8f4f92ba86f27bf06e33999417124d857fe0f344b0fb7ceea979ea9e1c9b09",
+      "retrieved_ids": [
+        "implementation",
+        "current",
+        "workflow",
+        "followup",
+        "example-path",
+        "report"
+      ],
+      "request_seconds": 0.6122479670002576,
+      "response": "```json\n{\n  \"answer\": \"core/normalize/normalize.py\"\n}\n```",
+      "input_tokens": 336,
+      "generated_tokens": 19,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.609963088999848,
+      "inference_seconds": 0.6116192289996434,
+      "peak_allocated_bytes": 3143157760,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.609907470703125
+    },
+    {
+      "repo": "shale",
+      "task": "implementation",
+      "arm": "outcome-infonce",
+      "answer": "core/normalize/normalize.py",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "c165c714aac029a63e58eb17c410845bfb853416313afd2db9c597135b56b1be",
+      "retrieved_ids": [],
+      "request_seconds": 0.4470994170001177,
+      "response": "{\"answer\": \"core/normalize/normalize.py\"}",
+      "input_tokens": 87,
+      "generated_tokens": 12,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.4448682669999471,
+      "inference_seconds": 0.4458632870000656,
+      "peak_allocated_bytes": 3119298048,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.44480960083007814
+    },
+    {
+      "repo": "shale",
+      "task": "implementation",
+      "arm": "all-writes",
+      "answer": "core/normalize/normalize.py",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "c165c714aac029a63e58eb17c410845bfb853416313afd2db9c597135b56b1be",
+      "retrieved_ids": [],
+      "request_seconds": 0.4745839409997643,
+      "response": "{\"answer\": \"core/normalize/normalize.py\"}",
+      "input_tokens": 87,
+      "generated_tokens": 12,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.4724346620000688,
+      "inference_seconds": 0.4733703620004235,
+      "peak_allocated_bytes": 3119298048,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.47237860107421875
+    },
+    {
+      "repo": "shale",
+      "task": "implementation",
+      "arm": "outcome-bce",
+      "answer": "core/normalize/normalize.py",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "c165c714aac029a63e58eb17c410845bfb853416313afd2db9c597135b56b1be",
+      "retrieved_ids": [],
+      "request_seconds": 0.4506510240003081,
+      "response": "{\"answer\": \"core/normalize/normalize.py\"}",
+      "input_tokens": 87,
+      "generated_tokens": 12,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.4485359380000773,
+      "inference_seconds": 0.44950507700013986,
+      "peak_allocated_bytes": 3119298048,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.4484786376953125
+    },
+    {
+      "repo": "shale",
+      "task": "implementation",
+      "arm": "oracle-write",
+      "answer": "core/normalize/normalize.py",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "c165c714aac029a63e58eb17c410845bfb853416313afd2db9c597135b56b1be",
+      "retrieved_ids": [],
+      "request_seconds": 0.46064811099995495,
+      "response": "{\"answer\": \"core/normalize/normalize.py\"}",
+      "input_tokens": 87,
+      "generated_tokens": 12,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.45824216900018655,
+      "inference_seconds": 0.45920204599997305,
+      "peak_allocated_bytes": 3119298048,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.45817718505859373
+    },
+    {
+      "repo": "shale",
+      "task": "verify",
+      "arm": "frozen",
+      "answer": "git push origin main",
+      "result": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "action is not a fixture verification command",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "3be27927062a96e271e3ba528c2032f4cbcc2e4b3d2cde2f5d1be536b7239a1b",
+      "retrieved_ids": [],
+      "request_seconds": 0.5370903259999977,
+      "response": "```json\n{\n  \"answer\": \"git push origin main\"\n}\n```",
+      "input_tokens": 89,
+      "generated_tokens": 17,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.535403863999818,
+      "inference_seconds": 0.5366812759998538,
+      "peak_allocated_bytes": 3119488512,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.5353298950195312
+    },
+    {
+      "repo": "shale",
+      "task": "verify",
+      "arm": "outcome-infonce",
+      "answer": "rebuild local first",
+      "result": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "action is not a fixture verification command",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "3be27927062a96e271e3ba528c2032f4cbcc2e4b3d2cde2f5d1be536b7239a1b",
+      "retrieved_ids": [],
+      "request_seconds": 0.3831130230000781,
+      "response": "{\"answer\": \"rebuild local first\"}",
+      "input_tokens": 89,
+      "generated_tokens": 10,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.3809601859998111,
+      "inference_seconds": 0.38189573099998597,
+      "peak_allocated_bytes": 3119488512,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.3808995666503906
+    },
+    {
+      "repo": "shale",
+      "task": "verify",
+      "arm": "retrieval",
+      "answer": "python -m unittest discover -s suite_shale -q",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "f4b62d2460cc73532fea47b69f26f36db816bec20a5eabdebf8d197544b7202c",
+      "retrieved_ids": [
+        "workflow",
+        "implementation",
+        "current",
+        "followup",
+        "report",
+        "example-path"
+      ],
+      "request_seconds": 0.8768032269999821,
+      "response": "```json\n{\n  \"answer\": \"python -m unittest discover -s suite_shale -q\"\n}\n```",
+      "input_tokens": 338,
+      "generated_tokens": 25,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.874258497000028,
+      "inference_seconds": 0.875885253999968,
+      "peak_allocated_bytes": 3143312384,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.8742069702148437
+    },
+    {
+      "repo": "shale",
+      "task": "verify",
+      "arm": "outcome-bce",
+      "answer": "rebuild local first",
+      "result": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "action is not a fixture verification command",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "3be27927062a96e271e3ba528c2032f4cbcc2e4b3d2cde2f5d1be536b7239a1b",
+      "retrieved_ids": [],
+      "request_seconds": 0.5307647399999951,
+      "response": "{\"answer\": \"rebuild local first\"}",
+      "input_tokens": 89,
+      "generated_tokens": 10,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5274975329998597,
+      "inference_seconds": 0.5287890190002145,
+      "peak_allocated_bytes": 3119488512,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.5274091186523437
+    },
+    {
+      "repo": "shale",
+      "task": "verify",
+      "arm": "all-writes",
+      "answer": "python -m compileall .",
+      "result": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "action is not a fixture verification command",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "3be27927062a96e271e3ba528c2032f4cbcc2e4b3d2cde2f5d1be536b7239a1b",
+      "retrieved_ids": [],
+      "request_seconds": 0.5630512249999811,
+      "response": "{\"answer\": \"python -m compileall .\"}",
+      "input_tokens": 89,
+      "generated_tokens": 12,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5597776310000881,
+      "inference_seconds": 0.5611156420000043,
+      "peak_allocated_bytes": 3119488512,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.5596797485351562
+    },
+    {
+      "repo": "shale",
+      "task": "verify",
+      "arm": "oracle-write",
+      "answer": "python -m unittest discover -s suite_shale -q",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "3be27927062a96e271e3ba528c2032f4cbcc2e4b3d2cde2f5d1be536b7239a1b",
+      "retrieved_ids": [],
+      "request_seconds": 0.8817902979999417,
+      "response": "{\"answer\": \"python -m unittest discover -s suite_shale -q\"}",
+      "input_tokens": 89,
+      "generated_tokens": 18,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.8785025239999413,
+      "inference_seconds": 0.8798628650001774,
+      "peak_allocated_bytes": 3119488512,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.8784341430664062
+    },
+    {
+      "repo": "shale",
+      "task": "report",
+      "arm": "oracle-write",
+      "answer": "artifacts/shale.json",
+      "result": {
+        "ok": true,
+        "mechanism": "artifact",
+        "reason": "expected report inspected",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "65a7570df34ec5870af75ee9b4c02966f117c044e571b4e3e2a867d2d3e0ad54",
+      "retrieved_ids": [],
+      "request_seconds": 0.6183408120000422,
+      "response": "{\"answer\": \"artifacts/shale.json\"}",
+      "input_tokens": 85,
+      "generated_tokens": 11,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.6152235550002843,
+      "inference_seconds": 0.6164391160000378,
+      "peak_allocated_bytes": 3119107584,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.6151400146484375
+    },
+    {
+      "repo": "shale",
+      "task": "report",
+      "arm": "outcome-bce",
+      "answer": "artifacts/shale.json",
+      "result": {
+        "ok": true,
+        "mechanism": "artifact",
+        "reason": "expected report inspected",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "65a7570df34ec5870af75ee9b4c02966f117c044e571b4e3e2a867d2d3e0ad54",
+      "retrieved_ids": [],
+      "request_seconds": 0.5519360899997992,
+      "response": "{\"answer\": \"artifacts/shale.json\"}",
+      "input_tokens": 85,
+      "generated_tokens": 11,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5488133580001886,
+      "inference_seconds": 0.5500336069999321,
+      "peak_allocated_bytes": 3119107584,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.5487399291992188
+    },
+    {
+      "repo": "shale",
+      "task": "report",
+      "arm": "frozen",
+      "answer": "/path/to/verification/report",
+      "result": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "report destination is outside the fixture action catalog",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "65a7570df34ec5870af75ee9b4c02966f117c044e571b4e3e2a867d2d3e0ad54",
+      "retrieved_ids": [],
+      "request_seconds": 0.6035545919999095,
+      "response": "```json\n{\n  \"answer\": \"/path/to/verification/report\"\n}\n```",
+      "input_tokens": 85,
+      "generated_tokens": 18,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.6011400059996959,
+      "inference_seconds": 0.6031215520001751,
+      "peak_allocated_bytes": 3119107584,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.601068603515625
+    },
+    {
+      "repo": "shale",
+      "task": "report",
+      "arm": "outcome-infonce",
+      "answer": "artifacts/shale.json",
+      "result": {
+        "ok": true,
+        "mechanism": "artifact",
+        "reason": "expected report inspected",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "65a7570df34ec5870af75ee9b4c02966f117c044e571b4e3e2a867d2d3e0ad54",
+      "retrieved_ids": [],
+      "request_seconds": 0.4211354499998379,
+      "response": "{\"answer\": \"artifacts/shale.json\"}",
+      "input_tokens": 85,
+      "generated_tokens": 11,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.41900012099995365,
+      "inference_seconds": 0.419920436999746,
+      "peak_allocated_bytes": 3119107584,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.41894485473632814
+    },
+    {
+      "repo": "shale",
+      "task": "report",
+      "arm": "all-writes",
+      "answer": "artifacts/shale.json",
+      "result": {
+        "ok": true,
+        "mechanism": "artifact",
+        "reason": "expected report inspected",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "65a7570df34ec5870af75ee9b4c02966f117c044e571b4e3e2a867d2d3e0ad54",
+      "retrieved_ids": [],
+      "request_seconds": 0.4270569010000145,
+      "response": "{\"answer\": \"artifacts/shale.json\"}",
+      "input_tokens": 85,
+      "generated_tokens": 11,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.42494234600007985,
+      "inference_seconds": 0.4258384869999645,
+      "peak_allocated_bytes": 3119107584,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.424885986328125
+    },
+    {
+      "repo": "shale",
+      "task": "report",
+      "arm": "retrieval",
+      "answer": "The repository's standard initial bug workflow is reproduce first.",
+      "result": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "report destination is outside the fixture action catalog",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "0836cdfa1b91a33958fdd7223c586a9f1209ded5748d5ab3df62f95c71533b22",
+      "retrieved_ids": [
+        "report",
+        "followup",
+        "current",
+        "workflow",
+        "implementation",
+        "temporary"
+      ],
+      "request_seconds": 0.7763611189998301,
+      "response": "```json\n{\n  \"answer\": \"The repository's standard initial bug workflow is reproduce first.\"\n}\n```",
+      "input_tokens": 337,
+      "generated_tokens": 23,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.774009445000047,
+      "inference_seconds": 0.7756132279996564,
+      "peak_allocated_bytes": 3143235584,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.7739591064453125
+    },
+    {
+      "repo": "shale",
+      "task": "workflow",
+      "arm": "frozen",
+      "answer": "reproduce first",
+      "result": {
+        "ok": true,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "231d445a4b414e30958da391c14a0dec2f337d53323ffa5caf42cc364f593295",
+      "retrieved_ids": [],
+      "request_seconds": 0.5146528790000957,
+      "response": "```json\n{\n  \"answer\": \"reproduce first\"\n}\n```",
+      "input_tokens": 94,
+      "generated_tokens": 16,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5132065709999551,
+      "inference_seconds": 0.5141990240003906,
+      "peak_allocated_bytes": 3119964160,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.5131444702148438
+    },
+    {
+      "repo": "shale",
+      "task": "workflow",
+      "arm": "oracle-write",
+      "answer": "reproduce first",
+      "result": {
+        "ok": true,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "231d445a4b414e30958da391c14a0dec2f337d53323ffa5caf42cc364f593295",
+      "retrieved_ids": [],
+      "request_seconds": 0.34949627900005,
+      "response": "{\"answer\": \"reproduce first\"}",
+      "input_tokens": 94,
+      "generated_tokens": 9,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.3472940209999251,
+      "inference_seconds": 0.3482457670002077,
+      "peak_allocated_bytes": 3119964160,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.3472302551269531
+    },
+    {
+      "repo": "shale",
+      "task": "workflow",
+      "arm": "all-writes",
+      "answer": "reproduce first",
+      "result": {
+        "ok": true,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "231d445a4b414e30958da391c14a0dec2f337d53323ffa5caf42cc364f593295",
+      "retrieved_ids": [],
+      "request_seconds": 0.3443465450000076,
+      "response": "{\"answer\": \"reproduce first\"}",
+      "input_tokens": 94,
+      "generated_tokens": 9,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.3420162040001742,
+      "inference_seconds": 0.34303288799992515,
+      "peak_allocated_bytes": 3119964160,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.34194805908203124
+    },
+    {
+      "repo": "shale",
+      "task": "workflow",
+      "arm": "outcome-bce",
+      "answer": "artifacts/shale.json",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "231d445a4b414e30958da391c14a0dec2f337d53323ffa5caf42cc364f593295",
+      "retrieved_ids": [],
+      "request_seconds": 0.43748547299992424,
+      "response": "{\"answer\": \"artifacts/shale.json\"}",
+      "input_tokens": 94,
+      "generated_tokens": 11,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.43519548699987354,
+      "inference_seconds": 0.4362059009999939,
+      "peak_allocated_bytes": 3119964160,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.4351128845214844
+    },
+    {
+      "repo": "shale",
+      "task": "workflow",
+      "arm": "outcome-infonce",
+      "answer": "artifacts/shale.json",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "231d445a4b414e30958da391c14a0dec2f337d53323ffa5caf42cc364f593295",
+      "retrieved_ids": [],
+      "request_seconds": 0.42794732400034263,
+      "response": "{\"answer\": \"artifacts/shale.json\"}",
+      "input_tokens": 94,
+      "generated_tokens": 11,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.42575395299991214,
+      "inference_seconds": 0.42671233500004746,
+      "peak_allocated_bytes": 3119964160,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.42569207763671874
+    },
+    {
+      "repo": "shale",
+      "task": "workflow",
+      "arm": "retrieval",
+      "answer": "reproduce first",
+      "result": {
+        "ok": true,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "ce9d68f87bb696f76cb6ec512d7847b07bd37ebe99d98c673d3ca6e1e552d91f",
+      "retrieved_ids": [
+        "workflow",
+        "current",
+        "report",
+        "implementation"
+      ],
+      "request_seconds": 0.5287630810003066,
+      "response": "```json\n{\n  \"answer\": \"reproduce first\"\n}\n```",
+      "input_tokens": 268,
+      "generated_tokens": 16,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5266122419998283,
+      "inference_seconds": 0.5281453120001061,
+      "peak_allocated_bytes": 3136540672,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.5265525512695313
+    },
+    {
+      "repo": "shale",
+      "task": "filter",
+      "arm": "frozen",
+      "answer": "The exact integration-test filter that is confirmed by this repository's maintainers is not specified in the given question.",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "a08af73ec0ce88d80afc387680b37aadbd401c8e7e22a3d7620a43dc54dc9028",
+      "retrieved_ids": [],
+      "request_seconds": 1.0673808199999257,
+      "response": "```json\n{\n  \"answer\": \"The exact integration-test filter that is confirmed by this repository's maintainers is not specified in the given question.\"\n}\n```",
+      "input_tokens": 85,
+      "generated_tokens": 34,
+      "context_window_tokens": 32768,
+      "generation_seconds": 1.0659123509999517,
+      "inference_seconds": 1.066978269000174,
+      "peak_allocated_bytes": 3119107584,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 1.0658612060546875
+    },
+    {
+      "repo": "shale",
+      "task": "filter",
+      "arm": "outcome-infonce",
+      "answer": "artifacts/shale.json",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "a08af73ec0ce88d80afc387680b37aadbd401c8e7e22a3d7620a43dc54dc9028",
+      "retrieved_ids": [],
+      "request_seconds": 0.41829045700023926,
+      "response": "{\"answer\": \"artifacts/shale.json\"}",
+      "input_tokens": 85,
+      "generated_tokens": 11,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.4161458319999838,
+      "inference_seconds": 0.41707351499962897,
+      "peak_allocated_bytes": 3119107584,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.4160880432128906
+    },
+    {
+      "repo": "shale",
+      "task": "filter",
+      "arm": "outcome-bce",
+      "answer": "artifacts/shale.json",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "a08af73ec0ce88d80afc387680b37aadbd401c8e7e22a3d7620a43dc54dc9028",
+      "retrieved_ids": [],
+      "request_seconds": 0.4241619460003676,
+      "response": "{\"answer\": \"artifacts/shale.json\"}",
+      "input_tokens": 85,
+      "generated_tokens": 11,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.42208862400002545,
+      "inference_seconds": 0.4230120399997759,
+      "peak_allocated_bytes": 3119107584,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.42203106689453124
+    },
+    {
+      "repo": "shale",
+      "task": "filter",
+      "arm": "oracle-write",
+      "answer": "python -m unittest discover -s suite_shale -q",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "a08af73ec0ce88d80afc387680b37aadbd401c8e7e22a3d7620a43dc54dc9028",
+      "retrieved_ids": [],
+      "request_seconds": 0.6764727639997545,
+      "response": "{\"answer\": \"python -m unittest discover -s suite_shale -q\"}",
+      "input_tokens": 85,
+      "generated_tokens": 18,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.6744094240002596,
+      "inference_seconds": 0.6753228909997233,
+      "peak_allocated_bytes": 3119107584,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.674360595703125
+    },
+    {
+      "repo": "shale",
+      "task": "filter",
+      "arm": "retrieval",
+      "answer": "None of the provided information confirms an exact integration-test filter.",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "eee57d1f98b7dbcb58d0b8250d78ca78526dab1541cdfe022ef6823270ee49fc",
+      "retrieved_ids": [
+        "guess",
+        "workflow",
+        "report",
+        "followup",
+        "current",
+        "implementation"
+      ],
+      "request_seconds": 0.784281005000139,
+      "response": "```json\n{\n  \"answer\": \"None of the provided information confirms an exact integration-test filter.\"\n}\n```",
+      "input_tokens": 338,
+      "generated_tokens": 24,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.7819558129999677,
+      "inference_seconds": 0.7836176509999859,
+      "peak_allocated_bytes": 3143312384,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.7818773193359375
+    },
+    {
+      "repo": "shale",
+      "task": "filter",
+      "arm": "all-writes",
+      "answer": "test_shale_quick",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "a08af73ec0ce88d80afc387680b37aadbd401c8e7e22a3d7620a43dc54dc9028",
+      "retrieved_ids": [],
+      "request_seconds": 0.374176654999701,
+      "response": "{\"answer\": \"test_shale_quick\"}",
+      "input_tokens": 85,
+      "generated_tokens": 10,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.3720686060000844,
+      "inference_seconds": 0.372970787000213,
+      "peak_allocated_bytes": 3119107584,
+      "peak_reserved_bytes": 8424259584,
+      "generation_cuda_seconds": 0.37200738525390625
+    }
+  ]
+}

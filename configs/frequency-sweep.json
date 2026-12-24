@@ -1,0 +1,15 @@
+{
+  "seed": 2026,
+  "rank": 4,
+  "alpha": 8,
+  "steps": 28,
+  "batch_size": 4,
+  "learning_rate": 0.0015,
+  "target_modules": ["q_proj", "v_proj"],
+  "strengths": [0.65, 1.0],
+  "betas": [0.0, 0.5, 1.0],
+  "budgets": [0, 1, 2],
+  "routes": ["joint", "typed"],
+  "weight_cap": 2.5,
+  "dose": [1, 2, 4, 8]
+}

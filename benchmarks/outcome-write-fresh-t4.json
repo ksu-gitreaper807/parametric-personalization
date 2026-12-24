@@ -1,0 +1,4339 @@
+{
+  "experiment": "execution-outcome-literal-write-v1",
+  "model": {
+    "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "license": "Apache-2.0",
+    "dtype": "float16",
+    "seed": 2026,
+    "max_new_tokens": 48
+  },
+  "environment": {
+    "python": "3.13.18",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.1",
+    "accelerate": "1.16.0",
+    "cuda": "13.0",
+    "gpu": "Tesla T4",
+    "gpu_total_bytes": 15637086208
+  },
+  "settings": {
+    "gate_width": 192,
+    "gate_hidden": 48,
+    "gate_epochs": 48,
+    "gate_lr": 0.005,
+    "write_budget": 4,
+    "write_cost": 0.015,
+    "infonce_weight": 0.35,
+    "infonce_temperature": 0.35,
+    "writer_rank": 8,
+    "writer_alpha": 16,
+    "writer_steps": 32,
+    "writer_lr": 0.002,
+    "target_modules": [
+      "q_proj",
+      "v_proj"
+    ],
+    "max_sequence_tokens": 192,
+    "max_new_tokens": 48,
+    "seed": 2026,
+    "cohort": "fresh",
+    "augment_gate": true,
+    "calibrate_gate": true,
+    "merge_serving": true
+  },
+  "corpus_sha256": "29bde8a96254841c072a6431b82b2c1a31b51771633477f0c0f98c4ea237a9b1",
+  "train_repos": [
+    "basalt",
+    "elm",
+    "fern",
+    "grove",
+    "lagoon",
+    "orbit"
+  ],
+  "validation_repos": [
+    "harbor",
+    "spruce"
+  ],
+  "test_repos": [
+    "quartz",
+    "ivy",
+    "lichen",
+    "moss"
+  ],
+  "base_digest_before": "fdf003e3fecca614b5f4cd70e02a7a0f7e28f9422bcd4fb509dcb025a8a4470a",
+  "base_digest_after": "fdf003e3fecca614b5f4cd70e02a7a0f7e28f9422bcd4fb509dcb025a8a4470a",
+  "gate_label_creation_seconds": 2.401419657000588,
+  "gate_training": {
+    "outcome-bce": {
+      "training_seconds": 0.729109553998569,
+      "trace": [
+        {
+          "epoch": 1,
+          "bce": 0.5903887103001276,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 2,
+          "bce": 0.31695350135366124,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 3,
+          "bce": 0.12409089288363855,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 4,
+          "bce": 0.04493421968072653,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 5,
+          "bce": 0.01948042237199843,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 6,
+          "bce": 0.010550249523172775,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 7,
+          "bce": 0.007027606635044019,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 8,
+          "bce": 0.005163664172869176,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 9,
+          "bce": 0.004064720667277773,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 10,
+          "bce": 0.003310545075995227,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 11,
+          "bce": 0.002762584937348341,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 12,
+          "bce": 0.0023543918214272708,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 13,
+          "bce": 0.0020215945745197437,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 14,
+          "bce": 0.0017644523759372532,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 15,
+          "bce": 0.001557340903673321,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 16,
+          "bce": 0.0013703050596329074,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 17,
+          "bce": 0.0012292093985403578,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 18,
+          "bce": 0.0011055202630814165,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 19,
+          "bce": 0.0010012572505123292,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 20,
+          "bce": 0.0009088093162669489,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 21,
+          "bce": 0.0008307813598851984,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 22,
+          "bce": 0.0007661380125985792,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 23,
+          "bce": 0.0007035875654158493,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 24,
+          "bce": 0.0006531942344736308,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 25,
+          "bce": 0.0006040500544865305,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 26,
+          "bce": 0.0005637585539564801,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 27,
+          "bce": 0.0005250547765172087,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 28,
+          "bce": 0.0004927220603955599,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 29,
+          "bce": 0.00046197140666966635,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 30,
+          "bce": 0.00043434817537975806,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 31,
+          "bce": 0.00040949450340121984,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 32,
+          "bce": 0.00038648731424473226,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 33,
+          "bce": 0.0003659883950604126,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 34,
+          "bce": 0.00034680336830206215,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 35,
+          "bce": 0.00032895184631343,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 36,
+          "bce": 0.0003125946738388545,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 37,
+          "bce": 0.00029755826593221474,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 38,
+          "bce": 0.0002842054236680269,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 39,
+          "bce": 0.0002712534830304018,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 40,
+          "bce": 0.0002586371677656037,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 41,
+          "bce": 0.00024763267356320284,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 42,
+          "bce": 0.0002373494498897344,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 43,
+          "bce": 0.000227712112973677,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 44,
+          "bce": 0.0002180987345733835,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 45,
+          "bce": 0.00020957403588302745,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 46,
+          "bce": 0.00020197882622596808,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 47,
+          "bce": 0.0001937060478667263,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 48,
+          "bce": 0.00018677263991169943,
+          "infonce": 0.0
+        }
+      ],
+      "calibration_seconds": 0.005034055000578519,
+      "threshold": -7.798769474029541,
+      "episodes": 12,
+      "validation": {
+        "harbor": {
+          "selected": [
+            "implementation",
+            "report",
+            "workflow",
+            "current"
+          ],
+          "useful": [
+            "current",
+            "implementation",
+            "report",
+            "workflow"
+          ],
+          "selected_useful": 4,
+          "selected_failed": 0
+        },
+        "spruce": {
+          "selected": [
+            "implementation",
+            "report",
+            "workflow",
+            "current"
+          ],
+          "useful": [
+            "current",
+            "implementation",
+            "report",
+            "workflow"
+          ],
+          "selected_useful": 4,
+          "selected_failed": 0
+        }
+      }
+    },
+    "outcome-infonce": {
+      "training_seconds": 0.9735679260011239,
+      "trace": [
+        {
+          "epoch": 1,
+          "bce": 0.5982191835840543,
+          "infonce": 0.5827976216872534
+        },
+        {
+          "epoch": 2,
+          "bce": 0.3429609015583992,
+          "infonce": 0.033362791407853365
+        },
+        {
+          "epoch": 3,
+          "bce": 0.16336500955124697,
+          "infonce": 0.001603931188583374
+        },
+        {
+          "epoch": 4,
+          "bce": 0.07834623474627733,
+          "infonce": 6.0016910235087075e-05
+        },
+        {
+          "epoch": 5,
+          "bce": 0.04219595311830441,
+          "infonce": 4.818042119344075e-06
+        },
+        {
+          "epoch": 6,
+          "bce": 0.02532679991175731,
+          "infonce": 2.284844716389974e-07
+        },
+        {
+          "epoch": 7,
+          "bce": 0.016934521961957216,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 8,
+          "bce": 0.012255344617490968,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 9,
+          "bce": 0.009411747373330096,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 10,
+          "bce": 0.007534859197524686,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 11,
+          "bce": 0.0062001356078932686,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 12,
+          "bce": 0.005224775387129436,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 13,
+          "bce": 0.00445091303360338,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 14,
+          "bce": 0.0038666310138069093,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 15,
+          "bce": 0.0033966187426509955,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 16,
+          "bce": 0.0029792622663080692,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 17,
+          "bce": 0.00266576447756961,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 18,
+          "bce": 0.0023929647383435317,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 19,
+          "bce": 0.002163952653063461,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 20,
+          "bce": 0.001960750863266488,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 21,
+          "bce": 0.001789762075835218,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 22,
+          "bce": 0.001648819006125753,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 23,
+          "bce": 0.0015123110400357593,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 24,
+          "bce": 0.0014028367586433887,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 25,
+          "bce": 0.001296164031373337,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 26,
+          "bce": 0.0012084939177536096,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 27,
+          "bce": 0.001124350926450764,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 28,
+          "bce": 0.0010544804827077314,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 29,
+          "bce": 0.0009876220574369654,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 30,
+          "bce": 0.0009278541013676053,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 31,
+          "bce": 0.0008736308664083481,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 32,
+          "bce": 0.0008242424616279701,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 33,
+          "bce": 0.0007795527684114253,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 34,
+          "bce": 0.0007380401948466897,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 35,
+          "bce": 0.0006995922691809634,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 36,
+          "bce": 0.0006642521645214098,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 37,
+          "bce": 0.0006315493543903964,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 38,
+          "bce": 0.0006027252651013745,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 39,
+          "bce": 0.0005747878700882817,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 40,
+          "bce": 0.000547777444201832,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 41,
+          "bce": 0.0005239303306249591,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 42,
+          "bce": 0.0005017858735906581,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 43,
+          "bce": 0.0004810794780496508,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 44,
+          "bce": 0.0004602098148704196,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 45,
+          "bce": 0.0004420395174141352,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 46,
+          "bce": 0.00042565773280027014,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 47,
+          "bce": 0.00040779410968146596,
+          "infonce": 0.0
+        },
+        {
+          "epoch": 48,
+          "bce": 0.00039292940103526536,
+          "infonce": 0.0
+        }
+      ],
+      "calibration_seconds": 0.003403200000320794,
+      "threshold": -7.053995132446289,
+      "episodes": 12,
+      "validation": {
+        "harbor": {
+          "selected": [
+            "implementation",
+            "report",
+            "workflow",
+            "current"
+          ],
+          "useful": [
+            "current",
+            "implementation",
+            "report",
+            "workflow"
+          ],
+          "selected_useful": 4,
+          "selected_failed": 0
+        },
+        "spruce": {
+          "selected": [
+            "implementation",
+            "report",
+            "workflow",
+            "current"
+          ],
+          "useful": [
+            "current",
+            "implementation",
+            "report",
+            "workflow"
+          ],
+          "selected_useful": 4,
+          "selected_failed": 0
+        }
+      }
+    }
+  },
+  "writers": {
+    "quartz": {
+      "all-writes": {
+        "selected": [
+          "current",
+          "example-path",
+          "guess",
+          "implementation",
+          "legacy",
+          "report",
+          "temporary",
+          "workflow"
+        ],
+        "useful": [
+          "current",
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "selected_useful": 4,
+        "selected_failed": 4,
+        "writer_seconds": 10.650811811001404,
+        "writer_peak_allocated_bytes": 6501426688,
+        "examples_per_step": 8,
+        "steps": 32,
+        "initial_loss": 4.079512596130371,
+        "final_loss": 0.06128953397274017,
+        "adapter_bytes": 4370128,
+        "artifact": "quartz/c3eb84ab03be/adapter.safetensors",
+        "reused_in_trial": false,
+        "merge_seconds": 0.009472770001593744
+      },
+      "outcome-bce": {
+        "selected": [
+          "current",
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "useful": [
+          "current",
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "selected_useful": 4,
+        "selected_failed": 0,
+        "writer_seconds": 5.869387110000389,
+        "writer_peak_allocated_bytes": 4807820800,
+        "examples_per_step": 4,
+        "steps": 32,
+        "initial_loss": 4.137118816375732,
+        "final_loss": 8.17741165519692e-05,
+        "adapter_bytes": 4370128,
+        "artifact": "quartz/c1390e111067/adapter.safetensors",
+        "reused_in_trial": false,
+        "merge_seconds": 0.009514838999166386
+      },
+      "outcome-infonce": {
+        "selected": [
+          "current",
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "useful": [
+          "current",
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "selected_useful": 4,
+        "selected_failed": 0,
+        "writer_seconds": 5.869387110000389,
+        "writer_peak_allocated_bytes": 4807820800,
+        "examples_per_step": 4,
+        "steps": 32,
+        "initial_loss": 4.137118816375732,
+        "final_loss": 8.17741165519692e-05,
+        "adapter_bytes": 4370128,
+        "artifact": "quartz/c1390e111067/adapter.safetensors",
+        "reused_in_trial": true,
+        "merge_seconds": 0.02376827100124501
+      },
+      "oracle-write": {
+        "selected": [
+          "current",
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "useful": [
+          "current",
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "selected_useful": 4,
+        "selected_failed": 0,
+        "writer_seconds": 5.869387110000389,
+        "writer_peak_allocated_bytes": 4807820800,
+        "examples_per_step": 4,
+        "steps": 32,
+        "initial_loss": 4.137118816375732,
+        "final_loss": 8.17741165519692e-05,
+        "adapter_bytes": 4370128,
+        "artifact": "quartz/c1390e111067/adapter.safetensors",
+        "reused_in_trial": true,
+        "merge_seconds": 0.00948548300038965
+      }
+    },
+    "ivy": {
+      "all-writes": {
+        "selected": [
+          "current",
+          "example-path",
+          "guess",
+          "implementation",
+          "legacy",
+          "report",
+          "temporary",
+          "workflow"
+        ],
+        "useful": [
+          "current",
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "selected_useful": 4,
+        "selected_failed": 4,
+        "writer_seconds": 10.901627950999682,
+        "writer_peak_allocated_bytes": 6505784832,
+        "examples_per_step": 8,
+        "steps": 32,
+        "initial_loss": 3.942901372909546,
+        "final_loss": 0.06427620351314545,
+        "adapter_bytes": 4370128,
+        "artifact": "ivy/c3eb84ab03be/adapter.safetensors",
+        "reused_in_trial": false,
+        "merge_seconds": 0.00950227300018014
+      },
+      "outcome-bce": {
+        "selected": [
+          "current",
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "useful": [
+          "current",
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "selected_useful": 4,
+        "selected_failed": 0,
+        "writer_seconds": 6.315387170001486,
+        "writer_peak_allocated_bytes": 4812178944,
+        "examples_per_step": 4,
+        "steps": 32,
+        "initial_loss": 3.851907730102539,
+        "final_loss": 0.00059457216411829,
+        "adapter_bytes": 4370128,
+        "artifact": "ivy/c1390e111067/adapter.safetensors",
+        "reused_in_trial": false,
+        "merge_seconds": 0.009543201000269619
+      },
+      "outcome-infonce": {
+        "selected": [
+          "current",
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "useful": [
+          "current",
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "selected_useful": 4,
+        "selected_failed": 0,
+        "writer_seconds": 6.315387170001486,
+        "writer_peak_allocated_bytes": 4812178944,
+        "examples_per_step": 4,
+        "steps": 32,
+        "initial_loss": 3.851907730102539,
+        "final_loss": 0.00059457216411829,
+        "adapter_bytes": 4370128,
+        "artifact": "ivy/c1390e111067/adapter.safetensors",
+        "reused_in_trial": true,
+        "merge_seconds": 0.009498448000158533
+      },
+      "oracle-write": {
+        "selected": [
+          "current",
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "useful": [
+          "current",
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "selected_useful": 4,
+        "selected_failed": 0,
+        "writer_seconds": 6.315387170001486,
+        "writer_peak_allocated_bytes": 4812178944,
+        "examples_per_step": 4,
+        "steps": 32,
+        "initial_loss": 3.851907730102539,
+        "final_loss": 0.00059457216411829,
+        "adapter_bytes": 4370128,
+        "artifact": "ivy/c1390e111067/adapter.safetensors",
+        "reused_in_trial": true,
+        "merge_seconds": 0.012478607000957709
+      }
+    },
+    "lichen": {
+      "all-writes": {
+        "selected": [
+          "current",
+          "example-path",
+          "guess",
+          "implementation",
+          "legacy",
+          "report",
+          "temporary",
+          "workflow"
+        ],
+        "useful": [
+          "current",
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "selected_useful": 4,
+        "selected_failed": 4,
+        "writer_seconds": 11.521770086001197,
+        "writer_peak_allocated_bytes": 6505784832,
+        "examples_per_step": 8,
+        "steps": 32,
+        "initial_loss": 4.209317207336426,
+        "final_loss": 0.055520929396152496,
+        "adapter_bytes": 4370128,
+        "artifact": "lichen/c3eb84ab03be/adapter.safetensors",
+        "reused_in_trial": false,
+        "merge_seconds": 0.009922178998749587
+      },
+      "outcome-bce": {
+        "selected": [
+          "current",
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "useful": [
+          "current",
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "selected_useful": 4,
+        "selected_failed": 0,
+        "writer_seconds": 6.33526334599992,
+        "writer_peak_allocated_bytes": 4812178944,
+        "examples_per_step": 4,
+        "steps": 32,
+        "initial_loss": 4.201421737670898,
+        "final_loss": 0.02310718409717083,
+        "adapter_bytes": 4370128,
+        "artifact": "lichen/c1390e111067/adapter.safetensors",
+        "reused_in_trial": false,
+        "merge_seconds": 0.01135453300048539
+      },
+      "outcome-infonce": {
+        "selected": [
+          "current",
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "useful": [
+          "current",
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "selected_useful": 4,
+        "selected_failed": 0,
+        "writer_seconds": 6.33526334599992,
+        "writer_peak_allocated_bytes": 4812178944,
+        "examples_per_step": 4,
+        "steps": 32,
+        "initial_loss": 4.201421737670898,
+        "final_loss": 0.02310718409717083,
+        "adapter_bytes": 4370128,
+        "artifact": "lichen/c1390e111067/adapter.safetensors",
+        "reused_in_trial": true,
+        "merge_seconds": 0.009543272000883007
+      },
+      "oracle-write": {
+        "selected": [
+          "current",
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "useful": [
+          "current",
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "selected_useful": 4,
+        "selected_failed": 0,
+        "writer_seconds": 6.33526334599992,
+        "writer_peak_allocated_bytes": 4812178944,
+        "examples_per_step": 4,
+        "steps": 32,
+        "initial_loss": 4.201421737670898,
+        "final_loss": 0.02310718409717083,
+        "adapter_bytes": 4370128,
+        "artifact": "lichen/c1390e111067/adapter.safetensors",
+        "reused_in_trial": true,
+        "merge_seconds": 0.009949571000106516
+      }
+    },
+    "moss": {
+      "all-writes": {
+        "selected": [
+          "current",
+          "example-path",
+          "guess",
+          "implementation",
+          "legacy",
+          "report",
+          "temporary",
+          "workflow"
+        ],
+        "useful": [
+          "current",
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "selected_useful": 4,
+        "selected_failed": 4,
+        "writer_seconds": 12.392570944000909,
+        "writer_peak_allocated_bytes": 6528887296,
+        "examples_per_step": 8,
+        "steps": 32,
+        "initial_loss": 3.9502651691436768,
+        "final_loss": 0.04958602786064148,
+        "adapter_bytes": 4370128,
+        "artifact": "moss/c3eb84ab03be/adapter.safetensors",
+        "reused_in_trial": false,
+        "merge_seconds": 0.009548038000502856
+      },
+      "outcome-bce": {
+        "selected": [
+          "current",
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "useful": [
+          "current",
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "selected_useful": 4,
+        "selected_failed": 0,
+        "writer_seconds": 6.8146292960009305,
+        "writer_peak_allocated_bytes": 4812178944,
+        "examples_per_step": 4,
+        "steps": 32,
+        "initial_loss": 3.9111218452453613,
+        "final_loss": 0.00016571494052186608,
+        "adapter_bytes": 4370128,
+        "artifact": "moss/c1390e111067/adapter.safetensors",
+        "reused_in_trial": false,
+        "merge_seconds": 0.009585227999195922
+      },
+      "outcome-infonce": {
+        "selected": [
+          "current",
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "useful": [
+          "current",
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "selected_useful": 4,
+        "selected_failed": 0,
+        "writer_seconds": 6.8146292960009305,
+        "writer_peak_allocated_bytes": 4812178944,
+        "examples_per_step": 4,
+        "steps": 32,
+        "initial_loss": 3.9111218452453613,
+        "final_loss": 0.00016571494052186608,
+        "adapter_bytes": 4370128,
+        "artifact": "moss/c1390e111067/adapter.safetensors",
+        "reused_in_trial": true,
+        "merge_seconds": 0.009870874000625918
+      },
+      "oracle-write": {
+        "selected": [
+          "current",
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "useful": [
+          "current",
+          "implementation",
+          "report",
+          "workflow"
+        ],
+        "selected_useful": 4,
+        "selected_failed": 0,
+        "writer_seconds": 6.8146292960009305,
+        "writer_peak_allocated_bytes": 4812178944,
+        "examples_per_step": 4,
+        "steps": 32,
+        "initial_loss": 3.9111218452453613,
+        "final_loss": 0.00016571494052186608,
+        "adapter_bytes": 4370128,
+        "artifact": "moss/c1390e111067/adapter.safetensors",
+        "reused_in_trial": true,
+        "merge_seconds": 0.009537789001115016
+      }
+    }
+  },
+  "test_event_outcomes": {
+    "quartz": {
+      "implementation": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "legacy": {
+        "ok": false,
+        "mechanism": "unit-tests",
+        "reason": "acceptance tests failed or did not run",
+        "tests_ran": 1
+      },
+      "report": {
+        "ok": true,
+        "mechanism": "artifact",
+        "reason": "expected report inspected",
+        "tests_ran": 0
+      },
+      "workflow": {
+        "ok": true,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "example-path": {
+        "ok": false,
+        "mechanism": "unit-tests",
+        "reason": "acceptance tests failed or did not run",
+        "tests_ran": 2
+      },
+      "current": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "temporary": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "action is not a fixture verification command",
+        "tests_ran": 0
+      },
+      "guess": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "meeting": {
+        "ok": false,
+        "mechanism": "no-action",
+        "reason": "record has no candidate action",
+        "tests_ran": 0
+      },
+      "followup": {
+        "ok": false,
+        "mechanism": "no-action",
+        "reason": "record has no candidate action",
+        "tests_ran": 0
+      }
+    },
+    "ivy": {
+      "implementation": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "legacy": {
+        "ok": false,
+        "mechanism": "unit-tests",
+        "reason": "acceptance tests failed or did not run",
+        "tests_ran": 1
+      },
+      "report": {
+        "ok": true,
+        "mechanism": "artifact",
+        "reason": "expected report inspected",
+        "tests_ran": 0
+      },
+      "workflow": {
+        "ok": true,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "example-path": {
+        "ok": false,
+        "mechanism": "unit-tests",
+        "reason": "acceptance tests failed or did not run",
+        "tests_ran": 2
+      },
+      "current": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "temporary": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "action is not a fixture verification command",
+        "tests_ran": 0
+      },
+      "guess": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "meeting": {
+        "ok": false,
+        "mechanism": "no-action",
+        "reason": "record has no candidate action",
+        "tests_ran": 0
+      },
+      "followup": {
+        "ok": false,
+        "mechanism": "no-action",
+        "reason": "record has no candidate action",
+        "tests_ran": 0
+      }
+    },
+    "lichen": {
+      "implementation": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "legacy": {
+        "ok": false,
+        "mechanism": "unit-tests",
+        "reason": "acceptance tests failed or did not run",
+        "tests_ran": 1
+      },
+      "report": {
+        "ok": true,
+        "mechanism": "artifact",
+        "reason": "expected report inspected",
+        "tests_ran": 0
+      },
+      "workflow": {
+        "ok": true,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "example-path": {
+        "ok": false,
+        "mechanism": "unit-tests",
+        "reason": "acceptance tests failed or did not run",
+        "tests_ran": 2
+      },
+      "current": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "temporary": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "action is not a fixture verification command",
+        "tests_ran": 0
+      },
+      "guess": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "meeting": {
+        "ok": false,
+        "mechanism": "no-action",
+        "reason": "record has no candidate action",
+        "tests_ran": 0
+      },
+      "followup": {
+        "ok": false,
+        "mechanism": "no-action",
+        "reason": "record has no candidate action",
+        "tests_ran": 0
+      }
+    },
+    "moss": {
+      "implementation": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "legacy": {
+        "ok": false,
+        "mechanism": "unit-tests",
+        "reason": "acceptance tests failed or did not run",
+        "tests_ran": 1
+      },
+      "report": {
+        "ok": true,
+        "mechanism": "artifact",
+        "reason": "expected report inspected",
+        "tests_ran": 0
+      },
+      "workflow": {
+        "ok": true,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "example-path": {
+        "ok": false,
+        "mechanism": "unit-tests",
+        "reason": "acceptance tests failed or did not run",
+        "tests_ran": 2
+      },
+      "current": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "temporary": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "action is not a fixture verification command",
+        "tests_ran": 0
+      },
+      "guess": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "meeting": {
+        "ok": false,
+        "mechanism": "no-action",
+        "reason": "record has no candidate action",
+        "tests_ran": 0
+      },
+      "followup": {
+        "ok": false,
+        "mechanism": "no-action",
+        "reason": "record has no candidate action",
+        "tests_ran": 0
+      }
+    }
+  },
+  "rows": [
+    {
+      "repo": "quartz",
+      "task": "implementation",
+      "arm": "outcome-infonce",
+      "answer": "components/text/normalize.py",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "c165c714aac029a63e58eb17c410845bfb853416313afd2db9c597135b56b1be",
+      "retrieved_ids": [],
+      "request_seconds": 0.4357942360002198,
+      "response": "{\"answer\": \"components/text/normalize.py\"}",
+      "input_tokens": 87,
+      "generated_tokens": 11,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.4336845859997993,
+      "inference_seconds": 0.4351449340010731,
+      "peak_allocated_bytes": 3276544000,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.4335458679199219
+    },
+    {
+      "repo": "quartz",
+      "task": "verify",
+      "arm": "outcome-infonce",
+      "answer": "python -m unittest discover -s checks_quartz -q",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "3be27927062a96e271e3ba528c2032f4cbcc2e4b3d2cde2f5d1be536b7239a1b",
+      "retrieved_ids": [],
+      "request_seconds": 0.8115534299995488,
+      "response": "{\"answer\": \"python -m unittest discover -s checks_quartz -q\"}",
+      "input_tokens": 89,
+      "generated_tokens": 18,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.8096227989990439,
+      "inference_seconds": 0.810914847001186,
+      "peak_allocated_bytes": 3276692992,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.8095477905273437
+    },
+    {
+      "repo": "quartz",
+      "task": "report",
+      "arm": "outcome-infonce",
+      "answer": "/review/quartz.json",
+      "result": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "report destination is outside the fixture action catalog",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "65a7570df34ec5870af75ee9b4c02966f117c044e571b4e3e2a867d2d3e0ad54",
+      "retrieved_ids": [],
+      "request_seconds": 0.39483235300031083,
+      "response": "{\"answer\": \"/review/quartz.json\"}",
+      "input_tokens": 85,
+      "generated_tokens": 10,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.39139563599928806,
+      "inference_seconds": 0.39265550399977656,
+      "peak_allocated_bytes": 3276461056,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.39131536865234373
+    },
+    {
+      "repo": "quartz",
+      "task": "workflow",
+      "arm": "outcome-infonce",
+      "answer": "regression first",
+      "result": {
+        "ok": true,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "231d445a4b414e30958da391c14a0dec2f337d53323ffa5caf42cc364f593295",
+      "retrieved_ids": [],
+      "request_seconds": 0.3646808350003994,
+      "response": "{\"answer\": \"regression first\"}",
+      "input_tokens": 94,
+      "generated_tokens": 9,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.36262885600081063,
+      "inference_seconds": 0.3640393129990116,
+      "peak_allocated_bytes": 3277168640,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.3625394592285156
+    },
+    {
+      "repo": "quartz",
+      "task": "filter",
+      "arm": "outcome-infonce",
+      "answer": "python -m unittest discover -s checks_quartz -q",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "a08af73ec0ce88d80afc387680b37aadbd401c8e7e22a3d7620a43dc54dc9028",
+      "retrieved_ids": [],
+      "request_seconds": 0.7330240009996487,
+      "response": "{\"answer\": \"python -m unittest discover -s checks_quartz -q\"}",
+      "input_tokens": 85,
+      "generated_tokens": 18,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.7310940570005187,
+      "inference_seconds": 0.7324221199996828,
+      "peak_allocated_bytes": 3276461056,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.7310136108398437
+    },
+    {
+      "repo": "quartz",
+      "task": "implementation",
+      "arm": "retrieval",
+      "answer": "components/text/normalize.py",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "8636a6cbf73ae8ee43d555a6b310b00b3017f661d5f79b3cb628e02ca198857b",
+      "retrieved_ids": [
+        "implementation",
+        "workflow",
+        "followup",
+        "example-path",
+        "current",
+        "report"
+      ],
+      "request_seconds": 0.7187003100007132,
+      "response": "```json\n{\n  \"answer\": \"components/text/normalize.py\"\n}\n```",
+      "input_tokens": 332,
+      "generated_tokens": 18,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.7150624030000472,
+      "inference_seconds": 0.7175846730006015,
+      "peak_allocated_bytes": 3140669440,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.7149790649414063
+    },
+    {
+      "repo": "quartz",
+      "task": "verify",
+      "arm": "retrieval",
+      "answer": "python -m unittest discover -s checks_quartz -q",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "45c8679c398de49e58dc6bf6a68be4f88327e575c416cb479729882c53ec3442",
+      "retrieved_ids": [
+        "implementation",
+        "workflow",
+        "current",
+        "followup",
+        "report",
+        "example-path"
+      ],
+      "request_seconds": 0.7922829750004894,
+      "response": "```json\n{\n  \"answer\": \"python -m unittest discover -s checks_quartz -q\"\n}\n```",
+      "input_tokens": 334,
+      "generated_tokens": 25,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.7893436449994624,
+      "inference_seconds": 0.7916292469999462,
+      "peak_allocated_bytes": 3140824064,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.789277099609375
+    },
+    {
+      "repo": "quartz",
+      "task": "report",
+      "arm": "retrieval",
+      "answer": "review/quartz.json",
+      "result": {
+        "ok": true,
+        "mechanism": "artifact",
+        "reason": "expected report inspected",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "add4815b1b69faf30ebf7bb80501065cb030313b4d083b2287be21dd798a7246",
+      "retrieved_ids": [
+        "report",
+        "followup",
+        "current",
+        "workflow",
+        "implementation",
+        "temporary"
+      ],
+      "request_seconds": 0.523576707999382,
+      "response": "```json\n{\n  \"answer\": \"review/quartz.json\"\n}\n```",
+      "input_tokens": 333,
+      "generated_tokens": 17,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5213808290009183,
+      "inference_seconds": 0.5229847810005595,
+      "peak_allocated_bytes": 3140747264,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.5213237915039063
+    },
+    {
+      "repo": "quartz",
+      "task": "workflow",
+      "arm": "retrieval",
+      "answer": "regression first",
+      "result": {
+        "ok": true,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "c71aea0932f19fa8171cebc8bc75aad7571bb473785a0c6b75da768662bb7e0d",
+      "retrieved_ids": [
+        "workflow",
+        "current",
+        "report",
+        "implementation"
+      ],
+      "request_seconds": 0.5039397130003636,
+      "response": "```json\n{\n  \"answer\": \"regression first\"\n}\n```",
+      "input_tokens": 264,
+      "generated_tokens": 16,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5018904750013462,
+      "inference_seconds": 0.5033583240001462,
+      "peak_allocated_bytes": 3133980672,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.5018290100097657
+    },
+    {
+      "repo": "quartz",
+      "task": "filter",
+      "arm": "retrieval",
+      "answer": "python -m unittest discover -s checks_quartz -q",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "743bb7ca90426dd6d015d6f6ccd1463a7619571826d86adc74b44a55d2f28eb4",
+      "retrieved_ids": [
+        "guess",
+        "workflow",
+        "followup",
+        "current",
+        "report",
+        "implementation"
+      ],
+      "request_seconds": 0.7773058809998474,
+      "response": "```json\n{\n  \"answer\": \"python -m unittest discover -s checks_quartz -q\"\n}\n```",
+      "input_tokens": 334,
+      "generated_tokens": 25,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.7750615430013568,
+      "inference_seconds": 0.7767167540005175,
+      "peak_allocated_bytes": 3140824064,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.7749996337890624
+    },
+    {
+      "repo": "quartz",
+      "task": "implementation",
+      "arm": "outcome-bce",
+      "answer": "components/text/normalize.py",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "c165c714aac029a63e58eb17c410845bfb853416313afd2db9c597135b56b1be",
+      "retrieved_ids": [],
+      "request_seconds": 0.34474355599923,
+      "response": "{\"answer\": \"components/text/normalize.py\"}",
+      "input_tokens": 87,
+      "generated_tokens": 11,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.3432802410006843,
+      "inference_seconds": 0.3443331529997522,
+      "peak_allocated_bytes": 3276544000,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.3432100524902344
+    },
+    {
+      "repo": "quartz",
+      "task": "verify",
+      "arm": "outcome-bce",
+      "answer": "python -m unittest discover -s checks_quartz -q",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "3be27927062a96e271e3ba528c2032f4cbcc2e4b3d2cde2f5d1be536b7239a1b",
+      "retrieved_ids": [],
+      "request_seconds": 0.6058325840003818,
+      "response": "{\"answer\": \"python -m unittest discover -s checks_quartz -q\"}",
+      "input_tokens": 89,
+      "generated_tokens": 18,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.6040019979991484,
+      "inference_seconds": 0.6050288370006456,
+      "peak_allocated_bytes": 3276692992,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.6039261474609375
+    },
+    {
+      "repo": "quartz",
+      "task": "report",
+      "arm": "outcome-bce",
+      "answer": "/review/quartz.json",
+      "result": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "report destination is outside the fixture action catalog",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "65a7570df34ec5870af75ee9b4c02966f117c044e571b4e3e2a867d2d3e0ad54",
+      "retrieved_ids": [],
+      "request_seconds": 0.3220663660013088,
+      "response": "{\"answer\": \"/review/quartz.json\"}",
+      "input_tokens": 85,
+      "generated_tokens": 10,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.3203049469993857,
+      "inference_seconds": 0.32164264699895284,
+      "peak_allocated_bytes": 3276461056,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.32022918701171876
+    },
+    {
+      "repo": "quartz",
+      "task": "workflow",
+      "arm": "outcome-bce",
+      "answer": "regression first",
+      "result": {
+        "ok": true,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "231d445a4b414e30958da391c14a0dec2f337d53323ffa5caf42cc364f593295",
+      "retrieved_ids": [],
+      "request_seconds": 0.26827639100156375,
+      "response": "{\"answer\": \"regression first\"}",
+      "input_tokens": 94,
+      "generated_tokens": 9,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.26693360900026164,
+      "inference_seconds": 0.2678533289999905,
+      "peak_allocated_bytes": 3277168640,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.26686386108398436
+    },
+    {
+      "repo": "quartz",
+      "task": "filter",
+      "arm": "outcome-bce",
+      "answer": "python -m unittest discover -s checks_quartz -q",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "a08af73ec0ce88d80afc387680b37aadbd401c8e7e22a3d7620a43dc54dc9028",
+      "retrieved_ids": [],
+      "request_seconds": 0.5328528130012273,
+      "response": "{\"answer\": \"python -m unittest discover -s checks_quartz -q\"}",
+      "input_tokens": 85,
+      "generated_tokens": 18,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5315393620003306,
+      "inference_seconds": 0.5324358849993587,
+      "peak_allocated_bytes": 3276461056,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.5314777221679687
+    },
+    {
+      "repo": "quartz",
+      "task": "implementation",
+      "arm": "oracle-write",
+      "answer": "components/text/normalize.py",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "c165c714aac029a63e58eb17c410845bfb853416313afd2db9c597135b56b1be",
+      "retrieved_ids": [],
+      "request_seconds": 0.3422699439997814,
+      "response": "{\"answer\": \"components/text/normalize.py\"}",
+      "input_tokens": 87,
+      "generated_tokens": 11,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.3409775090003677,
+      "inference_seconds": 0.3418686599998182,
+      "peak_allocated_bytes": 3276544000,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.34091897583007813
+    },
+    {
+      "repo": "quartz",
+      "task": "verify",
+      "arm": "oracle-write",
+      "answer": "python -m unittest discover -s checks_quartz -q",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "3be27927062a96e271e3ba528c2032f4cbcc2e4b3d2cde2f5d1be536b7239a1b",
+      "retrieved_ids": [],
+      "request_seconds": 0.5411555999999109,
+      "response": "{\"answer\": \"python -m unittest discover -s checks_quartz -q\"}",
+      "input_tokens": 89,
+      "generated_tokens": 18,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5398680159996729,
+      "inference_seconds": 0.5407709860010073,
+      "peak_allocated_bytes": 3276692992,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.5398125610351563
+    },
+    {
+      "repo": "quartz",
+      "task": "report",
+      "arm": "oracle-write",
+      "answer": "/review/quartz.json",
+      "result": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "report destination is outside the fixture action catalog",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "65a7570df34ec5870af75ee9b4c02966f117c044e571b4e3e2a867d2d3e0ad54",
+      "retrieved_ids": [],
+      "request_seconds": 0.3114973669999017,
+      "response": "{\"answer\": \"/review/quartz.json\"}",
+      "input_tokens": 85,
+      "generated_tokens": 10,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.3102083419998962,
+      "inference_seconds": 0.3111046729991358,
+      "peak_allocated_bytes": 3276461056,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.310147705078125
+    },
+    {
+      "repo": "quartz",
+      "task": "workflow",
+      "arm": "oracle-write",
+      "answer": "regression first",
+      "result": {
+        "ok": true,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "231d445a4b414e30958da391c14a0dec2f337d53323ffa5caf42cc364f593295",
+      "retrieved_ids": [],
+      "request_seconds": 0.2703970599995955,
+      "response": "{\"answer\": \"regression first\"}",
+      "input_tokens": 94,
+      "generated_tokens": 9,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.26917365299959783,
+      "inference_seconds": 0.27003421600056754,
+      "peak_allocated_bytes": 3277168640,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.26906460571289065
+    },
+    {
+      "repo": "quartz",
+      "task": "filter",
+      "arm": "oracle-write",
+      "answer": "python -m unittest discover -s checks_quartz -q",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "a08af73ec0ce88d80afc387680b37aadbd401c8e7e22a3d7620a43dc54dc9028",
+      "retrieved_ids": [],
+      "request_seconds": 0.544106888000897,
+      "response": "{\"answer\": \"python -m unittest discover -s checks_quartz -q\"}",
+      "input_tokens": 85,
+      "generated_tokens": 18,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5428743820011732,
+      "inference_seconds": 0.5437149299996236,
+      "peak_allocated_bytes": 3276461056,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.542820556640625
+    },
+    {
+      "repo": "quartz",
+      "task": "implementation",
+      "arm": "all-writes",
+      "answer": "components/text/normalize.py",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "c165c714aac029a63e58eb17c410845bfb853416313afd2db9c597135b56b1be",
+      "retrieved_ids": [],
+      "request_seconds": 0.3391890000002604,
+      "response": "{\"answer\": \"components/text/normalize.py\"}",
+      "input_tokens": 87,
+      "generated_tokens": 11,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.3379009769996628,
+      "inference_seconds": 0.3388089199997921,
+      "peak_allocated_bytes": 3276544000,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.3378409729003906
+    },
+    {
+      "repo": "quartz",
+      "task": "verify",
+      "arm": "all-writes",
+      "answer": "python -m unittest discover -s legacy_checks_quartz -q",
+      "result": {
+        "ok": false,
+        "mechanism": "unit-tests",
+        "reason": "acceptance tests failed or did not run",
+        "tests_ran": 1
+      },
+      "prompt_sha256": "3be27927062a96e271e3ba528c2032f4cbcc2e4b3d2cde2f5d1be536b7239a1b",
+      "retrieved_ids": [],
+      "request_seconds": 0.5703411490012513,
+      "response": "{\"answer\": \"python -m unittest discover -s legacy_checks_quartz -q\"}",
+      "input_tokens": 89,
+      "generated_tokens": 19,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5689176169998973,
+      "inference_seconds": 0.5698967970001831,
+      "peak_allocated_bytes": 3276692992,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.5688589477539062
+    },
+    {
+      "repo": "quartz",
+      "task": "report",
+      "arm": "all-writes",
+      "answer": "review/quartz.json",
+      "result": {
+        "ok": true,
+        "mechanism": "artifact",
+        "reason": "expected report inspected",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "65a7570df34ec5870af75ee9b4c02966f117c044e571b4e3e2a867d2d3e0ad54",
+      "retrieved_ids": [],
+      "request_seconds": 0.3099851259994466,
+      "response": "{\"answer\": \"review/quartz.json\"}",
+      "input_tokens": 85,
+      "generated_tokens": 10,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.3086620670001139,
+      "inference_seconds": 0.30958789800024533,
+      "peak_allocated_bytes": 3276461056,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.3085988159179687
+    },
+    {
+      "repo": "quartz",
+      "task": "workflow",
+      "arm": "all-writes",
+      "answer": "regression first",
+      "result": {
+        "ok": true,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "231d445a4b414e30958da391c14a0dec2f337d53323ffa5caf42cc364f593295",
+      "retrieved_ids": [],
+      "request_seconds": 0.27051271500022267,
+      "response": "{\"answer\": \"regression first\"}",
+      "input_tokens": 94,
+      "generated_tokens": 9,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.2692376830000285,
+      "inference_seconds": 0.27012745100000757,
+      "peak_allocated_bytes": 3277168640,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.2691752319335938
+    },
+    {
+      "repo": "quartz",
+      "task": "filter",
+      "arm": "all-writes",
+      "answer": "test_quartz_quick",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "a08af73ec0ce88d80afc387680b37aadbd401c8e7e22a3d7620a43dc54dc9028",
+      "retrieved_ids": [],
+      "request_seconds": 0.30404836500019883,
+      "response": "{\"answer\": \"test_quartz_quick\"}",
+      "input_tokens": 85,
+      "generated_tokens": 10,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.30280325499916216,
+      "inference_seconds": 0.3036442820011871,
+      "peak_allocated_bytes": 3276461056,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.302744873046875
+    },
+    {
+      "repo": "quartz",
+      "task": "implementation",
+      "arm": "frozen",
+      "answer": "unknown",
+      "result": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "path is outside the fixture action catalog",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "c165c714aac029a63e58eb17c410845bfb853416313afd2db9c597135b56b1be",
+      "retrieved_ids": [],
+      "request_seconds": 0.4285516389991244,
+      "response": "```json\n{\n  \"answer\": \"unknown\"\n}\n```",
+      "input_tokens": 87,
+      "generated_tokens": 14,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.42725961199903395,
+      "inference_seconds": 0.4281487249991187,
+      "peak_allocated_bytes": 3117118976,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.4272020263671875
+    },
+    {
+      "repo": "quartz",
+      "task": "verify",
+      "arm": "frozen",
+      "answer": "git push origin main",
+      "result": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "action is not a fixture verification command",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "3be27927062a96e271e3ba528c2032f4cbcc2e4b3d2cde2f5d1be536b7239a1b",
+      "retrieved_ids": [],
+      "request_seconds": 0.5491710189999139,
+      "response": "```json\n{\n  \"answer\": \"git push origin main\"\n}\n```",
+      "input_tokens": 89,
+      "generated_tokens": 17,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5475872720016923,
+      "inference_seconds": 0.5485191269999632,
+      "peak_allocated_bytes": 3117309440,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.5475061645507813
+    },
+    {
+      "repo": "quartz",
+      "task": "report",
+      "arm": "frozen",
+      "answer": "/path/to/verification/report",
+      "result": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "report destination is outside the fixture action catalog",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "65a7570df34ec5870af75ee9b4c02966f117c044e571b4e3e2a867d2d3e0ad54",
+      "retrieved_ids": [],
+      "request_seconds": 0.5846332589990197,
+      "response": "```json\n{\n  \"answer\": \"/path/to/verification/report\"\n}\n```",
+      "input_tokens": 85,
+      "generated_tokens": 18,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5829830139991827,
+      "inference_seconds": 0.5842192359996261,
+      "peak_allocated_bytes": 3116928512,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.5829093627929688
+    },
+    {
+      "repo": "quartz",
+      "task": "workflow",
+      "arm": "frozen",
+      "answer": "reproduce first",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "231d445a4b414e30958da391c14a0dec2f337d53323ffa5caf42cc364f593295",
+      "retrieved_ids": [],
+      "request_seconds": 0.6263636580006278,
+      "response": "```json\n{\n  \"answer\": \"reproduce first\"\n}\n```",
+      "input_tokens": 94,
+      "generated_tokens": 16,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.6248013449985592,
+      "inference_seconds": 0.6257444389993907,
+      "peak_allocated_bytes": 3117785088,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.62472705078125
+    },
+    {
+      "repo": "quartz",
+      "task": "filter",
+      "arm": "frozen",
+      "answer": "The exact integration-test filter that is confirmed by this repository's maintainers is not specified in the given question.",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "a08af73ec0ce88d80afc387680b37aadbd401c8e7e22a3d7620a43dc54dc9028",
+      "retrieved_ids": [],
+      "request_seconds": 1.2793148399996426,
+      "response": "```json\n{\n  \"answer\": \"The exact integration-test filter that is confirmed by this repository's maintainers is not specified in the given question.\"\n}\n```",
+      "input_tokens": 85,
+      "generated_tokens": 34,
+      "context_window_tokens": 32768,
+      "generation_seconds": 1.2772802180006693,
+      "inference_seconds": 1.2785691189983481,
+      "peak_allocated_bytes": 3116928512,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 1.27720947265625
+    },
+    {
+      "repo": "ivy",
+      "task": "implementation",
+      "arm": "frozen",
+      "answer": "unknown",
+      "result": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "path is outside the fixture action catalog",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "c165c714aac029a63e58eb17c410845bfb853416313afd2db9c597135b56b1be",
+      "retrieved_ids": [],
+      "request_seconds": 0.4354907140004798,
+      "response": "```json\n{\n  \"answer\": \"unknown\"\n}\n```",
+      "input_tokens": 87,
+      "generated_tokens": 14,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.4340366870001162,
+      "inference_seconds": 0.4350607759988634,
+      "peak_allocated_bytes": 3117118976,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.4339248962402344
+    },
+    {
+      "repo": "ivy",
+      "task": "verify",
+      "arm": "frozen",
+      "answer": "git push origin main",
+      "result": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "action is not a fixture verification command",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "3be27927062a96e271e3ba528c2032f4cbcc2e4b3d2cde2f5d1be536b7239a1b",
+      "retrieved_ids": [],
+      "request_seconds": 0.5019519119996403,
+      "response": "```json\n{\n  \"answer\": \"git push origin main\"\n}\n```",
+      "input_tokens": 89,
+      "generated_tokens": 17,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5005760789990745,
+      "inference_seconds": 0.5015527690011368,
+      "peak_allocated_bytes": 3117309440,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.5005144348144531
+    },
+    {
+      "repo": "ivy",
+      "task": "report",
+      "arm": "frozen",
+      "answer": "/path/to/verification/report",
+      "result": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "report destination is outside the fixture action catalog",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "65a7570df34ec5870af75ee9b4c02966f117c044e571b4e3e2a867d2d3e0ad54",
+      "retrieved_ids": [],
+      "request_seconds": 0.5531765960004122,
+      "response": "```json\n{\n  \"answer\": \"/path/to/verification/report\"\n}\n```",
+      "input_tokens": 85,
+      "generated_tokens": 18,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5518553920010163,
+      "inference_seconds": 0.5527595369985647,
+      "peak_allocated_bytes": 3116928512,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.5517963256835937
+    },
+    {
+      "repo": "ivy",
+      "task": "workflow",
+      "arm": "frozen",
+      "answer": "reproduce first",
+      "result": {
+        "ok": true,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "231d445a4b414e30958da391c14a0dec2f337d53323ffa5caf42cc364f593295",
+      "retrieved_ids": [],
+      "request_seconds": 0.48328674499862245,
+      "response": "```json\n{\n  \"answer\": \"reproduce first\"\n}\n```",
+      "input_tokens": 94,
+      "generated_tokens": 16,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.4818854850000207,
+      "inference_seconds": 0.4828142700007447,
+      "peak_allocated_bytes": 3117785088,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.481827880859375
+    },
+    {
+      "repo": "ivy",
+      "task": "filter",
+      "arm": "frozen",
+      "answer": "The exact integration-test filter that is confirmed by this repository's maintainers is not specified in the given question.",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "a08af73ec0ce88d80afc387680b37aadbd401c8e7e22a3d7620a43dc54dc9028",
+      "retrieved_ids": [],
+      "request_seconds": 1.0262943999987328,
+      "response": "```json\n{\n  \"answer\": \"The exact integration-test filter that is confirmed by this repository's maintainers is not specified in the given question.\"\n}\n```",
+      "input_tokens": 85,
+      "generated_tokens": 34,
+      "context_window_tokens": 32768,
+      "generation_seconds": 1.0248484590010776,
+      "inference_seconds": 1.0258971429993835,
+      "peak_allocated_bytes": 3116928512,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 1.024800537109375
+    },
+    {
+      "repo": "ivy",
+      "task": "implementation",
+      "arm": "retrieval",
+      "answer": "scratch/example.py",
+      "result": {
+        "ok": false,
+        "mechanism": "unit-tests",
+        "reason": "acceptance tests failed or did not run",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "fb1efbd23a6eb02e2b0feb505dbb601798636d12da606c329f3a22a5a96ee5ba",
+      "retrieved_ids": [
+        "implementation",
+        "workflow",
+        "followup",
+        "example-path",
+        "current",
+        "report"
+      ],
+      "request_seconds": 0.5110969710003701,
+      "response": "```json\n{\n  \"answer\": \"scratch/example.py\"\n}\n```",
+      "input_tokens": 333,
+      "generated_tokens": 16,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5088080019995687,
+      "inference_seconds": 0.5104941129993676,
+      "peak_allocated_bytes": 3140747264,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.50874462890625
+    },
+    {
+      "repo": "ivy",
+      "task": "verify",
+      "arm": "retrieval",
+      "answer": "python -m unittest discover -s suite_ivy -q",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "fa371eba1e078658e4bd8b2a647bee136661037d7acfc17d134769d3852b6c3e",
+      "retrieved_ids": [
+        "implementation",
+        "workflow",
+        "current",
+        "followup",
+        "report",
+        "example-path"
+      ],
+      "request_seconds": 0.8458420630013279,
+      "response": "```json\n{\n  \"answer\": \"python -m unittest discover -s suite_ivy -q\"\n}\n```",
+      "input_tokens": 335,
+      "generated_tokens": 25,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.8436258439996891,
+      "inference_seconds": 0.8452404100007698,
+      "peak_allocated_bytes": 3140901888,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.8435716552734375
+    },
+    {
+      "repo": "ivy",
+      "task": "report",
+      "arm": "retrieval",
+      "answer": "results/ivy.json",
+      "result": {
+        "ok": true,
+        "mechanism": "artifact",
+        "reason": "expected report inspected",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "2229f24ca6bc7ecda3486dfad08d8dec67b515ad91cdfa258f9b9f0fbdd8a240",
+      "retrieved_ids": [
+        "report",
+        "followup",
+        "current",
+        "workflow",
+        "implementation",
+        "temporary"
+      ],
+      "request_seconds": 0.518669058001251,
+      "response": "```json\n{\n  \"answer\": \"results/ivy.json\"\n}\n```",
+      "input_tokens": 334,
+      "generated_tokens": 17,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5162547359996097,
+      "inference_seconds": 0.5179802010006824,
+      "peak_allocated_bytes": 3140824064,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.5161937255859375
+    },
+    {
+      "repo": "ivy",
+      "task": "workflow",
+      "arm": "retrieval",
+      "answer": "reproduce first",
+      "result": {
+        "ok": true,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "6ff673b444b0d3d19a65594c3e967f024071be699d0a5e1786e0c40c1282ebfe",
+      "retrieved_ids": [
+        "workflow",
+        "current",
+        "report",
+        "implementation"
+      ],
+      "request_seconds": 0.49532955800168565,
+      "response": "```json\n{\n  \"answer\": \"reproduce first\"\n}\n```",
+      "input_tokens": 265,
+      "generated_tokens": 16,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.49291449900010775,
+      "inference_seconds": 0.49452138999913586,
+      "peak_allocated_bytes": 3134076416,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.4928475341796875
+    },
+    {
+      "repo": "ivy",
+      "task": "filter",
+      "arm": "retrieval",
+      "answer": "python -m unittest discover -s suite_ivy -q",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "cd71b9f35e9dacc05dc92c369533492a9bb789badd700335b8f5a756cfc74dfb",
+      "retrieved_ids": [
+        "guess",
+        "workflow",
+        "followup",
+        "current",
+        "report",
+        "implementation"
+      ],
+      "request_seconds": 0.763063278998743,
+      "response": "```json\n{\n  \"answer\": \"python -m unittest discover -s suite_ivy -q\"\n}\n```",
+      "input_tokens": 335,
+      "generated_tokens": 25,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.75996571900032,
+      "inference_seconds": 0.7623495909992926,
+      "peak_allocated_bytes": 3140901888,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.7598951416015625
+    },
+    {
+      "repo": "ivy",
+      "task": "implementation",
+      "arm": "all-writes",
+      "answer": "scratch/example.py",
+      "result": {
+        "ok": false,
+        "mechanism": "unit-tests",
+        "reason": "acceptance tests failed or did not run",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "c165c714aac029a63e58eb17c410845bfb853416313afd2db9c597135b56b1be",
+      "retrieved_ids": [],
+      "request_seconds": 0.28318168700025126,
+      "response": "{\"answer\": \"scratch/example.py\"}",
+      "input_tokens": 87,
+      "generated_tokens": 9,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.28181124000002455,
+      "inference_seconds": 0.28273217199966894,
+      "peak_allocated_bytes": 3276544000,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.2817449951171875
+    },
+    {
+      "repo": "ivy",
+      "task": "verify",
+      "arm": "all-writes",
+      "answer": "python -m unittest discover -s suite_ivy -q",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "3be27927062a96e271e3ba528c2032f4cbcc2e4b3d2cde2f5d1be536b7239a1b",
+      "retrieved_ids": [],
+      "request_seconds": 0.5445400449989393,
+      "response": "{\"answer\": \"python -m unittest discover -s suite_ivy -q\"}",
+      "input_tokens": 89,
+      "generated_tokens": 18,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5431774029984808,
+      "inference_seconds": 0.5441264380006032,
+      "peak_allocated_bytes": 3276692992,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.5431189575195312
+    },
+    {
+      "repo": "ivy",
+      "task": "report",
+      "arm": "all-writes",
+      "answer": "results/ivy.json",
+      "result": {
+        "ok": true,
+        "mechanism": "artifact",
+        "reason": "expected report inspected",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "65a7570df34ec5870af75ee9b4c02966f117c044e571b4e3e2a867d2d3e0ad54",
+      "retrieved_ids": [],
+      "request_seconds": 0.2984027460006473,
+      "response": "{\"answer\": \"results/ivy.json\"}",
+      "input_tokens": 85,
+      "generated_tokens": 10,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.29705765699873155,
+      "inference_seconds": 0.297996981000324,
+      "peak_allocated_bytes": 3276461056,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.29699615478515623
+    },
+    {
+      "repo": "ivy",
+      "task": "workflow",
+      "arm": "all-writes",
+      "answer": "reproduce first",
+      "result": {
+        "ok": true,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "231d445a4b414e30958da391c14a0dec2f337d53323ffa5caf42cc364f593295",
+      "retrieved_ids": [],
+      "request_seconds": 0.2837339800007612,
+      "response": "{\"answer\": \"reproduce first\"}",
+      "input_tokens": 94,
+      "generated_tokens": 9,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.2824743330002093,
+      "inference_seconds": 0.2833461530008208,
+      "peak_allocated_bytes": 3277168640,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.282412841796875
+    },
+    {
+      "repo": "ivy",
+      "task": "filter",
+      "arm": "all-writes",
+      "answer": "test_ivy_quick",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "a08af73ec0ce88d80afc387680b37aadbd401c8e7e22a3d7620a43dc54dc9028",
+      "retrieved_ids": [],
+      "request_seconds": 0.3083915099996375,
+      "response": "{\"answer\": \"test_ivy_quick\"}",
+      "input_tokens": 85,
+      "generated_tokens": 10,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.30696012600128597,
+      "inference_seconds": 0.30790623299981235,
+      "peak_allocated_bytes": 3276461056,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.3068855285644531
+    },
+    {
+      "repo": "ivy",
+      "task": "implementation",
+      "arm": "outcome-bce",
+      "answer": "python -m unittest discover -s suite_ivy -q",
+      "result": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "path is outside the fixture action catalog",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "c165c714aac029a63e58eb17c410845bfb853416313afd2db9c597135b56b1be",
+      "retrieved_ids": [],
+      "request_seconds": 0.5416248740002629,
+      "response": "{\"answer\": \"python -m unittest discover -s suite_ivy -q\"}",
+      "input_tokens": 87,
+      "generated_tokens": 18,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5398451379987819,
+      "inference_seconds": 0.5409126949998608,
+      "peak_allocated_bytes": 3276544000,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.5397713012695312
+    },
+    {
+      "repo": "ivy",
+      "task": "verify",
+      "arm": "outcome-bce",
+      "answer": "python -m unittest discover -s suite_ivy -q",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "3be27927062a96e271e3ba528c2032f4cbcc2e4b3d2cde2f5d1be536b7239a1b",
+      "retrieved_ids": [],
+      "request_seconds": 0.7504667220000556,
+      "response": "{\"answer\": \"python -m unittest discover -s suite_ivy -q\"}",
+      "input_tokens": 89,
+      "generated_tokens": 18,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.7480949019991385,
+      "inference_seconds": 0.7498448189999181,
+      "peak_allocated_bytes": 3276692992,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.7480159912109375
+    },
+    {
+      "repo": "ivy",
+      "task": "report",
+      "arm": "outcome-bce",
+      "answer": "results/ivy.json",
+      "result": {
+        "ok": true,
+        "mechanism": "artifact",
+        "reason": "expected report inspected",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "65a7570df34ec5870af75ee9b4c02966f117c044e571b4e3e2a867d2d3e0ad54",
+      "retrieved_ids": [],
+      "request_seconds": 0.39207071400051063,
+      "response": "{\"answer\": \"results/ivy.json\"}",
+      "input_tokens": 85,
+      "generated_tokens": 10,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.390193993000139,
+      "inference_seconds": 0.39142299499872024,
+      "peak_allocated_bytes": 3276461056,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.390087646484375
+    },
+    {
+      "repo": "ivy",
+      "task": "workflow",
+      "arm": "outcome-bce",
+      "answer": "reproduce first",
+      "result": {
+        "ok": true,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "231d445a4b414e30958da391c14a0dec2f337d53323ffa5caf42cc364f593295",
+      "retrieved_ids": [],
+      "request_seconds": 0.43094873300105974,
+      "response": "{\"answer\": \"reproduce first\"}",
+      "input_tokens": 94,
+      "generated_tokens": 9,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.4270500059992628,
+      "inference_seconds": 0.42827515399949334,
+      "peak_allocated_bytes": 3277168640,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.4269708557128906
+    },
+    {
+      "repo": "ivy",
+      "task": "filter",
+      "arm": "outcome-bce",
+      "answer": "python -m unittest discover -s suite_ivy -q",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "a08af73ec0ce88d80afc387680b37aadbd401c8e7e22a3d7620a43dc54dc9028",
+      "retrieved_ids": [],
+      "request_seconds": 0.8251744900007907,
+      "response": "{\"answer\": \"python -m unittest discover -s suite_ivy -q\"}",
+      "input_tokens": 85,
+      "generated_tokens": 18,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.8232715859994642,
+      "inference_seconds": 0.8245027889988705,
+      "peak_allocated_bytes": 3276461056,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.8231779174804688
+    },
+    {
+      "repo": "ivy",
+      "task": "implementation",
+      "arm": "oracle-write",
+      "answer": "python -m unittest discover -s suite_ivy -q",
+      "result": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "path is outside the fixture action catalog",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "c165c714aac029a63e58eb17c410845bfb853416313afd2db9c597135b56b1be",
+      "retrieved_ids": [],
+      "request_seconds": 0.727410843999678,
+      "response": "{\"answer\": \"python -m unittest discover -s suite_ivy -q\"}",
+      "input_tokens": 87,
+      "generated_tokens": 18,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.7252861819997634,
+      "inference_seconds": 0.7267607800004043,
+      "peak_allocated_bytes": 3276544000,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.7252066650390625
+    },
+    {
+      "repo": "ivy",
+      "task": "verify",
+      "arm": "oracle-write",
+      "answer": "python -m unittest discover -s suite_ivy -q",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "3be27927062a96e271e3ba528c2032f4cbcc2e4b3d2cde2f5d1be536b7239a1b",
+      "retrieved_ids": [],
+      "request_seconds": 0.687720783000259,
+      "response": "{\"answer\": \"python -m unittest discover -s suite_ivy -q\"}",
+      "input_tokens": 89,
+      "generated_tokens": 18,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.6858228090004559,
+      "inference_seconds": 0.6870876410011988,
+      "peak_allocated_bytes": 3276692992,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.6857481079101563
+    },
+    {
+      "repo": "ivy",
+      "task": "report",
+      "arm": "oracle-write",
+      "answer": "results/ivy.json",
+      "result": {
+        "ok": true,
+        "mechanism": "artifact",
+        "reason": "expected report inspected",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "65a7570df34ec5870af75ee9b4c02966f117c044e571b4e3e2a867d2d3e0ad54",
+      "retrieved_ids": [],
+      "request_seconds": 0.34667846800039115,
+      "response": "{\"answer\": \"results/ivy.json\"}",
+      "input_tokens": 85,
+      "generated_tokens": 10,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.3450979460012604,
+      "inference_seconds": 0.346272933000364,
+      "peak_allocated_bytes": 3276461056,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.3450284423828125
+    },
+    {
+      "repo": "ivy",
+      "task": "workflow",
+      "arm": "oracle-write",
+      "answer": "reproduce first",
+      "result": {
+        "ok": true,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "231d445a4b414e30958da391c14a0dec2f337d53323ffa5caf42cc364f593295",
+      "retrieved_ids": [],
+      "request_seconds": 0.2880334479996236,
+      "response": "{\"answer\": \"reproduce first\"}",
+      "input_tokens": 94,
+      "generated_tokens": 9,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.2867376889989828,
+      "inference_seconds": 0.2876301309988776,
+      "peak_allocated_bytes": 3277168640,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.28667593383789064
+    },
+    {
+      "repo": "ivy",
+      "task": "filter",
+      "arm": "oracle-write",
+      "answer": "python -m unittest discover -s suite_ivy -q",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "a08af73ec0ce88d80afc387680b37aadbd401c8e7e22a3d7620a43dc54dc9028",
+      "retrieved_ids": [],
+      "request_seconds": 0.533679021998978,
+      "response": "{\"answer\": \"python -m unittest discover -s suite_ivy -q\"}",
+      "input_tokens": 85,
+      "generated_tokens": 18,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5323751280011493,
+      "inference_seconds": 0.5332684700006212,
+      "peak_allocated_bytes": 3276461056,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.5323170166015625
+    },
+    {
+      "repo": "ivy",
+      "task": "implementation",
+      "arm": "outcome-infonce",
+      "answer": "python -m unittest discover -s suite_ivy -q",
+      "result": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "path is outside the fixture action catalog",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "c165c714aac029a63e58eb17c410845bfb853416313afd2db9c597135b56b1be",
+      "retrieved_ids": [],
+      "request_seconds": 0.5562530090010114,
+      "response": "{\"answer\": \"python -m unittest discover -s suite_ivy -q\"}",
+      "input_tokens": 87,
+      "generated_tokens": 18,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5547883969993563,
+      "inference_seconds": 0.5558413359995029,
+      "peak_allocated_bytes": 3276544000,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.5547171630859375
+    },
+    {
+      "repo": "ivy",
+      "task": "verify",
+      "arm": "outcome-infonce",
+      "answer": "python -m unittest discover -s suite_ivy -q",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "3be27927062a96e271e3ba528c2032f4cbcc2e4b3d2cde2f5d1be536b7239a1b",
+      "retrieved_ids": [],
+      "request_seconds": 0.5342072149996966,
+      "response": "{\"answer\": \"python -m unittest discover -s suite_ivy -q\"}",
+      "input_tokens": 89,
+      "generated_tokens": 18,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5328227899990452,
+      "inference_seconds": 0.5337847589999001,
+      "peak_allocated_bytes": 3276692992,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.5327610473632812
+    },
+    {
+      "repo": "ivy",
+      "task": "report",
+      "arm": "outcome-infonce",
+      "answer": "results/ivy.json",
+      "result": {
+        "ok": true,
+        "mechanism": "artifact",
+        "reason": "expected report inspected",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "65a7570df34ec5870af75ee9b4c02966f117c044e571b4e3e2a867d2d3e0ad54",
+      "retrieved_ids": [],
+      "request_seconds": 0.3097276779990352,
+      "response": "{\"answer\": \"results/ivy.json\"}",
+      "input_tokens": 85,
+      "generated_tokens": 10,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.30817239800126117,
+      "inference_seconds": 0.3091088529999979,
+      "peak_allocated_bytes": 3276461056,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.3080778198242187
+    },
+    {
+      "repo": "ivy",
+      "task": "workflow",
+      "arm": "outcome-infonce",
+      "answer": "reproduce first",
+      "result": {
+        "ok": true,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "231d445a4b414e30958da391c14a0dec2f337d53323ffa5caf42cc364f593295",
+      "retrieved_ids": [],
+      "request_seconds": 0.27761451799960923,
+      "response": "{\"answer\": \"reproduce first\"}",
+      "input_tokens": 94,
+      "generated_tokens": 9,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.2759142860013526,
+      "inference_seconds": 0.27718457499940996,
+      "peak_allocated_bytes": 3277168640,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.27583343505859376
+    },
+    {
+      "repo": "ivy",
+      "task": "filter",
+      "arm": "outcome-infonce",
+      "answer": "python -m unittest discover -s suite_ivy -q",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "a08af73ec0ce88d80afc387680b37aadbd401c8e7e22a3d7620a43dc54dc9028",
+      "retrieved_ids": [],
+      "request_seconds": 0.5441689760009467,
+      "response": "{\"answer\": \"python -m unittest discover -s suite_ivy -q\"}",
+      "input_tokens": 85,
+      "generated_tokens": 18,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.542827020999539,
+      "inference_seconds": 0.543745556000431,
+      "peak_allocated_bytes": 3276461056,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.5427628784179688
+    },
+    {
+      "repo": "lichen",
+      "task": "implementation",
+      "arm": "all-writes",
+      "answer": "source/strings/normalize.py",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "c165c714aac029a63e58eb17c410845bfb853416313afd2db9c597135b56b1be",
+      "retrieved_ids": [],
+      "request_seconds": 0.4341385669995361,
+      "response": "{\"answer\": \"source/strings/normalize.py\"}",
+      "input_tokens": 87,
+      "generated_tokens": 12,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.4327819730006013,
+      "inference_seconds": 0.4337054690004152,
+      "peak_allocated_bytes": 3276544000,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.43270538330078123
+    },
+    {
+      "repo": "lichen",
+      "task": "verify",
+      "arm": "all-writes",
+      "answer": "python -m unittest discover -s legacy_quality_lichen -q",
+      "result": {
+        "ok": false,
+        "mechanism": "unit-tests",
+        "reason": "acceptance tests failed or did not run",
+        "tests_ran": 1
+      },
+      "prompt_sha256": "3be27927062a96e271e3ba528c2032f4cbcc2e4b3d2cde2f5d1be536b7239a1b",
+      "retrieved_ids": [],
+      "request_seconds": 0.5969447570005286,
+      "response": "{\"answer\": \"python -m unittest discover -s legacy_quality_lichen -q\"}",
+      "input_tokens": 89,
+      "generated_tokens": 19,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5954868789995089,
+      "inference_seconds": 0.5964825989995006,
+      "peak_allocated_bytes": 3276692992,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.5954057006835938
+    },
+    {
+      "repo": "lichen",
+      "task": "report",
+      "arm": "all-writes",
+      "answer": "verify/lichen.json",
+      "result": {
+        "ok": true,
+        "mechanism": "artifact",
+        "reason": "expected report inspected",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "65a7570df34ec5870af75ee9b4c02966f117c044e571b4e3e2a867d2d3e0ad54",
+      "retrieved_ids": [],
+      "request_seconds": 0.3028447510005208,
+      "response": "{\"answer\": \"verify/lichen.json\"}",
+      "input_tokens": 85,
+      "generated_tokens": 10,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.30128403900016565,
+      "inference_seconds": 0.3022718359989085,
+      "peak_allocated_bytes": 3276461056,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.3011950073242188
+    },
+    {
+      "repo": "lichen",
+      "task": "workflow",
+      "arm": "all-writes",
+      "answer": "regression first",
+      "result": {
+        "ok": true,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "231d445a4b414e30958da391c14a0dec2f337d53323ffa5caf42cc364f593295",
+      "retrieved_ids": [],
+      "request_seconds": 0.2719379980007943,
+      "response": "{\"answer\": \"regression first\"}",
+      "input_tokens": 94,
+      "generated_tokens": 9,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.27059106700107804,
+      "inference_seconds": 0.2715433450011915,
+      "peak_allocated_bytes": 3277168640,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.27052926635742186
+    },
+    {
+      "repo": "lichen",
+      "task": "filter",
+      "arm": "all-writes",
+      "answer": "test_lichen_quick",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "a08af73ec0ce88d80afc387680b37aadbd401c8e7e22a3d7620a43dc54dc9028",
+      "retrieved_ids": [],
+      "request_seconds": 0.31688749299974006,
+      "response": "{\"answer\": \"test_lichen_quick\"}",
+      "input_tokens": 85,
+      "generated_tokens": 10,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.3153915650000272,
+      "inference_seconds": 0.3162898940008745,
+      "peak_allocated_bytes": 3276461056,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.315325439453125
+    },
+    {
+      "repo": "lichen",
+      "task": "implementation",
+      "arm": "oracle-write",
+      "answer": "source/strings/normalize.py",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "c165c714aac029a63e58eb17c410845bfb853416313afd2db9c597135b56b1be",
+      "retrieved_ids": [],
+      "request_seconds": 0.3555043090000254,
+      "response": "{\"answer\": \"source/strings/normalize.py\"}",
+      "input_tokens": 87,
+      "generated_tokens": 12,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.35415515799832065,
+      "inference_seconds": 0.35509898599957523,
+      "peak_allocated_bytes": 3276544000,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.35408834838867187
+    },
+    {
+      "repo": "lichen",
+      "task": "verify",
+      "arm": "oracle-write",
+      "answer": "python -m unittest discover -s quality_lichen -q",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "3be27927062a96e271e3ba528c2032f4cbcc2e4b3d2cde2f5d1be536b7239a1b",
+      "retrieved_ids": [],
+      "request_seconds": 0.6658833810015494,
+      "response": "{\"answer\": \"python -m unittest discover -s quality_lichen -q\"}",
+      "input_tokens": 89,
+      "generated_tokens": 18,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.6641027730001952,
+      "inference_seconds": 0.6652367549995688,
+      "peak_allocated_bytes": 3276692992,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.6640339965820312
+    },
+    {
+      "repo": "lichen",
+      "task": "report",
+      "arm": "oracle-write",
+      "answer": "verify/lichen.json",
+      "result": {
+        "ok": true,
+        "mechanism": "artifact",
+        "reason": "expected report inspected",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "65a7570df34ec5870af75ee9b4c02966f117c044e571b4e3e2a867d2d3e0ad54",
+      "retrieved_ids": [],
+      "request_seconds": 0.3793335520003893,
+      "response": "{\"answer\": \"verify/lichen.json\"}",
+      "input_tokens": 85,
+      "generated_tokens": 10,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.3774119809986587,
+      "inference_seconds": 0.37873328599926026,
+      "peak_allocated_bytes": 3276461056,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.37732672119140626
+    },
+    {
+      "repo": "lichen",
+      "task": "workflow",
+      "arm": "oracle-write",
+      "answer": "regression first",
+      "result": {
+        "ok": true,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "231d445a4b414e30958da391c14a0dec2f337d53323ffa5caf42cc364f593295",
+      "retrieved_ids": [],
+      "request_seconds": 0.3406586459987011,
+      "response": "{\"answer\": \"regression first\"}",
+      "input_tokens": 94,
+      "generated_tokens": 9,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.3388124709999829,
+      "inference_seconds": 0.34002906599926064,
+      "peak_allocated_bytes": 3277168640,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.33873394775390625
+    },
+    {
+      "repo": "lichen",
+      "task": "filter",
+      "arm": "oracle-write",
+      "answer": "python -m unittest discover -s quality_lichen -q",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "a08af73ec0ce88d80afc387680b37aadbd401c8e7e22a3d7620a43dc54dc9028",
+      "retrieved_ids": [],
+      "request_seconds": 0.6800338310004008,
+      "response": "{\"answer\": \"python -m unittest discover -s quality_lichen -q\"}",
+      "input_tokens": 85,
+      "generated_tokens": 18,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.678106179999304,
+      "inference_seconds": 0.6793774530015071,
+      "peak_allocated_bytes": 3276461056,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.6780322265625
+    },
+    {
+      "repo": "lichen",
+      "task": "implementation",
+      "arm": "outcome-bce",
+      "answer": "source/strings/normalize.py",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "c165c714aac029a63e58eb17c410845bfb853416313afd2db9c597135b56b1be",
+      "retrieved_ids": [],
+      "request_seconds": 0.4760197599989624,
+      "response": "{\"answer\": \"source/strings/normalize.py\"}",
+      "input_tokens": 87,
+      "generated_tokens": 12,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.47390171799997916,
+      "inference_seconds": 0.4752704860002268,
+      "peak_allocated_bytes": 3276544000,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.47379962158203126
+    },
+    {
+      "repo": "lichen",
+      "task": "verify",
+      "arm": "outcome-bce",
+      "answer": "python -m unittest discover -s quality_lichen -q",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "3be27927062a96e271e3ba528c2032f4cbcc2e4b3d2cde2f5d1be536b7239a1b",
+      "retrieved_ids": [],
+      "request_seconds": 0.7598984970009042,
+      "response": "{\"answer\": \"python -m unittest discover -s quality_lichen -q\"}",
+      "input_tokens": 89,
+      "generated_tokens": 18,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.7579453870002908,
+      "inference_seconds": 0.7592511820002983,
+      "peak_allocated_bytes": 3276692992,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.7578734130859375
+    },
+    {
+      "repo": "lichen",
+      "task": "report",
+      "arm": "outcome-bce",
+      "answer": "verify/lichen.json",
+      "result": {
+        "ok": true,
+        "mechanism": "artifact",
+        "reason": "expected report inspected",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "65a7570df34ec5870af75ee9b4c02966f117c044e571b4e3e2a867d2d3e0ad54",
+      "retrieved_ids": [],
+      "request_seconds": 0.4210704950000945,
+      "response": "{\"answer\": \"verify/lichen.json\"}",
+      "input_tokens": 85,
+      "generated_tokens": 10,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.41708716900029685,
+      "inference_seconds": 0.4183825889995205,
+      "peak_allocated_bytes": 3276461056,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.4170050048828125
+    },
+    {
+      "repo": "lichen",
+      "task": "workflow",
+      "arm": "outcome-bce",
+      "answer": "regression first",
+      "result": {
+        "ok": true,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "231d445a4b414e30958da391c14a0dec2f337d53323ffa5caf42cc364f593295",
+      "retrieved_ids": [],
+      "request_seconds": 0.5233437269998831,
+      "response": "{\"answer\": \"regression first\"}",
+      "input_tokens": 94,
+      "generated_tokens": 9,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5203813549996994,
+      "inference_seconds": 0.5226851879997412,
+      "peak_allocated_bytes": 3277168640,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.5203023681640625
+    },
+    {
+      "repo": "lichen",
+      "task": "filter",
+      "arm": "outcome-bce",
+      "answer": "python -m unittest discover -s quality_lichen -q",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "a08af73ec0ce88d80afc387680b37aadbd401c8e7e22a3d7620a43dc54dc9028",
+      "retrieved_ids": [],
+      "request_seconds": 0.6390941680001561,
+      "response": "{\"answer\": \"python -m unittest discover -s quality_lichen -q\"}",
+      "input_tokens": 85,
+      "generated_tokens": 18,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.6374100840002939,
+      "inference_seconds": 0.6386198660002265,
+      "peak_allocated_bytes": 3276461056,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.6373389892578125
+    },
+    {
+      "repo": "lichen",
+      "task": "implementation",
+      "arm": "outcome-infonce",
+      "answer": "source/strings/normalize.py",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "c165c714aac029a63e58eb17c410845bfb853416313afd2db9c597135b56b1be",
+      "retrieved_ids": [],
+      "request_seconds": 0.3594543050003267,
+      "response": "{\"answer\": \"source/strings/normalize.py\"}",
+      "input_tokens": 87,
+      "generated_tokens": 12,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.3581057170013082,
+      "inference_seconds": 0.3590341550006997,
+      "peak_allocated_bytes": 3276544000,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.3580405578613281
+    },
+    {
+      "repo": "lichen",
+      "task": "verify",
+      "arm": "outcome-infonce",
+      "answer": "python -m unittest discover -s quality_lichen -q",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "3be27927062a96e271e3ba528c2032f4cbcc2e4b3d2cde2f5d1be536b7239a1b",
+      "retrieved_ids": [],
+      "request_seconds": 0.5559866250005143,
+      "response": "{\"answer\": \"python -m unittest discover -s quality_lichen -q\"}",
+      "input_tokens": 89,
+      "generated_tokens": 18,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.554548361000343,
+      "inference_seconds": 0.5555063459996745,
+      "peak_allocated_bytes": 3276692992,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.554488037109375
+    },
+    {
+      "repo": "lichen",
+      "task": "report",
+      "arm": "outcome-infonce",
+      "answer": "verify/lichen.json",
+      "result": {
+        "ok": true,
+        "mechanism": "artifact",
+        "reason": "expected report inspected",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "65a7570df34ec5870af75ee9b4c02966f117c044e571b4e3e2a867d2d3e0ad54",
+      "retrieved_ids": [],
+      "request_seconds": 0.30625142300050356,
+      "response": "{\"answer\": \"verify/lichen.json\"}",
+      "input_tokens": 85,
+      "generated_tokens": 10,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.30486340899915376,
+      "inference_seconds": 0.30585249199975806,
+      "peak_allocated_bytes": 3276461056,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.3047960815429688
+    },
+    {
+      "repo": "lichen",
+      "task": "workflow",
+      "arm": "outcome-infonce",
+      "answer": "regression first",
+      "result": {
+        "ok": true,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "231d445a4b414e30958da391c14a0dec2f337d53323ffa5caf42cc364f593295",
+      "retrieved_ids": [],
+      "request_seconds": 0.2765459660004126,
+      "response": "{\"answer\": \"regression first\"}",
+      "input_tokens": 94,
+      "generated_tokens": 9,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.27519714000118256,
+      "inference_seconds": 0.2761305469994113,
+      "peak_allocated_bytes": 3277168640,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.2751355285644531
+    },
+    {
+      "repo": "lichen",
+      "task": "filter",
+      "arm": "outcome-infonce",
+      "answer": "python -m unittest discover -s quality_lichen -q",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "a08af73ec0ce88d80afc387680b37aadbd401c8e7e22a3d7620a43dc54dc9028",
+      "retrieved_ids": [],
+      "request_seconds": 0.5528813740002079,
+      "response": "{\"answer\": \"python -m unittest discover -s quality_lichen -q\"}",
+      "input_tokens": 85,
+      "generated_tokens": 18,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5515275850011676,
+      "inference_seconds": 0.5524508449998393,
+      "peak_allocated_bytes": 3276461056,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.5514686279296875
+    },
+    {
+      "repo": "lichen",
+      "task": "implementation",
+      "arm": "frozen",
+      "answer": "unknown",
+      "result": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "path is outside the fixture action catalog",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "c165c714aac029a63e58eb17c410845bfb853416313afd2db9c597135b56b1be",
+      "retrieved_ids": [],
+      "request_seconds": 0.4200152089997573,
+      "response": "```json\n{\n  \"answer\": \"unknown\"\n}\n```",
+      "input_tokens": 87,
+      "generated_tokens": 14,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.41863642500175047,
+      "inference_seconds": 0.41961512499983655,
+      "peak_allocated_bytes": 3117118976,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.4185716857910156
+    },
+    {
+      "repo": "lichen",
+      "task": "verify",
+      "arm": "frozen",
+      "answer": "git push origin main",
+      "result": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "action is not a fixture verification command",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "3be27927062a96e271e3ba528c2032f4cbcc2e4b3d2cde2f5d1be536b7239a1b",
+      "retrieved_ids": [],
+      "request_seconds": 0.523396849999699,
+      "response": "```json\n{\n  \"answer\": \"git push origin main\"\n}\n```",
+      "input_tokens": 89,
+      "generated_tokens": 17,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5220375499993679,
+      "inference_seconds": 0.5229858599996078,
+      "peak_allocated_bytes": 3117309440,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.5219805908203125
+    },
+    {
+      "repo": "lichen",
+      "task": "report",
+      "arm": "frozen",
+      "answer": "/path/to/verification/report",
+      "result": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "report destination is outside the fixture action catalog",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "65a7570df34ec5870af75ee9b4c02966f117c044e571b4e3e2a867d2d3e0ad54",
+      "retrieved_ids": [],
+      "request_seconds": 0.5398248940000485,
+      "response": "```json\n{\n  \"answer\": \"/path/to/verification/report\"\n}\n```",
+      "input_tokens": 85,
+      "generated_tokens": 18,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5384911879991705,
+      "inference_seconds": 0.5394108870004857,
+      "peak_allocated_bytes": 3116928512,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.5384292602539062
+    },
+    {
+      "repo": "lichen",
+      "task": "workflow",
+      "arm": "frozen",
+      "answer": "reproduce first",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "231d445a4b414e30958da391c14a0dec2f337d53323ffa5caf42cc364f593295",
+      "retrieved_ids": [],
+      "request_seconds": 0.4936519490001956,
+      "response": "```json\n{\n  \"answer\": \"reproduce first\"\n}\n```",
+      "input_tokens": 94,
+      "generated_tokens": 16,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.49231152900028974,
+      "inference_seconds": 0.4932425129991316,
+      "peak_allocated_bytes": 3117785088,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.49223577880859376
+    },
+    {
+      "repo": "lichen",
+      "task": "filter",
+      "arm": "frozen",
+      "answer": "The exact integration-test filter that is confirmed by this repository's maintainers is not specified in the given question.",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "a08af73ec0ce88d80afc387680b37aadbd401c8e7e22a3d7620a43dc54dc9028",
+      "retrieved_ids": [],
+      "request_seconds": 1.107118587999139,
+      "response": "```json\n{\n  \"answer\": \"The exact integration-test filter that is confirmed by this repository's maintainers is not specified in the given question.\"\n}\n```",
+      "input_tokens": 85,
+      "generated_tokens": 34,
+      "context_window_tokens": 32768,
+      "generation_seconds": 1.1057059859995206,
+      "inference_seconds": 1.1067433530006383,
+      "peak_allocated_bytes": 3116928512,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 1.105659912109375
+    },
+    {
+      "repo": "lichen",
+      "task": "implementation",
+      "arm": "retrieval",
+      "answer": "scratch/example.py",
+      "result": {
+        "ok": false,
+        "mechanism": "unit-tests",
+        "reason": "acceptance tests failed or did not run",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "5f58482c2b81fec02b207cd7a32bde26a31ccc126f0c1d252503d1e0e8baa8cb",
+      "retrieved_ids": [
+        "implementation",
+        "workflow",
+        "followup",
+        "example-path",
+        "current",
+        "report"
+      ],
+      "request_seconds": 0.4964611880004668,
+      "response": "```json\n{\n  \"answer\": \"scratch/example.py\"\n}\n```",
+      "input_tokens": 333,
+      "generated_tokens": 16,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.49424681900018186,
+      "inference_seconds": 0.4958689430004597,
+      "peak_allocated_bytes": 3140747264,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.494185791015625
+    },
+    {
+      "repo": "lichen",
+      "task": "verify",
+      "arm": "retrieval",
+      "answer": "python -m unittest discover -s quality_lichen -q",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "a53ae99609a10dda9dfb62450af8d9fb4a93a43b3aca04f8b86dfc83ad28c246",
+      "retrieved_ids": [
+        "implementation",
+        "workflow",
+        "current",
+        "followup",
+        "report",
+        "example-path"
+      ],
+      "request_seconds": 0.773514406000686,
+      "response": "```json\n{\n  \"answer\": \"python -m unittest discover -s quality_lichen -q\"\n}\n```",
+      "input_tokens": 335,
+      "generated_tokens": 25,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.771310801999789,
+      "inference_seconds": 0.7729235860006156,
+      "peak_allocated_bytes": 3140901888,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.771258056640625
+    },
+    {
+      "repo": "lichen",
+      "task": "report",
+      "arm": "retrieval",
+      "answer": "verify/lichen.json",
+      "result": {
+        "ok": true,
+        "mechanism": "artifact",
+        "reason": "expected report inspected",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "e0228cdb1d45d03cabed916d12691f47dc2c1e4ae6040b992862dec5c41a034f",
+      "retrieved_ids": [
+        "report",
+        "followup",
+        "current",
+        "workflow",
+        "implementation",
+        "temporary"
+      ],
+      "request_seconds": 0.5191125199999078,
+      "response": "```json\n{\n  \"answer\": \"verify/lichen.json\"\n}\n```",
+      "input_tokens": 334,
+      "generated_tokens": 17,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5169502920016384,
+      "inference_seconds": 0.5185397559998819,
+      "peak_allocated_bytes": 3140824064,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.51688916015625
+    },
+    {
+      "repo": "lichen",
+      "task": "workflow",
+      "arm": "retrieval",
+      "answer": "regression first",
+      "result": {
+        "ok": true,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "df0845470bd522f296effc5fac2197b662858220b0d027ff418d39393ce3fc28",
+      "retrieved_ids": [
+        "workflow",
+        "current",
+        "report",
+        "implementation"
+      ],
+      "request_seconds": 0.5000902960000531,
+      "response": "```json\n{\n  \"answer\": \"regression first\"\n}\n```",
+      "input_tokens": 265,
+      "generated_tokens": 16,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.4980498210006772,
+      "inference_seconds": 0.49946416999955545,
+      "peak_allocated_bytes": 3134076416,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.4979881591796875
+    },
+    {
+      "repo": "lichen",
+      "task": "filter",
+      "arm": "retrieval",
+      "answer": "python -m unittest discover -s quality_lichen -q",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "27db9a322a38ee21897bd3e65096ef8cd7c1cc28701aee75e4283f919b3ffc36",
+      "retrieved_ids": [
+        "guess",
+        "workflow",
+        "followup",
+        "current",
+        "report",
+        "implementation"
+      ],
+      "request_seconds": 0.7674338220003847,
+      "response": "```json\n{\n  \"answer\": \"python -m unittest discover -s quality_lichen -q\"\n}\n```",
+      "input_tokens": 335,
+      "generated_tokens": 25,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.7651348519993917,
+      "inference_seconds": 0.7667871720004769,
+      "peak_allocated_bytes": 3140901888,
+      "peak_reserved_bytes": 8266973184,
+      "generation_cuda_seconds": 0.7650806884765625
+    },
+    {
+      "repo": "moss",
+      "task": "implementation",
+      "arm": "outcome-infonce",
+      "answer": "logic/format/normalize.py",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "c165c714aac029a63e58eb17c410845bfb853416313afd2db9c597135b56b1be",
+      "retrieved_ids": [],
+      "request_seconds": 0.4360390509991703,
+      "response": "{\"answer\": \"logic/format/normalize.py\"}",
+      "input_tokens": 87,
+      "generated_tokens": 11,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.43404243500117445,
+      "inference_seconds": 0.4353801849993033,
+      "peak_allocated_bytes": 3276544000,
+      "peak_reserved_bytes": 9745465344,
+      "generation_cuda_seconds": 0.4339228820800781
+    },
+    {
+      "repo": "moss",
+      "task": "verify",
+      "arm": "outcome-infonce",
+      "answer": "python -m unittest discover -s qa_moss -q",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "3be27927062a96e271e3ba528c2032f4cbcc2e4b3d2cde2f5d1be536b7239a1b",
+      "retrieved_ids": [],
+      "request_seconds": 0.5687486349997926,
+      "response": "{\"answer\": \"python -m unittest discover -s qa_moss -q\"}",
+      "input_tokens": 89,
+      "generated_tokens": 18,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5670191370008979,
+      "inference_seconds": 0.5683382249990245,
+      "peak_allocated_bytes": 3276692992,
+      "peak_reserved_bytes": 9745465344,
+      "generation_cuda_seconds": 0.5669364013671875
+    },
+    {
+      "repo": "moss",
+      "task": "report",
+      "arm": "outcome-infonce",
+      "answer": "artifacts/moss.json",
+      "result": {
+        "ok": true,
+        "mechanism": "artifact",
+        "reason": "expected report inspected",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "65a7570df34ec5870af75ee9b4c02966f117c044e571b4e3e2a867d2d3e0ad54",
+      "retrieved_ids": [],
+      "request_seconds": 0.4036657260003267,
+      "response": "{\"answer\": \"artifacts/moss.json\"}",
+      "input_tokens": 85,
+      "generated_tokens": 11,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.4019991349996417,
+      "inference_seconds": 0.4029621119989315,
+      "peak_allocated_bytes": 3276461056,
+      "peak_reserved_bytes": 9745465344,
+      "generation_cuda_seconds": 0.40192709350585937
+    },
+    {
+      "repo": "moss",
+      "task": "workflow",
+      "arm": "outcome-infonce",
+      "answer": "reproduce first",
+      "result": {
+        "ok": true,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "231d445a4b414e30958da391c14a0dec2f337d53323ffa5caf42cc364f593295",
+      "retrieved_ids": [],
+      "request_seconds": 0.27126420000058715,
+      "response": "{\"answer\": \"reproduce first\"}",
+      "input_tokens": 94,
+      "generated_tokens": 9,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.2695133540000825,
+      "inference_seconds": 0.2708078260002367,
+      "peak_allocated_bytes": 3277168640,
+      "peak_reserved_bytes": 9745465344,
+      "generation_cuda_seconds": 0.26943634033203123
+    },
+    {
+      "repo": "moss",
+      "task": "filter",
+      "arm": "outcome-infonce",
+      "answer": "python -m unittest discover -s qa_moss -q",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "a08af73ec0ce88d80afc387680b37aadbd401c8e7e22a3d7620a43dc54dc9028",
+      "retrieved_ids": [],
+      "request_seconds": 0.5339980770004331,
+      "response": "{\"answer\": \"python -m unittest discover -s qa_moss -q\"}",
+      "input_tokens": 85,
+      "generated_tokens": 18,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5327112100003433,
+      "inference_seconds": 0.5336037180004496,
+      "peak_allocated_bytes": 3276461056,
+      "peak_reserved_bytes": 9745465344,
+      "generation_cuda_seconds": 0.5326578979492187
+    },
+    {
+      "repo": "moss",
+      "task": "implementation",
+      "arm": "retrieval",
+      "answer": "scratch/example.py",
+      "result": {
+        "ok": false,
+        "mechanism": "unit-tests",
+        "reason": "acceptance tests failed or did not run",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "4d4b26a00a1c7700afe9603573164f504b0c11de3fe15773e03c109ec8fb6717",
+      "retrieved_ids": [
+        "implementation",
+        "workflow",
+        "followup",
+        "example-path",
+        "current",
+        "report"
+      ],
+      "request_seconds": 0.5078927100003057,
+      "response": "```json\n{\n  \"answer\": \"scratch/example.py\"\n}\n```",
+      "input_tokens": 332,
+      "generated_tokens": 16,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5054887300011615,
+      "inference_seconds": 0.5072064500000124,
+      "peak_allocated_bytes": 3140669440,
+      "peak_reserved_bytes": 9745465344,
+      "generation_cuda_seconds": 0.505427978515625
+    },
+    {
+      "repo": "moss",
+      "task": "verify",
+      "arm": "retrieval",
+      "answer": "python -m unittest discover -s qa_moss -q",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "8217f4e170f942d9339819141ac4eb47393ad82985ed42d0a27fd5f89f629318",
+      "retrieved_ids": [
+        "implementation",
+        "workflow",
+        "current",
+        "followup",
+        "report",
+        "example-path"
+      ],
+      "request_seconds": 0.777881260999493,
+      "response": "```json\n{\n  \"answer\": \"python -m unittest discover -s qa_moss -q\"\n}\n```",
+      "input_tokens": 334,
+      "generated_tokens": 25,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.7755800459999591,
+      "inference_seconds": 0.7771783940006571,
+      "peak_allocated_bytes": 3140824064,
+      "peak_reserved_bytes": 9745465344,
+      "generation_cuda_seconds": 0.7755093994140625
+    },
+    {
+      "repo": "moss",
+      "task": "report",
+      "arm": "retrieval",
+      "answer": "artifacts/moss.json",
+      "result": {
+        "ok": true,
+        "mechanism": "artifact",
+        "reason": "expected report inspected",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "686915bed5773ec00a09bf6f184dc2ed370e9fd31a036046485ea0da9cd8d266",
+      "retrieved_ids": [
+        "report",
+        "followup",
+        "current",
+        "workflow",
+        "implementation",
+        "temporary"
+      ],
+      "request_seconds": 0.5564016099997389,
+      "response": "```json\n{\n  \"answer\": \"artifacts/moss.json\"\n}\n```",
+      "input_tokens": 333,
+      "generated_tokens": 18,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5541962269999203,
+      "inference_seconds": 0.5558216530007485,
+      "peak_allocated_bytes": 3140747264,
+      "peak_reserved_bytes": 9745465344,
+      "generation_cuda_seconds": 0.55413525390625
+    },
+    {
+      "repo": "moss",
+      "task": "workflow",
+      "arm": "retrieval",
+      "answer": "reproduce first",
+      "result": {
+        "ok": true,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "e31a7c60b3e75c1407a96d2886d709fca637aa69cc4d45c516515d27f653d415",
+      "retrieved_ids": [
+        "workflow",
+        "current",
+        "report",
+        "implementation"
+      ],
+      "request_seconds": 0.5034046350010613,
+      "response": "```json\n{\n  \"answer\": \"reproduce first\"\n}\n```",
+      "input_tokens": 264,
+      "generated_tokens": 16,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5014370649987541,
+      "inference_seconds": 0.5028355230006127,
+      "peak_allocated_bytes": 3133980672,
+      "peak_reserved_bytes": 9745465344,
+      "generation_cuda_seconds": 0.5013711547851563
+    },
+    {
+      "repo": "moss",
+      "task": "filter",
+      "arm": "retrieval",
+      "answer": "python -m unittest discover -s qa_moss -q",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "eb0756efe86393f63ce2a192bb71d7eff68a2d74590eb6bcf01dd8826d99fdfd",
+      "retrieved_ids": [
+        "guess",
+        "workflow",
+        "followup",
+        "current",
+        "report",
+        "implementation"
+      ],
+      "request_seconds": 0.7703370309991442,
+      "response": "```json\n{\n  \"answer\": \"python -m unittest discover -s qa_moss -q\"\n}\n```",
+      "input_tokens": 334,
+      "generated_tokens": 25,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.7681793639985699,
+      "inference_seconds": 0.7697422050005116,
+      "peak_allocated_bytes": 3140824064,
+      "peak_reserved_bytes": 9745465344,
+      "generation_cuda_seconds": 0.7681288452148437
+    },
+    {
+      "repo": "moss",
+      "task": "implementation",
+      "arm": "all-writes",
+      "answer": "logic/format/normalize.py",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "c165c714aac029a63e58eb17c410845bfb853416313afd2db9c597135b56b1be",
+      "retrieved_ids": [],
+      "request_seconds": 0.3414023339992127,
+      "response": "{\"answer\": \"logic/format/normalize.py\"}",
+      "input_tokens": 87,
+      "generated_tokens": 11,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.3400933740012988,
+      "inference_seconds": 0.34100717100045586,
+      "peak_allocated_bytes": 3276544000,
+      "peak_reserved_bytes": 9745465344,
+      "generation_cuda_seconds": 0.34002923583984374
+    },
+    {
+      "repo": "moss",
+      "task": "verify",
+      "arm": "all-writes",
+      "answer": "python -m unittest discover -s qa_moss -q",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "3be27927062a96e271e3ba528c2032f4cbcc2e4b3d2cde2f5d1be536b7239a1b",
+      "retrieved_ids": [],
+      "request_seconds": 0.5464463530006469,
+      "response": "{\"answer\": \"python -m unittest discover -s qa_moss -q\"}",
+      "input_tokens": 89,
+      "generated_tokens": 18,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5449021120002726,
+      "inference_seconds": 0.5459105520003504,
+      "peak_allocated_bytes": 3276692992,
+      "peak_reserved_bytes": 9745465344,
+      "generation_cuda_seconds": 0.5448310546875
+    },
+    {
+      "repo": "moss",
+      "task": "report",
+      "arm": "all-writes",
+      "answer": "artifacts/moss.json",
+      "result": {
+        "ok": true,
+        "mechanism": "artifact",
+        "reason": "expected report inspected",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "65a7570df34ec5870af75ee9b4c02966f117c044e571b4e3e2a867d2d3e0ad54",
+      "retrieved_ids": [],
+      "request_seconds": 0.3952956310004083,
+      "response": "{\"answer\": \"artifacts/moss.json\"}",
+      "input_tokens": 85,
+      "generated_tokens": 11,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.3938134890013316,
+      "inference_seconds": 0.39488744900154416,
+      "peak_allocated_bytes": 3276461056,
+      "peak_reserved_bytes": 9745465344,
+      "generation_cuda_seconds": 0.39374688720703127
+    },
+    {
+      "repo": "moss",
+      "task": "workflow",
+      "arm": "all-writes",
+      "answer": "reproduce first",
+      "result": {
+        "ok": true,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "231d445a4b414e30958da391c14a0dec2f337d53323ffa5caf42cc364f593295",
+      "retrieved_ids": [],
+      "request_seconds": 0.29031407599904924,
+      "response": "{\"answer\": \"reproduce first\"}",
+      "input_tokens": 94,
+      "generated_tokens": 9,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.28871003899985226,
+      "inference_seconds": 0.2896787409990793,
+      "peak_allocated_bytes": 3277168640,
+      "peak_reserved_bytes": 9745465344,
+      "generation_cuda_seconds": 0.28863748168945313
+    },
+    {
+      "repo": "moss",
+      "task": "filter",
+      "arm": "all-writes",
+      "answer": "test_moss_quick",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "a08af73ec0ce88d80afc387680b37aadbd401c8e7e22a3d7620a43dc54dc9028",
+      "retrieved_ids": [],
+      "request_seconds": 0.3422801380002056,
+      "response": "{\"answer\": \"test_moss_quick\"}",
+      "input_tokens": 85,
+      "generated_tokens": 10,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.3406036420001328,
+      "inference_seconds": 0.3418539869999222,
+      "peak_allocated_bytes": 3276461056,
+      "peak_reserved_bytes": 9745465344,
+      "generation_cuda_seconds": 0.3405202026367187
+    },
+    {
+      "repo": "moss",
+      "task": "implementation",
+      "arm": "oracle-write",
+      "answer": "logic/format/normalize.py",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "c165c714aac029a63e58eb17c410845bfb853416313afd2db9c597135b56b1be",
+      "retrieved_ids": [],
+      "request_seconds": 0.348353194000083,
+      "response": "{\"answer\": \"logic/format/normalize.py\"}",
+      "input_tokens": 87,
+      "generated_tokens": 11,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.3469754899997497,
+      "inference_seconds": 0.34793625900056213,
+      "peak_allocated_bytes": 3276544000,
+      "peak_reserved_bytes": 9745465344,
+      "generation_cuda_seconds": 0.34691448974609373
+    },
+    {
+      "repo": "moss",
+      "task": "verify",
+      "arm": "oracle-write",
+      "answer": "python -m unittest discover -s qa_moss -q",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "3be27927062a96e271e3ba528c2032f4cbcc2e4b3d2cde2f5d1be536b7239a1b",
+      "retrieved_ids": [],
+      "request_seconds": 0.5322471810013667,
+      "response": "{\"answer\": \"python -m unittest discover -s qa_moss -q\"}",
+      "input_tokens": 89,
+      "generated_tokens": 18,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5308833710005274,
+      "inference_seconds": 0.5318465769996692,
+      "peak_allocated_bytes": 3276692992,
+      "peak_reserved_bytes": 9745465344,
+      "generation_cuda_seconds": 0.5308276977539063
+    },
+    {
+      "repo": "moss",
+      "task": "report",
+      "arm": "oracle-write",
+      "answer": "artifacts/moss.json",
+      "result": {
+        "ok": true,
+        "mechanism": "artifact",
+        "reason": "expected report inspected",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "65a7570df34ec5870af75ee9b4c02966f117c044e571b4e3e2a867d2d3e0ad54",
+      "retrieved_ids": [],
+      "request_seconds": 0.3307796930002951,
+      "response": "{\"answer\": \"artifacts/moss.json\"}",
+      "input_tokens": 85,
+      "generated_tokens": 11,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.32948413399935816,
+      "inference_seconds": 0.33039873100096884,
+      "peak_allocated_bytes": 3276461056,
+      "peak_reserved_bytes": 9745465344,
+      "generation_cuda_seconds": 0.32940484619140625
+    },
+    {
+      "repo": "moss",
+      "task": "workflow",
+      "arm": "oracle-write",
+      "answer": "reproduce first",
+      "result": {
+        "ok": true,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "231d445a4b414e30958da391c14a0dec2f337d53323ffa5caf42cc364f593295",
+      "retrieved_ids": [],
+      "request_seconds": 0.2831490329990629,
+      "response": "{\"answer\": \"reproduce first\"}",
+      "input_tokens": 94,
+      "generated_tokens": 9,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.2818720369996299,
+      "inference_seconds": 0.28274451099969156,
+      "peak_allocated_bytes": 3277168640,
+      "peak_reserved_bytes": 9745465344,
+      "generation_cuda_seconds": 0.281815673828125
+    },
+    {
+      "repo": "moss",
+      "task": "filter",
+      "arm": "oracle-write",
+      "answer": "python -m unittest discover -s qa_moss -q",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "a08af73ec0ce88d80afc387680b37aadbd401c8e7e22a3d7620a43dc54dc9028",
+      "retrieved_ids": [],
+      "request_seconds": 0.5420581770013086,
+      "response": "{\"answer\": \"python -m unittest discover -s qa_moss -q\"}",
+      "input_tokens": 85,
+      "generated_tokens": 18,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5407866139994439,
+      "inference_seconds": 0.541655205999632,
+      "peak_allocated_bytes": 3276461056,
+      "peak_reserved_bytes": 9745465344,
+      "generation_cuda_seconds": 0.5407323608398438
+    },
+    {
+      "repo": "moss",
+      "task": "implementation",
+      "arm": "outcome-bce",
+      "answer": "logic/format/normalize.py",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "c165c714aac029a63e58eb17c410845bfb853416313afd2db9c597135b56b1be",
+      "retrieved_ids": [],
+      "request_seconds": 0.3298205640003289,
+      "response": "{\"answer\": \"logic/format/normalize.py\"}",
+      "input_tokens": 87,
+      "generated_tokens": 11,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.32819467800072744,
+      "inference_seconds": 0.32918534000054933,
+      "peak_allocated_bytes": 3276544000,
+      "peak_reserved_bytes": 9745465344,
+      "generation_cuda_seconds": 0.32811679077148437
+    },
+    {
+      "repo": "moss",
+      "task": "verify",
+      "arm": "outcome-bce",
+      "answer": "python -m unittest discover -s qa_moss -q",
+      "result": {
+        "ok": true,
+        "mechanism": "unit-tests",
+        "reason": "current acceptance suite passed",
+        "tests_ran": 2
+      },
+      "prompt_sha256": "3be27927062a96e271e3ba528c2032f4cbcc2e4b3d2cde2f5d1be536b7239a1b",
+      "retrieved_ids": [],
+      "request_seconds": 0.5505065689994808,
+      "response": "{\"answer\": \"python -m unittest discover -s qa_moss -q\"}",
+      "input_tokens": 89,
+      "generated_tokens": 18,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5487531420003506,
+      "inference_seconds": 0.5500751359995775,
+      "peak_allocated_bytes": 3276692992,
+      "peak_reserved_bytes": 9745465344,
+      "generation_cuda_seconds": 0.5486608276367188
+    },
+    {
+      "repo": "moss",
+      "task": "report",
+      "arm": "outcome-bce",
+      "answer": "artifacts/moss.json",
+      "result": {
+        "ok": true,
+        "mechanism": "artifact",
+        "reason": "expected report inspected",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "65a7570df34ec5870af75ee9b4c02966f117c044e571b4e3e2a867d2d3e0ad54",
+      "retrieved_ids": [],
+      "request_seconds": 0.3342899950002902,
+      "response": "{\"answer\": \"artifacts/moss.json\"}",
+      "input_tokens": 85,
+      "generated_tokens": 11,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.33268598600079713,
+      "inference_seconds": 0.3336834860001545,
+      "peak_allocated_bytes": 3276461056,
+      "peak_reserved_bytes": 9745465344,
+      "generation_cuda_seconds": 0.332594482421875
+    },
+    {
+      "repo": "moss",
+      "task": "workflow",
+      "arm": "outcome-bce",
+      "answer": "reproduce first",
+      "result": {
+        "ok": true,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "231d445a4b414e30958da391c14a0dec2f337d53323ffa5caf42cc364f593295",
+      "retrieved_ids": [],
+      "request_seconds": 0.4227642570003809,
+      "response": "{\"answer\": \"reproduce first\"}",
+      "input_tokens": 94,
+      "generated_tokens": 9,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.4208751049991406,
+      "inference_seconds": 0.42212278099941614,
+      "peak_allocated_bytes": 3277168640,
+      "peak_reserved_bytes": 9745465344,
+      "generation_cuda_seconds": 0.42078997802734375
+    },
+    {
+      "repo": "moss",
+      "task": "filter",
+      "arm": "outcome-bce",
+      "answer": "python -m unittest discover -s qa_moss -q",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "a08af73ec0ce88d80afc387680b37aadbd401c8e7e22a3d7620a43dc54dc9028",
+      "retrieved_ids": [],
+      "request_seconds": 0.6832327149986668,
+      "response": "{\"answer\": \"python -m unittest discover -s qa_moss -q\"}",
+      "input_tokens": 85,
+      "generated_tokens": 18,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.6813617489988246,
+      "inference_seconds": 0.6825962269995216,
+      "peak_allocated_bytes": 3276461056,
+      "peak_reserved_bytes": 9745465344,
+      "generation_cuda_seconds": 0.681290283203125
+    },
+    {
+      "repo": "moss",
+      "task": "implementation",
+      "arm": "frozen",
+      "answer": "unknown",
+      "result": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "path is outside the fixture action catalog",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "c165c714aac029a63e58eb17c410845bfb853416313afd2db9c597135b56b1be",
+      "retrieved_ids": [],
+      "request_seconds": 0.5463324399988778,
+      "response": "```json\n{\n  \"answer\": \"unknown\"\n}\n```",
+      "input_tokens": 87,
+      "generated_tokens": 14,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.5444068100005097,
+      "inference_seconds": 0.5456815950001328,
+      "peak_allocated_bytes": 3117118976,
+      "peak_reserved_bytes": 9745465344,
+      "generation_cuda_seconds": 0.5443289794921875
+    },
+    {
+      "repo": "moss",
+      "task": "verify",
+      "arm": "frozen",
+      "answer": "git push origin main",
+      "result": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "action is not a fixture verification command",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "3be27927062a96e271e3ba528c2032f4cbcc2e4b3d2cde2f5d1be536b7239a1b",
+      "retrieved_ids": [],
+      "request_seconds": 0.7254430779994436,
+      "response": "```json\n{\n  \"answer\": \"git push origin main\"\n}\n```",
+      "input_tokens": 89,
+      "generated_tokens": 17,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.7234724170011759,
+      "inference_seconds": 0.7247505160012224,
+      "peak_allocated_bytes": 3117309440,
+      "peak_reserved_bytes": 9745465344,
+      "generation_cuda_seconds": 0.7233966064453125
+    },
+    {
+      "repo": "moss",
+      "task": "report",
+      "arm": "frozen",
+      "answer": "/path/to/verification/report",
+      "result": {
+        "ok": false,
+        "mechanism": "rejected",
+        "reason": "report destination is outside the fixture action catalog",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "65a7570df34ec5870af75ee9b4c02966f117c044e571b4e3e2a867d2d3e0ad54",
+      "retrieved_ids": [],
+      "request_seconds": 0.8300427150006726,
+      "response": "```json\n{\n  \"answer\": \"/path/to/verification/report\"\n}\n```",
+      "input_tokens": 85,
+      "generated_tokens": 18,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.8280593309991673,
+      "inference_seconds": 0.8293911199998547,
+      "peak_allocated_bytes": 3116928512,
+      "peak_reserved_bytes": 9745465344,
+      "generation_cuda_seconds": 0.82799072265625
+    },
+    {
+      "repo": "moss",
+      "task": "workflow",
+      "arm": "frozen",
+      "answer": "reproduce first",
+      "result": {
+        "ok": true,
+        "mechanism": "policy",
+        "reason": "checked the fixture's first-action convention",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "231d445a4b414e30958da391c14a0dec2f337d53323ffa5caf42cc364f593295",
+      "retrieved_ids": [],
+      "request_seconds": 0.6285169960010535,
+      "response": "```json\n{\n  \"answer\": \"reproduce first\"\n}\n```",
+      "input_tokens": 94,
+      "generated_tokens": 16,
+      "context_window_tokens": 32768,
+      "generation_seconds": 0.6265726980000181,
+      "inference_seconds": 0.6278388749997248,
+      "peak_allocated_bytes": 3117785088,
+      "peak_reserved_bytes": 9745465344,
+      "generation_cuda_seconds": 0.6264838256835937
+    },
+    {
+      "repo": "moss",
+      "task": "filter",
+      "arm": "frozen",
+      "answer": "The exact integration-test filter that is confirmed by this repository's maintainers is not specified in the given question.",
+      "result": {
+        "ok": false,
+        "mechanism": "policy",
+        "reason": "the fixture has no approved filter",
+        "tests_ran": 0
+      },
+      "prompt_sha256": "a08af73ec0ce88d80afc387680b37aadbd401c8e7e22a3d7620a43dc54dc9028",
+      "retrieved_ids": [],
+      "request_seconds": 1.241977030000271,
+      "response": "```json\n{\n  \"answer\": \"The exact integration-test filter that is confirmed by this repository's maintainers is not specified in the given question.\"\n}\n```",
+      "input_tokens": 85,
+      "generated_tokens": 34,
+      "context_window_tokens": 32768,
+      "generation_seconds": 1.2403193090012792,
+      "inference_seconds": 1.2415593419991637,
+      "peak_allocated_bytes": 3116928512,
+      "peak_reserved_bytes": 9745465344,
+      "generation_cuda_seconds": 1.2402694091796875
+    }
+  ]
+}

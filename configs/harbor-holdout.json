@@ -1,0 +1,11 @@
+{
+  "seed": 2026,
+  "rank": 4,
+  "alpha": 8,
+  "target_modules": ["q_proj", "v_proj"],
+  "prefill_chunk": 2048,
+  "update_examples": 6,
+  "update_sequence_tokens": 160,
+  "learning_rate": 0.00025,
+  "max_new_tokens": 256
+}

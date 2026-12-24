@@ -1,0 +1,34 @@
+{
+  "experiment": "phase-1-frozen-inference",
+  "timestamp_utc": "2026-12-12T16:25:05.711866+00:00",
+  "model": {
+    "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "license": "Apache-2.0",
+    "dtype": "float16",
+    "seed": 2026,
+    "max_new_tokens": 48
+  },
+  "environment": {
+    "python": "3.13.18",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.1",
+    "accelerate": "1.16.0",
+    "cuda": "13.0",
+    "gpu": "Tesla T4",
+    "gpu_total_bytes": 15637086208
+  },
+  "parameters": 1543714304,
+  "trainable_parameters": 0,
+  "prompt": "In one sentence, explain why a larger CPU cache can reduce memory stalls.",
+  "response": "A larger CPU cache reduces memory stalls by allowing the CPU to access frequently used data closer to its current location in memory, minimizing latency and improving overall system performance.",
+  "context_window_tokens": 32768,
+  "input_tokens": 44,
+  "generated_tokens": 33,
+  "load_seconds_including_cache_access": 12.227080654999952,
+  "load_peak_allocated_bytes": 3087429632,
+  "warmup_max_new_tokens": 4,
+  "generation_seconds_after_warmup": 1.3163251990000049,
+  "generation_peak_allocated_bytes": 3100873728,
+  "generation_peak_reserved_bytes": 3152019456
+}

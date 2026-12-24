@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Experiments in selective weight updates for language model personalization.">
+<title>HarborOps full-window updates</title><link rel="stylesheet" href="../archive.css"></head>
+<body><header><nav aria-label="Archive navigation"><a class="brand" href="../index.html">Parametric personalization</a>
+<a href="../index.html#reports">Reports</a><a href="../index.html#downloads">Downloads</a>
+<a href="../chat.html">Research chat</a><a href="https://github.com/ksu-gitreaper807/parametric-personalization">Source on GitHub</a></nav></header>
+<main class="document"><p class="chapter"><a href="https://github.com/ksu-gitreaper807/parametric-personalization/blob/main/benchmarks/harbor-holdout-t4.md">View source Markdown</a></p>
+<h1 id="harborops-full-context-update-benchmark">HarborOps full-context update benchmark</h1>
+<p>Fixed LoRA led the hidden feature checks with <strong>91/192</strong>, followed by full-window LoRA at <strong>86/192</strong> and frozen weights at <strong>78/192</strong>. All three assembled releases passed <strong>1/12</strong> integration scenarios. Updating at every full context increased measured compute time at the same input budget.</p>
+<h2 id="matched-run">Matched run</h2>
+<p>The three arms used the same Qwen2.5-1.5B-Instruct checkpoint, Tesla T4, greedy decoding, starter code, and 32 feature prompts. The raw and tokenized prompt hashes match across arms for each task. Each arm also prefilled the same four archived token sequences. The runtime measured <strong>32,768 cache positions per fill</strong> and <strong>131,072 archive tokens per arm</strong>. Each arm used <strong>82,652 coding input tokens</strong> across the 32 tasks, with a maximum of <strong>2,601</strong> tokens in an individual coding prompt.</p>
+<p>The learned arms shared the first rank-4 LoRA update. The full-window arm updated again after each of the next three fills. Each write trained on six evenly spaced 160-token sequences from the just-filled window and continued from the preceding learned parameters. The four checkpoint hashes changed in sequence and the base checkpoint hash matched before and after the run. Each serialized adapter is 2,191,000 bytes. The <a href="harbor-holdout.html">protocol</a> describes training and evaluation. The <a href="https://github.com/ksu-gitreaper807/parametric-personalization/blob/main/benchmarks/harbor-holdout-t4.json">raw record</a> contains the archives, responses, patch sources, test outcomes, timings, and hashes.</p>
+<p>The independent replay rebuilt the tokenized archives and prompts with the pinned tokenizer, verified all four serialized checkpoint digests, and reproduced all three releases' test outcomes. The checkpoints and 72 accepted patch files are available in the local <a href="https://github.com/ksu-gitreaper807/parametric-personalization/releases/download/research-archive-v1/harbor-holdout-t4.tar.gz">run directory</a>.</p>
+<h2 id="executable-quality">Executable quality</h2>
+<table>
+<thead>
+<tr>
+<th>Arm</th>
+<th style="text-align: right;">Accepted patches /32</th>
+<th style="text-align: right;">Fully passing features /32</th>
+<th style="text-align: right;">Hidden unit checks /192</th>
+<th style="text-align: right;">Application scenarios /12</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Frozen</td>
+<td style="text-align: right;">22</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">78</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Fixed LoRA</td>
+<td style="text-align: right;">23</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">91</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Full-window LoRA</td>
+<td style="text-align: right;">27</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">86</td>
+<td style="text-align: right;">1</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Arm</th>
+<th style="text-align: right;">Milestone 1 /66</th>
+<th style="text-align: right;">Milestone 2 /66</th>
+<th style="text-align: right;">Milestone 3 /60</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Frozen</td>
+<td style="text-align: right;">28</td>
+<td style="text-align: right;">36</td>
+<td style="text-align: right;">14</td>
+</tr>
+<tr>
+<td>Fixed LoRA</td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">37</td>
+<td style="text-align: right;">14</td>
+</tr>
+<tr>
+<td>Full-window LoRA</td>
+<td style="text-align: right;">37</td>
+<td style="text-align: right;">27</td>
+<td style="text-align: right;">22</td>
+</tr>
+</tbody>
+</table>
+<p>Full-window LoRA won 10 features, tied 15, and lost seven against frozen weights, using the number of hidden checks passed per feature. Against fixed LoRA it won six, tied 21, and lost five, with fewer total checks passed. It passed all six <code>unique_events</code> cases, where both other arms scored zero. It passed one <code>quote_total</code> case and zero <code>arrival_minute</code> cases, where fixed LoRA passed six each.</p>
+<p>All three releases passed the inventory-shortage scenario. All three attempted to use <code>math.ceil</code> outside the supplied function environment in <code>weight_bands</code>, which left a required shipping feature absent and blocked order launch. Several integration scenarios depend on that launch path. The known-good reference release passed all 192 hidden unit checks and all 12 integration scenarios through the same evaluator. Counts describe one run on a synthetic application with a prebuilt scaffold and one generation attempt per feature.</p>
+<p>A post-run diagnostic substituted only the reference <code>weight_bands</code> implementation. The frozen and fixed releases then passed 3/12 integration scenarios each, and the full-window release passed 1/12. The full-window patch for <code>available_units</code> used <code>min(available, 0)</code>, reducing positive stock to zero and rejecting an in-stock order. The scores above use each model's original patches.</p>
+<h2 id="compute-and-context">Compute and context</h2>
+<table>
+<thead>
+<tr>
+<th>Arm</th>
+<th style="text-align: right;">Output tokens</th>
+<th style="text-align: right;">Archive prefill s</th>
+<th style="text-align: right;">Generation CUDA s</th>
+<th style="text-align: right;">Update s</th>
+<th style="text-align: right;">Sum of measured phases s</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Frozen</td>
+<td style="text-align: right;">6,566</td>
+<td style="text-align: right;">69.60</td>
+<td style="text-align: right;">259.47</td>
+<td style="text-align: right;">0.00</td>
+<td style="text-align: right;">329.07</td>
+</tr>
+<tr>
+<td>Fixed LoRA</td>
+<td style="text-align: right;">6,919</td>
+<td style="text-align: right;">68.77</td>
+<td style="text-align: right;">268.99</td>
+<td style="text-align: right;">1.20</td>
+<td style="text-align: right;">338.97</td>
+</tr>
+<tr>
+<td>Full-window LoRA</td>
+<td style="text-align: right;">7,092</td>
+<td style="text-align: right;">67.78</td>
+<td style="text-align: right;">284.22</td>
+<td style="text-align: right;">3.66</td>
+<td style="text-align: right;">355.66</td>
+</tr>
+</tbody>
+</table>
+<p>Full-window LoRA spent <strong>5.7%</strong> more CUDA generation time and <strong>4.9%</strong> more summed measured time than fixed LoRA. It emitted 173 more tokens and spent 2.45 more seconds on parameter optimization. The per-fill write times were 1.202, 0.783, 0.822, and 0.848 seconds. The phase sum combines synchronized prefill wall time, generation CUDA time, and synchronized update wall time. Model loading, weight merging, export, and decoding text from the returned tokens fall outside the sum.</p>
+<p>The exact prompt match yields <strong>zero input-token savings</strong> by design.</p></main><footer>Built with Qwen · <a href="https://github.com/ksu-gitreaper807/parametric-personalization/tree/main/licenses">Upstream model licenses</a></footer></body></html>

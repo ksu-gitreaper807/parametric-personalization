@@ -1,0 +1,8 @@
+{
+  "model_id": "Qwen/Qwen2.5-Coder-3B-Instruct",
+  "revision": "488639f1ff808d1d3d0ba301aef8c11461451ec5",
+  "license": "qwen-research",
+  "dtype": "float16",
+  "seed": 2026,
+  "max_new_tokens": 192
+}

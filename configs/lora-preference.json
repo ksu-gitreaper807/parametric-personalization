@@ -1,0 +1,12 @@
+{
+  "objective": "sft_plus_pairwise",
+  "rank": 4,
+  "alpha": 8,
+  "target_modules": ["q_proj", "v_proj"],
+  "epochs": 3,
+  "gradient_accumulation": 4,
+  "learning_rate": 0.0003,
+  "max_sequence_tokens": 384,
+  "seed": 2026,
+  "preference_beta": 2.0
+}

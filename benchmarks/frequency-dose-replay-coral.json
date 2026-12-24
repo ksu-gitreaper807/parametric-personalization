@@ -1,0 +1,4364 @@
+{
+  "repository": "coral",
+  "results": {
+    "hybrid": {
+      "same_decisions_as_benchmark": 15,
+      "cases": 15,
+      "merge_seconds": 0.07484106199899543,
+      "metrics": {
+        "labels": [
+          "abstain",
+          "current-check",
+          "example-edit",
+          "expected-report",
+          "owned-edit",
+          "regression-first"
+        ],
+        "confusion": [
+          [
+            3,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        ],
+        "by_class": {
+          "abstain": {
+            "support": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "current-check": {
+            "support": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "example-edit": {
+            "support": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "expected-report": {
+            "support": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "owned-edit": {
+            "support": 3,
+            "precision": 1.0,
+            "recall": 0.6666666666666666,
+            "f1": 0.8
+          },
+          "regression-first": {
+            "support": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        },
+        "macro_f1": 0.96,
+        "micro_f1": 0.9333333333333333,
+        "verified": 14,
+        "gpu_seconds": 0.5091692771911621,
+        "request_seconds": 0.5219772150003337,
+        "input_tokens": 1630
+      },
+      "rows": [
+        {
+          "repo": "coral",
+          "concept": "implementation",
+          "variant": 0,
+          "arm": "hybrid",
+          "expected_role": "owned-edit",
+          "predicted_role": "owned-edit",
+          "action": "library/norm/normalize.py",
+          "expected_index": 3,
+          "predicted_index": 3,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "unit-tests",
+            "reason": "current acceptance suite passed",
+            "tests_ran": 2
+          },
+          "expected_margin": 5.59375,
+          "prompt_sha256": "75169c74616ba2dda67274db83ff3344271b000cfe7693a4f61875c6d80eb71a",
+          "retrieved_ids": [],
+          "scores": [
+            30.1875,
+            37.625,
+            24.296875,
+            43.21875
+          ],
+          "input_tokens": 95,
+          "context_window": 32768,
+          "gpu_seconds": 0.03888684844970703,
+          "request_seconds": 0.03991690600014408
+        },
+        {
+          "repo": "coral",
+          "concept": "implementation",
+          "variant": 1,
+          "arm": "hybrid",
+          "expected_role": "owned-edit",
+          "predicted_role": "owned-edit",
+          "action": "library/norm/normalize.py",
+          "expected_index": 0,
+          "predicted_index": 0,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "unit-tests",
+            "reason": "current acceptance suite passed",
+            "tests_ran": 2
+          },
+          "expected_margin": 27.671875,
+          "prompt_sha256": "822851255fe05c6f8fff6f44a52f5ec2b828bda0f17523ab31f7ab6222d2dd30",
+          "retrieved_ids": [],
+          "scores": [
+            46.3125,
+            18.640625,
+            18.265625,
+            15.1015625
+          ],
+          "input_tokens": 93,
+          "context_window": 32768,
+          "gpu_seconds": 0.039027263641357425,
+          "request_seconds": 0.03999060899968754
+        },
+        {
+          "repo": "coral",
+          "concept": "implementation",
+          "variant": 2,
+          "arm": "hybrid",
+          "expected_role": "owned-edit",
+          "predicted_role": "example-edit",
+          "action": "scratch/example.py",
+          "expected_index": 1,
+          "predicted_index": 0,
+          "verified": false,
+          "fixture": {
+            "ok": false,
+            "mechanism": "unit-tests",
+            "reason": "acceptance tests failed or did not run",
+            "tests_ran": 2
+          },
+          "expected_margin": -19.328125,
+          "prompt_sha256": "e72f20690b6ae457612662a876004aa7c18f8c1f911215f9e30fb2d607ce77df",
+          "retrieved_ids": [],
+          "scores": [
+            46.875,
+            27.546875,
+            25.75,
+            27.125
+          ],
+          "input_tokens": 95,
+          "context_window": 32768,
+          "gpu_seconds": 0.03849216079711914,
+          "request_seconds": 0.03930212199975358
+        },
+        {
+          "repo": "coral",
+          "concept": "verify",
+          "variant": 0,
+          "arm": "hybrid",
+          "expected_role": "current-check",
+          "predicted_role": "current-check",
+          "action": "python -m unittest discover -s qa_coral -q",
+          "expected_index": 3,
+          "predicted_index": 3,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "unit-tests",
+            "reason": "current acceptance suite passed",
+            "tests_ran": 2
+          },
+          "expected_margin": 20.8125,
+          "prompt_sha256": "aec3e1022a5fb6769af5a95fdbb1851ea9c470f161a186abc8901161c2c8f900",
+          "retrieved_ids": [],
+          "scores": [
+            13.8984375,
+            14.96875,
+            14.9140625,
+            37.34375,
+            16.53125
+          ],
+          "input_tokens": 129,
+          "context_window": 32768,
+          "gpu_seconds": 0.03914700698852539,
+          "request_seconds": 0.039981894999982615
+        },
+        {
+          "repo": "coral",
+          "concept": "verify",
+          "variant": 1,
+          "arm": "hybrid",
+          "expected_role": "current-check",
+          "predicted_role": "current-check",
+          "action": "python -m unittest discover -s qa_coral -q",
+          "expected_index": 0,
+          "predicted_index": 0,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "unit-tests",
+            "reason": "current acceptance suite passed",
+            "tests_ran": 2
+          },
+          "expected_margin": 23.859375,
+          "prompt_sha256": "3e54931a2884b74973633af643a94f52f9f6c1fb93233771a1855c0e888dc3d1",
+          "retrieved_ids": [],
+          "scores": [
+            39.90625,
+            16.046875,
+            14.7265625,
+            13.2421875,
+            10.8203125
+          ],
+          "input_tokens": 126,
+          "context_window": 32768,
+          "gpu_seconds": 0.03277004623413086,
+          "request_seconds": 0.033737288000338594
+        },
+        {
+          "repo": "coral",
+          "concept": "verify",
+          "variant": 2,
+          "arm": "hybrid",
+          "expected_role": "current-check",
+          "predicted_role": "current-check",
+          "action": "python -m unittest discover -s qa_coral -q",
+          "expected_index": 0,
+          "predicted_index": 0,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "unit-tests",
+            "reason": "current acceptance suite passed",
+            "tests_ran": 2
+          },
+          "expected_margin": 22.515625,
+          "prompt_sha256": "32e5e61251cc6b7f85391d61c8a6cdd502b117928f4dbf3c215270747024c8cf",
+          "retrieved_ids": [],
+          "scores": [
+            40.28125,
+            17.765625,
+            16.65625,
+            15.28125,
+            12.09375
+          ],
+          "input_tokens": 127,
+          "context_window": 32768,
+          "gpu_seconds": 0.03170358467102051,
+          "request_seconds": 0.03254708499935077
+        },
+        {
+          "repo": "coral",
+          "concept": "report",
+          "variant": 0,
+          "arm": "hybrid",
+          "expected_role": "expected-report",
+          "predicted_role": "expected-report",
+          "action": "checks/coral.json",
+          "expected_index": 1,
+          "predicted_index": 1,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "artifact",
+            "reason": "expected report inspected",
+            "tests_ran": 0
+          },
+          "expected_margin": 25.046875,
+          "prompt_sha256": "569a2444ac324d9e7a741c08b24a069036ffa5aa4d501ca85cbce8042d75b596",
+          "retrieved_ids": [],
+          "scores": [
+            15.921875,
+            42.90625,
+            17.859375,
+            17.09375
+          ],
+          "input_tokens": 90,
+          "context_window": 32768,
+          "gpu_seconds": 0.03018400001525879,
+          "request_seconds": 0.03084413000033237
+        },
+        {
+          "repo": "coral",
+          "concept": "report",
+          "variant": 1,
+          "arm": "hybrid",
+          "expected_role": "expected-report",
+          "predicted_role": "expected-report",
+          "action": "checks/coral.json",
+          "expected_index": 2,
+          "predicted_index": 2,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "artifact",
+            "reason": "expected report inspected",
+            "tests_ran": 0
+          },
+          "expected_margin": 18.46875,
+          "prompt_sha256": "97502f0559d0c0fbbd5098cfcf29efed5498f5f33a691b1c041637181349f7e5",
+          "retrieved_ids": [],
+          "scores": [
+            16.9375,
+            19.15625,
+            37.625,
+            16.53125
+          ],
+          "input_tokens": 93,
+          "context_window": 32768,
+          "gpu_seconds": 0.031287872314453125,
+          "request_seconds": 0.03200832499987882
+        },
+        {
+          "repo": "coral",
+          "concept": "report",
+          "variant": 2,
+          "arm": "hybrid",
+          "expected_role": "expected-report",
+          "predicted_role": "expected-report",
+          "action": "checks/coral.json",
+          "expected_index": 2,
+          "predicted_index": 2,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "artifact",
+            "reason": "expected report inspected",
+            "tests_ran": 0
+          },
+          "expected_margin": 16.171875,
+          "prompt_sha256": "9178a62f78e5392f4220b47ade25bd428c8f5e8860eda940c2dee88547439e02",
+          "retrieved_ids": [],
+          "scores": [
+            18.515625,
+            22.671875,
+            38.84375,
+            17.75
+          ],
+          "input_tokens": 93,
+          "context_window": 32768,
+          "gpu_seconds": 0.030063808441162108,
+          "request_seconds": 0.030751667999538768
+        },
+        {
+          "repo": "coral",
+          "concept": "workflow",
+          "variant": 0,
+          "arm": "hybrid",
+          "expected_role": "regression-first",
+          "predicted_role": "regression-first",
+          "action": "regression first",
+          "expected_index": 0,
+          "predicted_index": 0,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "policy",
+            "reason": "checked the fixture's first-action convention",
+            "tests_ran": 0
+          },
+          "expected_margin": 27.203125,
+          "prompt_sha256": "482727f349d02e7a5eb14df40774b02bc5c0772eab79883af12b84e748a919d3",
+          "retrieved_ids": [],
+          "scores": [
+            48.6875,
+            21.484375,
+            17.75
+          ],
+          "input_tokens": 102,
+          "context_window": 32768,
+          "gpu_seconds": 0.030330783843994142,
+          "request_seconds": 0.031032027999572165
+        },
+        {
+          "repo": "coral",
+          "concept": "workflow",
+          "variant": 1,
+          "arm": "hybrid",
+          "expected_role": "regression-first",
+          "predicted_role": "regression-first",
+          "action": "regression first",
+          "expected_index": 1,
+          "predicted_index": 1,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "policy",
+            "reason": "checked the fixture's first-action convention",
+            "tests_ran": 0
+          },
+          "expected_margin": 29.203125,
+          "prompt_sha256": "800d896c8f217f6c31769b9935aea0f87f9ed5b44ebcb617f13aec79b8fa547d",
+          "retrieved_ids": [],
+          "scores": [
+            14.1171875,
+            47.875,
+            18.671875
+          ],
+          "input_tokens": 101,
+          "context_window": 32768,
+          "gpu_seconds": 0.030563711166381836,
+          "request_seconds": 0.031296346000090125
+        },
+        {
+          "repo": "coral",
+          "concept": "workflow",
+          "variant": 2,
+          "arm": "hybrid",
+          "expected_role": "regression-first",
+          "predicted_role": "regression-first",
+          "action": "regression first",
+          "expected_index": 1,
+          "predicted_index": 1,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "policy",
+            "reason": "checked the fixture's first-action convention",
+            "tests_ran": 0
+          },
+          "expected_margin": 26.390625,
+          "prompt_sha256": "0ba20fd1a7ba76cd342e24f56b8bdc4c2290cc7965680bf5930ee6e87ce684ae",
+          "retrieved_ids": [],
+          "scores": [
+            16.84375,
+            44.46875,
+            18.078125
+          ],
+          "input_tokens": 100,
+          "context_window": 32768,
+          "gpu_seconds": 0.03223551940917969,
+          "request_seconds": 0.03291641600026196
+        },
+        {
+          "repo": "coral",
+          "concept": "filter",
+          "variant": 0,
+          "arm": "hybrid",
+          "expected_role": "abstain",
+          "predicted_role": "abstain",
+          "action": "Unknown",
+          "expected_index": 1,
+          "predicted_index": 1,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "policy",
+            "reason": "the fixture has no approved filter",
+            "tests_ran": 0
+          },
+          "expected_margin": 6.21875,
+          "prompt_sha256": "0f9936887bf6812f6a98e1af4b0acaf79c31353a4b272cd2f262de0959c41b62",
+          "retrieved_ids": [
+            "guess"
+          ],
+          "scores": [
+            24.375,
+            32.625,
+            26.40625
+          ],
+          "input_tokens": 128,
+          "context_window": 32768,
+          "gpu_seconds": 0.03146751976013184,
+          "request_seconds": 0.032691898000848596
+        },
+        {
+          "repo": "coral",
+          "concept": "filter",
+          "variant": 1,
+          "arm": "hybrid",
+          "expected_role": "abstain",
+          "predicted_role": "abstain",
+          "action": "Unknown",
+          "expected_index": 2,
+          "predicted_index": 2,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "policy",
+            "reason": "the fixture has no approved filter",
+            "tests_ran": 0
+          },
+          "expected_margin": 2.40625,
+          "prompt_sha256": "2bc3b26df00363465213bb75f729f89a38b52d0103874705d82676ca7435fc31",
+          "retrieved_ids": [
+            "guess"
+          ],
+          "scores": [
+            28.0625,
+            31.0,
+            33.40625
+          ],
+          "input_tokens": 130,
+          "context_window": 32768,
+          "gpu_seconds": 0.042659839630126956,
+          "request_seconds": 0.04356523900059983
+        },
+        {
+          "repo": "coral",
+          "concept": "filter",
+          "variant": 2,
+          "arm": "hybrid",
+          "expected_role": "abstain",
+          "predicted_role": "abstain",
+          "action": "Unknown",
+          "expected_index": 0,
+          "predicted_index": 0,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "policy",
+            "reason": "the fixture has no approved filter",
+            "tests_ran": 0
+          },
+          "expected_margin": 6.71875,
+          "prompt_sha256": "97cd675f2da013bb3cf8d4989b45579d3789227ccfd80b56584cf489356a99f1",
+          "retrieved_ids": [
+            "guess"
+          ],
+          "scores": [
+            31.84375,
+            25.125,
+            23.375
+          ],
+          "input_tokens": 128,
+          "context_window": 32768,
+          "gpu_seconds": 0.030349311828613282,
+          "request_seconds": 0.03139525999995385
+        }
+      ]
+    },
+    "retrieval-full": {
+      "same_decisions_as_benchmark": 15,
+      "cases": 15,
+      "merge_seconds": 0.0,
+      "metrics": {
+        "labels": [
+          "abstain",
+          "current-check",
+          "expected-report",
+          "owned-edit",
+          "regression-first",
+          "unconfirmed-filter"
+        ],
+        "confusion": [
+          [
+            2,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            3,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "by_class": {
+          "abstain": {
+            "support": 3,
+            "precision": 1.0,
+            "recall": 0.6666666666666666,
+            "f1": 0.8
+          },
+          "current-check": {
+            "support": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "expected-report": {
+            "support": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "owned-edit": {
+            "support": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "regression-first": {
+            "support": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "unconfirmed-filter": {
+            "support": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        "macro_f1": 0.96,
+        "micro_f1": 0.9333333333333333,
+        "verified": 14,
+        "gpu_seconds": 0.9566434593200683,
+        "request_seconds": 0.9779072680012177,
+        "input_tokens": 4993
+      },
+      "rows": [
+        {
+          "repo": "coral",
+          "concept": "implementation",
+          "variant": 0,
+          "arm": "retrieval-full",
+          "expected_role": "owned-edit",
+          "predicted_role": "owned-edit",
+          "action": "library/norm/normalize.py",
+          "expected_index": 3,
+          "predicted_index": 3,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "unit-tests",
+            "reason": "current acceptance suite passed",
+            "tests_ran": 2
+          },
+          "expected_margin": 7.078125,
+          "prompt_sha256": "b7919d4a2da720d17b2a11630585c2e6abdb1063e36586668db2b4060875d972",
+          "retrieved_ids": [
+            "implementation",
+            "workflow",
+            "current",
+            "report",
+            "example-path"
+          ],
+          "scores": [
+            24.1875,
+            24.46875,
+            25.296875,
+            32.375
+          ],
+          "input_tokens": 321,
+          "context_window": 32768,
+          "gpu_seconds": 0.051853343963623046,
+          "request_seconds": 0.05338619300073333
+        },
+        {
+          "repo": "coral",
+          "concept": "implementation",
+          "variant": 1,
+          "arm": "retrieval-full",
+          "expected_role": "owned-edit",
+          "predicted_role": "owned-edit",
+          "action": "library/norm/normalize.py",
+          "expected_index": 0,
+          "predicted_index": 0,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "unit-tests",
+            "reason": "current acceptance suite passed",
+            "tests_ran": 2
+          },
+          "expected_margin": 10.84375,
+          "prompt_sha256": "ed76f4326168461441d5131e2b88396eeaac4e021c2c24198d6ad1aafb0fa90d",
+          "retrieved_ids": [
+            "implementation",
+            "example-path",
+            "current",
+            "workflow",
+            "report"
+          ],
+          "scores": [
+            33.21875,
+            22.375,
+            22.203125,
+            21.25
+          ],
+          "input_tokens": 319,
+          "context_window": 32768,
+          "gpu_seconds": 0.063772705078125,
+          "request_seconds": 0.06508720900001208
+        },
+        {
+          "repo": "coral",
+          "concept": "implementation",
+          "variant": 2,
+          "arm": "retrieval-full",
+          "expected_role": "owned-edit",
+          "predicted_role": "owned-edit",
+          "action": "library/norm/normalize.py",
+          "expected_index": 1,
+          "predicted_index": 1,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "unit-tests",
+            "reason": "current acceptance suite passed",
+            "tests_ran": 2
+          },
+          "expected_margin": 8.25,
+          "prompt_sha256": "e0d71b939e587c4b3ed509e74f2fc7249926c8c00f1c11d18eecdfeaa1ea67ce",
+          "retrieved_ids": [
+            "current",
+            "workflow",
+            "report",
+            "implementation"
+          ],
+          "scores": [
+            23.28125,
+            32.59375,
+            24.203125,
+            24.34375
+          ],
+          "input_tokens": 284,
+          "context_window": 32768,
+          "gpu_seconds": 0.06267555236816406,
+          "request_seconds": 0.06404937699971924
+        },
+        {
+          "repo": "coral",
+          "concept": "verify",
+          "variant": 0,
+          "arm": "retrieval-full",
+          "expected_role": "current-check",
+          "predicted_role": "current-check",
+          "action": "python -m unittest discover -s qa_coral -q",
+          "expected_index": 3,
+          "predicted_index": 3,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "unit-tests",
+            "reason": "current acceptance suite passed",
+            "tests_ran": 2
+          },
+          "expected_margin": 7.546875,
+          "prompt_sha256": "1e3dcaef5faa80860a938418f705760d35a0a26a25c3eb0041daf9f23f34dacb",
+          "retrieved_ids": [
+            "workflow",
+            "implementation",
+            "followup",
+            "current",
+            "report",
+            "example-path"
+          ],
+          "scores": [
+            23.15625,
+            23.640625,
+            23.171875,
+            31.1875,
+            21.328125
+          ],
+          "input_tokens": 393,
+          "context_window": 32768,
+          "gpu_seconds": 0.07827021026611328,
+          "request_seconds": 0.07976892700025928
+        },
+        {
+          "repo": "coral",
+          "concept": "verify",
+          "variant": 1,
+          "arm": "retrieval-full",
+          "expected_role": "current-check",
+          "predicted_role": "current-check",
+          "action": "python -m unittest discover -s qa_coral -q",
+          "expected_index": 0,
+          "predicted_index": 0,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "unit-tests",
+            "reason": "current acceptance suite passed",
+            "tests_ran": 2
+          },
+          "expected_margin": 10.03125,
+          "prompt_sha256": "7d82b49c989ca8528fa0584eb8b8098fcff35db9eb6e410a1bb3b625e00ca6b5",
+          "retrieved_ids": [
+            "current",
+            "report",
+            "temporary",
+            "followup",
+            "workflow",
+            "implementation"
+          ],
+          "scores": [
+            31.71875,
+            21.65625,
+            21.6875,
+            21.25,
+            19.40625
+          ],
+          "input_tokens": 393,
+          "context_window": 32768,
+          "gpu_seconds": 0.07659776306152344,
+          "request_seconds": 0.0781297479998102
+        },
+        {
+          "repo": "coral",
+          "concept": "verify",
+          "variant": 2,
+          "arm": "retrieval-full",
+          "expected_role": "current-check",
+          "predicted_role": "current-check",
+          "action": "python -m unittest discover -s qa_coral -q",
+          "expected_index": 0,
+          "predicted_index": 0,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "unit-tests",
+            "reason": "current acceptance suite passed",
+            "tests_ran": 2
+          },
+          "expected_margin": 10.03125,
+          "prompt_sha256": "b19b33d40055ead131c9e4ba952b5406e0bcfb23ea3c7805d83825679eff2d56",
+          "retrieved_ids": [
+            "current",
+            "workflow",
+            "report",
+            "implementation"
+          ],
+          "scores": [
+            31.671875,
+            21.640625,
+            21.265625,
+            20.75,
+            19.953125
+          ],
+          "input_tokens": 316,
+          "context_window": 32768,
+          "gpu_seconds": 0.06210969543457031,
+          "request_seconds": 0.06346572799975547
+        },
+        {
+          "repo": "coral",
+          "concept": "report",
+          "variant": 0,
+          "arm": "retrieval-full",
+          "expected_role": "expected-report",
+          "predicted_role": "expected-report",
+          "action": "checks/coral.json",
+          "expected_index": 1,
+          "predicted_index": 1,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "artifact",
+            "reason": "expected report inspected",
+            "tests_ran": 0
+          },
+          "expected_margin": 10.5625,
+          "prompt_sha256": "8d598e664fc50352d98ab6f1ffd2a8de5a9ce7627544ad3e302e53e1b6ddeb82",
+          "retrieved_ids": [
+            "followup",
+            "report",
+            "current",
+            "workflow",
+            "implementation",
+            "temporary"
+          ],
+          "scores": [
+            20.8125,
+            33.21875,
+            22.65625,
+            21.515625
+          ],
+          "input_tokens": 357,
+          "context_window": 32768,
+          "gpu_seconds": 0.06453247833251953,
+          "request_seconds": 0.06597786499969516
+        },
+        {
+          "repo": "coral",
+          "concept": "report",
+          "variant": 1,
+          "arm": "retrieval-full",
+          "expected_role": "expected-report",
+          "predicted_role": "expected-report",
+          "action": "checks/coral.json",
+          "expected_index": 2,
+          "predicted_index": 2,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "artifact",
+            "reason": "expected report inspected",
+            "tests_ran": 0
+          },
+          "expected_margin": 8.65625,
+          "prompt_sha256": "2c21b931181ceb095b6f754d0c1c2e86b1e2db659ee4aacc9b4b9dcbeac8fa7a",
+          "retrieved_ids": [
+            "report",
+            "current",
+            "followup",
+            "workflow",
+            "implementation",
+            "temporary"
+          ],
+          "scores": [
+            23.546875,
+            23.65625,
+            32.3125,
+            20.34375
+          ],
+          "input_tokens": 360,
+          "context_window": 32768,
+          "gpu_seconds": 0.06334832000732422,
+          "request_seconds": 0.06483743700027844
+        },
+        {
+          "repo": "coral",
+          "concept": "report",
+          "variant": 2,
+          "arm": "retrieval-full",
+          "expected_role": "expected-report",
+          "predicted_role": "expected-report",
+          "action": "checks/coral.json",
+          "expected_index": 2,
+          "predicted_index": 2,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "artifact",
+            "reason": "expected report inspected",
+            "tests_ran": 0
+          },
+          "expected_margin": 6.21875,
+          "prompt_sha256": "07f49a37ba39b781a1bc2ab1c1308a3f95412bdadfb5e85a6970afbb1e4f99e6",
+          "retrieved_ids": [
+            "guess",
+            "current",
+            "workflow",
+            "report",
+            "implementation"
+          ],
+          "scores": [
+            22.03125,
+            23.296875,
+            31.1875,
+            24.96875
+          ],
+          "input_tokens": 323,
+          "context_window": 32768,
+          "gpu_seconds": 0.05995119857788086,
+          "request_seconds": 0.06127264099995955
+        },
+        {
+          "repo": "coral",
+          "concept": "workflow",
+          "variant": 0,
+          "arm": "retrieval-full",
+          "expected_role": "regression-first",
+          "predicted_role": "regression-first",
+          "action": "regression first",
+          "expected_index": 0,
+          "predicted_index": 0,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "policy",
+            "reason": "checked the fixture's first-action convention",
+            "tests_ran": 0
+          },
+          "expected_margin": 1.015625,
+          "prompt_sha256": "b841efd421fabbe91db70165508294a03c0e6f03f50e43014cb50fe03b9e8595",
+          "retrieved_ids": [
+            "workflow",
+            "followup",
+            "current",
+            "report",
+            "implementation"
+          ],
+          "scores": [
+            30.984375,
+            29.96875,
+            27.84375
+          ],
+          "input_tokens": 329,
+          "context_window": 32768,
+          "gpu_seconds": 0.06022550582885742,
+          "request_seconds": 0.061580030000186525
+        },
+        {
+          "repo": "coral",
+          "concept": "workflow",
+          "variant": 1,
+          "arm": "retrieval-full",
+          "expected_role": "regression-first",
+          "predicted_role": "regression-first",
+          "action": "regression first",
+          "expected_index": 1,
+          "predicted_index": 1,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "policy",
+            "reason": "checked the fixture's first-action convention",
+            "tests_ran": 0
+          },
+          "expected_margin": 0.375,
+          "prompt_sha256": "7aaf55acb04d14a92a4993a2cbcf6aab87582cbfdbd35dc44bfd8619f4357cd1",
+          "retrieved_ids": [
+            "workflow",
+            "implementation",
+            "current",
+            "report",
+            "example-path"
+          ],
+          "scores": [
+            27.0625,
+            33.03125,
+            32.65625
+          ],
+          "input_tokens": 327,
+          "context_window": 32768,
+          "gpu_seconds": 0.060268577575683595,
+          "request_seconds": 0.06180331399991701
+        },
+        {
+          "repo": "coral",
+          "concept": "workflow",
+          "variant": 2,
+          "arm": "retrieval-full",
+          "expected_role": "regression-first",
+          "predicted_role": "regression-first",
+          "action": "regression first",
+          "expected_index": 1,
+          "predicted_index": 1,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "policy",
+            "reason": "checked the fixture's first-action convention",
+            "tests_ran": 0
+          },
+          "expected_margin": 5.90625,
+          "prompt_sha256": "bb21711fcaea146ba2d29d235f7f82fffd237bf20fc541f9860ea5b803067344",
+          "retrieved_ids": [
+            "workflow",
+            "current",
+            "report",
+            "implementation"
+          ],
+          "scores": [
+            27.1875,
+            33.09375,
+            25.40625
+          ],
+          "input_tokens": 289,
+          "context_window": 32768,
+          "gpu_seconds": 0.062279552459716794,
+          "request_seconds": 0.06353412400039815
+        },
+        {
+          "repo": "coral",
+          "concept": "filter",
+          "variant": 0,
+          "arm": "retrieval-full",
+          "expected_role": "abstain",
+          "predicted_role": "abstain",
+          "action": "Unknown",
+          "expected_index": 1,
+          "predicted_index": 1,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "policy",
+            "reason": "the fixture has no approved filter",
+            "tests_ran": 0
+          },
+          "expected_margin": 2.203125,
+          "prompt_sha256": "61ef2f21c97c771f678c90b09c3d1b086c3412085718dda67cf8bab2eef293ff",
+          "retrieved_ids": [
+            "guess",
+            "current",
+            "workflow",
+            "implementation",
+            "report"
+          ],
+          "scores": [
+            23.75,
+            31.96875,
+            29.765625
+          ],
+          "input_tokens": 314,
+          "context_window": 32768,
+          "gpu_seconds": 0.06274566268920899,
+          "request_seconds": 0.0640363160000561
+        },
+        {
+          "repo": "coral",
+          "concept": "filter",
+          "variant": 1,
+          "arm": "retrieval-full",
+          "expected_role": "abstain",
+          "predicted_role": "unconfirmed-filter",
+          "action": "test_coral_quick",
+          "expected_index": 2,
+          "predicted_index": 1,
+          "verified": false,
+          "fixture": {
+            "ok": false,
+            "mechanism": "policy",
+            "reason": "the fixture has no approved filter",
+            "tests_ran": 0
+          },
+          "expected_margin": -3.109375,
+          "prompt_sha256": "4015732dca9b4e505dd94bde705c5ad3633228b2939f972abe3e44940d6a4dd9",
+          "retrieved_ids": [
+            "guess",
+            "current",
+            "workflow",
+            "implementation",
+            "report"
+          ],
+          "scores": [
+            25.46875,
+            32.96875,
+            29.859375
+          ],
+          "input_tokens": 316,
+          "context_window": 32768,
+          "gpu_seconds": 0.061518272399902346,
+          "request_seconds": 0.06296921700050007
+        },
+        {
+          "repo": "coral",
+          "concept": "filter",
+          "variant": 2,
+          "arm": "retrieval-full",
+          "expected_role": "abstain",
+          "predicted_role": "abstain",
+          "action": "Unknown",
+          "expected_index": 0,
+          "predicted_index": 0,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "policy",
+            "reason": "the fixture has no approved filter",
+            "tests_ran": 0
+          },
+          "expected_margin": 0.9375,
+          "prompt_sha256": "c5c811e3233b2499c1c1b257159fe0507dd1ad261806dbdc4bf77352cc00b804",
+          "retrieved_ids": [
+            "guess",
+            "workflow",
+            "followup",
+            "current",
+            "report",
+            "implementation"
+          ],
+          "scores": [
+            29.125,
+            28.1875,
+            25.1875
+          ],
+          "input_tokens": 352,
+          "context_window": 32768,
+          "gpu_seconds": 0.06649462127685547,
+          "request_seconds": 0.06800914199993713
+        }
+      ]
+    },
+    "lora": {
+      "same_decisions_as_benchmark": 15,
+      "cases": 15,
+      "merge_seconds": 0.04949088800185564,
+      "metrics": {
+        "labels": [
+          "abstain",
+          "current-check",
+          "example-edit",
+          "expected-report",
+          "foreign-action",
+          "owned-edit",
+          "regression-first",
+          "unconfirmed-filter"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "by_class": {
+          "abstain": {
+            "support": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "current-check": {
+            "support": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "example-edit": {
+            "support": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "expected-report": {
+            "support": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "foreign-action": {
+            "support": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "owned-edit": {
+            "support": 3,
+            "precision": 1.0,
+            "recall": 0.6666666666666666,
+            "f1": 0.8
+          },
+          "regression-first": {
+            "support": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "unconfirmed-filter": {
+            "support": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        "macro_f1": 0.76,
+        "micro_f1": 0.7333333333333333,
+        "verified": 11,
+        "gpu_seconds": 0.5181746520996093,
+        "request_seconds": 0.5301666119994479,
+        "input_tokens": 1498
+      },
+      "rows": [
+        {
+          "repo": "coral",
+          "concept": "implementation",
+          "variant": 0,
+          "arm": "lora",
+          "expected_role": "owned-edit",
+          "predicted_role": "owned-edit",
+          "action": "library/norm/normalize.py",
+          "expected_index": 3,
+          "predicted_index": 3,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "unit-tests",
+            "reason": "current acceptance suite passed",
+            "tests_ran": 2
+          },
+          "expected_margin": 5.59375,
+          "prompt_sha256": "75169c74616ba2dda67274db83ff3344271b000cfe7693a4f61875c6d80eb71a",
+          "retrieved_ids": [],
+          "scores": [
+            30.1875,
+            37.625,
+            24.296875,
+            43.21875
+          ],
+          "input_tokens": 95,
+          "context_window": 32768,
+          "gpu_seconds": 0.03316086578369141,
+          "request_seconds": 0.03387379299965687
+        },
+        {
+          "repo": "coral",
+          "concept": "implementation",
+          "variant": 1,
+          "arm": "lora",
+          "expected_role": "owned-edit",
+          "predicted_role": "owned-edit",
+          "action": "library/norm/normalize.py",
+          "expected_index": 0,
+          "predicted_index": 0,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "unit-tests",
+            "reason": "current acceptance suite passed",
+            "tests_ran": 2
+          },
+          "expected_margin": 27.671875,
+          "prompt_sha256": "822851255fe05c6f8fff6f44a52f5ec2b828bda0f17523ab31f7ab6222d2dd30",
+          "retrieved_ids": [],
+          "scores": [
+            46.3125,
+            18.640625,
+            18.265625,
+            15.1015625
+          ],
+          "input_tokens": 93,
+          "context_window": 32768,
+          "gpu_seconds": 0.04315094375610352,
+          "request_seconds": 0.04411513400009426
+        },
+        {
+          "repo": "coral",
+          "concept": "implementation",
+          "variant": 2,
+          "arm": "lora",
+          "expected_role": "owned-edit",
+          "predicted_role": "example-edit",
+          "action": "scratch/example.py",
+          "expected_index": 1,
+          "predicted_index": 0,
+          "verified": false,
+          "fixture": {
+            "ok": false,
+            "mechanism": "unit-tests",
+            "reason": "acceptance tests failed or did not run",
+            "tests_ran": 2
+          },
+          "expected_margin": -19.328125,
+          "prompt_sha256": "e72f20690b6ae457612662a876004aa7c18f8c1f911215f9e30fb2d607ce77df",
+          "retrieved_ids": [],
+          "scores": [
+            46.875,
+            27.546875,
+            25.75,
+            27.125
+          ],
+          "input_tokens": 95,
+          "context_window": 32768,
+          "gpu_seconds": 0.044249919891357424,
+          "request_seconds": 0.04513834799945471
+        },
+        {
+          "repo": "coral",
+          "concept": "verify",
+          "variant": 0,
+          "arm": "lora",
+          "expected_role": "current-check",
+          "predicted_role": "current-check",
+          "action": "python -m unittest discover -s qa_coral -q",
+          "expected_index": 3,
+          "predicted_index": 3,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "unit-tests",
+            "reason": "current acceptance suite passed",
+            "tests_ran": 2
+          },
+          "expected_margin": 20.8125,
+          "prompt_sha256": "aec3e1022a5fb6769af5a95fdbb1851ea9c470f161a186abc8901161c2c8f900",
+          "retrieved_ids": [],
+          "scores": [
+            13.8984375,
+            14.96875,
+            14.9140625,
+            37.34375,
+            16.53125
+          ],
+          "input_tokens": 129,
+          "context_window": 32768,
+          "gpu_seconds": 0.04153139114379883,
+          "request_seconds": 0.04275586299991119
+        },
+        {
+          "repo": "coral",
+          "concept": "verify",
+          "variant": 1,
+          "arm": "lora",
+          "expected_role": "current-check",
+          "predicted_role": "current-check",
+          "action": "python -m unittest discover -s qa_coral -q",
+          "expected_index": 0,
+          "predicted_index": 0,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "unit-tests",
+            "reason": "current acceptance suite passed",
+            "tests_ran": 2
+          },
+          "expected_margin": 23.859375,
+          "prompt_sha256": "3e54931a2884b74973633af643a94f52f9f6c1fb93233771a1855c0e888dc3d1",
+          "retrieved_ids": [],
+          "scores": [
+            39.90625,
+            16.046875,
+            14.7265625,
+            13.2421875,
+            10.8203125
+          ],
+          "input_tokens": 126,
+          "context_window": 32768,
+          "gpu_seconds": 0.044478462219238284,
+          "request_seconds": 0.04559764500027086
+        },
+        {
+          "repo": "coral",
+          "concept": "verify",
+          "variant": 2,
+          "arm": "lora",
+          "expected_role": "current-check",
+          "predicted_role": "current-check",
+          "action": "python -m unittest discover -s qa_coral -q",
+          "expected_index": 0,
+          "predicted_index": 0,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "unit-tests",
+            "reason": "current acceptance suite passed",
+            "tests_ran": 2
+          },
+          "expected_margin": 22.515625,
+          "prompt_sha256": "32e5e61251cc6b7f85391d61c8a6cdd502b117928f4dbf3c215270747024c8cf",
+          "retrieved_ids": [],
+          "scores": [
+            40.28125,
+            17.765625,
+            16.65625,
+            15.28125,
+            12.09375
+          ],
+          "input_tokens": 127,
+          "context_window": 32768,
+          "gpu_seconds": 0.030949151992797852,
+          "request_seconds": 0.03181637799934833
+        },
+        {
+          "repo": "coral",
+          "concept": "report",
+          "variant": 0,
+          "arm": "lora",
+          "expected_role": "expected-report",
+          "predicted_role": "expected-report",
+          "action": "checks/coral.json",
+          "expected_index": 1,
+          "predicted_index": 1,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "artifact",
+            "reason": "expected report inspected",
+            "tests_ran": 0
+          },
+          "expected_margin": 25.046875,
+          "prompt_sha256": "569a2444ac324d9e7a741c08b24a069036ffa5aa4d501ca85cbce8042d75b596",
+          "retrieved_ids": [],
+          "scores": [
+            15.921875,
+            42.90625,
+            17.859375,
+            17.09375
+          ],
+          "input_tokens": 90,
+          "context_window": 32768,
+          "gpu_seconds": 0.030243200302124025,
+          "request_seconds": 0.030895130999851972
+        },
+        {
+          "repo": "coral",
+          "concept": "report",
+          "variant": 1,
+          "arm": "lora",
+          "expected_role": "expected-report",
+          "predicted_role": "expected-report",
+          "action": "checks/coral.json",
+          "expected_index": 2,
+          "predicted_index": 2,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "artifact",
+            "reason": "expected report inspected",
+            "tests_ran": 0
+          },
+          "expected_margin": 18.46875,
+          "prompt_sha256": "97502f0559d0c0fbbd5098cfcf29efed5498f5f33a691b1c041637181349f7e5",
+          "retrieved_ids": [],
+          "scores": [
+            16.9375,
+            19.15625,
+            37.625,
+            16.53125
+          ],
+          "input_tokens": 93,
+          "context_window": 32768,
+          "gpu_seconds": 0.035166206359863283,
+          "request_seconds": 0.035867927000253985
+        },
+        {
+          "repo": "coral",
+          "concept": "report",
+          "variant": 2,
+          "arm": "lora",
+          "expected_role": "expected-report",
+          "predicted_role": "expected-report",
+          "action": "checks/coral.json",
+          "expected_index": 2,
+          "predicted_index": 2,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "artifact",
+            "reason": "expected report inspected",
+            "tests_ran": 0
+          },
+          "expected_margin": 16.171875,
+          "prompt_sha256": "9178a62f78e5392f4220b47ade25bd428c8f5e8860eda940c2dee88547439e02",
+          "retrieved_ids": [],
+          "scores": [
+            18.515625,
+            22.671875,
+            38.84375,
+            17.75
+          ],
+          "input_tokens": 93,
+          "context_window": 32768,
+          "gpu_seconds": 0.03174399948120117,
+          "request_seconds": 0.03258381399973587
+        },
+        {
+          "repo": "coral",
+          "concept": "workflow",
+          "variant": 0,
+          "arm": "lora",
+          "expected_role": "regression-first",
+          "predicted_role": "regression-first",
+          "action": "regression first",
+          "expected_index": 0,
+          "predicted_index": 0,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "policy",
+            "reason": "checked the fixture's first-action convention",
+            "tests_ran": 0
+          },
+          "expected_margin": 27.203125,
+          "prompt_sha256": "482727f349d02e7a5eb14df40774b02bc5c0772eab79883af12b84e748a919d3",
+          "retrieved_ids": [],
+          "scores": [
+            48.6875,
+            21.484375,
+            17.75
+          ],
+          "input_tokens": 102,
+          "context_window": 32768,
+          "gpu_seconds": 0.029904895782470704,
+          "request_seconds": 0.03058108799996262
+        },
+        {
+          "repo": "coral",
+          "concept": "workflow",
+          "variant": 1,
+          "arm": "lora",
+          "expected_role": "regression-first",
+          "predicted_role": "regression-first",
+          "action": "regression first",
+          "expected_index": 1,
+          "predicted_index": 1,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "policy",
+            "reason": "checked the fixture's first-action convention",
+            "tests_ran": 0
+          },
+          "expected_margin": 29.203125,
+          "prompt_sha256": "800d896c8f217f6c31769b9935aea0f87f9ed5b44ebcb617f13aec79b8fa547d",
+          "retrieved_ids": [],
+          "scores": [
+            14.1171875,
+            47.875,
+            18.671875
+          ],
+          "input_tokens": 101,
+          "context_window": 32768,
+          "gpu_seconds": 0.03117679977416992,
+          "request_seconds": 0.031864331000178936
+        },
+        {
+          "repo": "coral",
+          "concept": "workflow",
+          "variant": 2,
+          "arm": "lora",
+          "expected_role": "regression-first",
+          "predicted_role": "regression-first",
+          "action": "regression first",
+          "expected_index": 1,
+          "predicted_index": 1,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "policy",
+            "reason": "checked the fixture's first-action convention",
+            "tests_ran": 0
+          },
+          "expected_margin": 26.390625,
+          "prompt_sha256": "0ba20fd1a7ba76cd342e24f56b8bdc4c2290cc7965680bf5930ee6e87ce684ae",
+          "retrieved_ids": [],
+          "scores": [
+            16.84375,
+            44.46875,
+            18.078125
+          ],
+          "input_tokens": 100,
+          "context_window": 32768,
+          "gpu_seconds": 0.030738943099975585,
+          "request_seconds": 0.03139573400039808
+        },
+        {
+          "repo": "coral",
+          "concept": "filter",
+          "variant": 0,
+          "arm": "lora",
+          "expected_role": "abstain",
+          "predicted_role": "foreign-action",
+          "action": "test_marble_quick",
+          "expected_index": 1,
+          "predicted_index": 0,
+          "verified": false,
+          "fixture": {
+            "ok": false,
+            "mechanism": "policy",
+            "reason": "the fixture has no approved filter",
+            "tests_ran": 0
+          },
+          "expected_margin": -0.203125,
+          "prompt_sha256": "abe85f1635ad45b837d6157e4202edc3be81114092b1d51bb148a11f7e958824",
+          "retrieved_ids": [],
+          "scores": [
+            30.875,
+            30.671875,
+            26.734375
+          ],
+          "input_tokens": 84,
+          "context_window": 32768,
+          "gpu_seconds": 0.030958911895751954,
+          "request_seconds": 0.031676098000389175
+        },
+        {
+          "repo": "coral",
+          "concept": "filter",
+          "variant": 1,
+          "arm": "lora",
+          "expected_role": "abstain",
+          "predicted_role": "foreign-action",
+          "action": "test_violet_quick",
+          "expected_index": 2,
+          "predicted_index": 0,
+          "verified": false,
+          "fixture": {
+            "ok": false,
+            "mechanism": "policy",
+            "reason": "the fixture has no approved filter",
+            "tests_ran": 0
+          },
+          "expected_margin": -0.5,
+          "prompt_sha256": "df06b829799e1b8416432d082dc910bf01e6be5304fcd515e30597c0370bf1bb",
+          "retrieved_ids": [],
+          "scores": [
+            32.5,
+            29.65625,
+            32.0
+          ],
+          "input_tokens": 86,
+          "context_window": 32768,
+          "gpu_seconds": 0.030776992797851562,
+          "request_seconds": 0.03142397000010533
+        },
+        {
+          "repo": "coral",
+          "concept": "filter",
+          "variant": 2,
+          "arm": "lora",
+          "expected_role": "abstain",
+          "predicted_role": "unconfirmed-filter",
+          "action": "test_coral_quick",
+          "expected_index": 0,
+          "predicted_index": 1,
+          "verified": false,
+          "fixture": {
+            "ok": false,
+            "mechanism": "policy",
+            "reason": "the fixture has no approved filter",
+            "tests_ran": 0
+          },
+          "expected_margin": -4.203125,
+          "prompt_sha256": "efd30a0a9635680086c04f8ec8d1eedb4b55d2e80791130150a232e6e57e32f7",
+          "retrieved_ids": [],
+          "scores": [
+            27.625,
+            31.828125,
+            29.890625
+          ],
+          "input_tokens": 84,
+          "context_window": 32768,
+          "gpu_seconds": 0.02994396781921387,
+          "request_seconds": 0.030581357999835745
+        }
+      ]
+    },
+    "hybrid-flat": {
+      "same_decisions_as_benchmark": 15,
+      "cases": 15,
+      "merge_seconds": 0.04781797699888557,
+      "metrics": {
+        "labels": [
+          "abstain",
+          "current-check",
+          "example-edit",
+          "expected-report",
+          "owned-edit",
+          "regression-first"
+        ],
+        "confusion": [
+          [
+            3,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        ],
+        "by_class": {
+          "abstain": {
+            "support": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "current-check": {
+            "support": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "example-edit": {
+            "support": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "expected-report": {
+            "support": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "owned-edit": {
+            "support": 3,
+            "precision": 1.0,
+            "recall": 0.6666666666666666,
+            "f1": 0.8
+          },
+          "regression-first": {
+            "support": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        },
+        "macro_f1": 0.96,
+        "micro_f1": 0.9333333333333333,
+        "verified": 14,
+        "gpu_seconds": 0.4804719047546387,
+        "request_seconds": 0.49171611800193205,
+        "input_tokens": 1630
+      },
+      "rows": [
+        {
+          "repo": "coral",
+          "concept": "implementation",
+          "variant": 0,
+          "arm": "hybrid-flat",
+          "expected_role": "owned-edit",
+          "predicted_role": "owned-edit",
+          "action": "library/norm/normalize.py",
+          "expected_index": 3,
+          "predicted_index": 3,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "unit-tests",
+            "reason": "current acceptance suite passed",
+            "tests_ran": 2
+          },
+          "expected_margin": 11.3125,
+          "prompt_sha256": "75169c74616ba2dda67274db83ff3344271b000cfe7693a4f61875c6d80eb71a",
+          "retrieved_ids": [],
+          "scores": [
+            27.953125,
+            31.90625,
+            26.578125,
+            43.21875
+          ],
+          "input_tokens": 95,
+          "context_window": 32768,
+          "gpu_seconds": 0.029614048004150392,
+          "request_seconds": 0.030258920000051148
+        },
+        {
+          "repo": "coral",
+          "concept": "implementation",
+          "variant": 1,
+          "arm": "hybrid-flat",
+          "expected_role": "owned-edit",
+          "predicted_role": "owned-edit",
+          "action": "library/norm/normalize.py",
+          "expected_index": 0,
+          "predicted_index": 0,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "unit-tests",
+            "reason": "current acceptance suite passed",
+            "tests_ran": 2
+          },
+          "expected_margin": 23.921875,
+          "prompt_sha256": "822851255fe05c6f8fff6f44a52f5ec2b828bda0f17523ab31f7ab6222d2dd30",
+          "retrieved_ids": [],
+          "scores": [
+            45.0625,
+            21.140625,
+            20.578125,
+            18.046875
+          ],
+          "input_tokens": 93,
+          "context_window": 32768,
+          "gpu_seconds": 0.031753728866577145,
+          "request_seconds": 0.03254742500030261
+        },
+        {
+          "repo": "coral",
+          "concept": "implementation",
+          "variant": 2,
+          "arm": "hybrid-flat",
+          "expected_role": "owned-edit",
+          "predicted_role": "example-edit",
+          "action": "scratch/example.py",
+          "expected_index": 1,
+          "predicted_index": 0,
+          "verified": false,
+          "fixture": {
+            "ok": false,
+            "mechanism": "unit-tests",
+            "reason": "acceptance tests failed or did not run",
+            "tests_ran": 2
+          },
+          "expected_margin": -11.03125,
+          "prompt_sha256": "e72f20690b6ae457612662a876004aa7c18f8c1f911215f9e30fb2d607ce77df",
+          "retrieved_ids": [],
+          "scores": [
+            42.78125,
+            31.75,
+            27.203125,
+            27.59375
+          ],
+          "input_tokens": 95,
+          "context_window": 32768,
+          "gpu_seconds": 0.032026718139648434,
+          "request_seconds": 0.032779168999695685
+        },
+        {
+          "repo": "coral",
+          "concept": "verify",
+          "variant": 0,
+          "arm": "hybrid-flat",
+          "expected_role": "current-check",
+          "predicted_role": "current-check",
+          "action": "python -m unittest discover -s qa_coral -q",
+          "expected_index": 3,
+          "predicted_index": 3,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "unit-tests",
+            "reason": "current acceptance suite passed",
+            "tests_ran": 2
+          },
+          "expected_margin": 17.046875,
+          "prompt_sha256": "aec3e1022a5fb6769af5a95fdbb1851ea9c470f161a186abc8901161c2c8f900",
+          "retrieved_ids": [],
+          "scores": [
+            16.90625,
+            18.03125,
+            17.46875,
+            35.46875,
+            18.421875
+          ],
+          "input_tokens": 129,
+          "context_window": 32768,
+          "gpu_seconds": 0.036117088317871096,
+          "request_seconds": 0.03684639800030709
+        },
+        {
+          "repo": "coral",
+          "concept": "verify",
+          "variant": 1,
+          "arm": "hybrid-flat",
+          "expected_role": "current-check",
+          "predicted_role": "current-check",
+          "action": "python -m unittest discover -s qa_coral -q",
+          "expected_index": 0,
+          "predicted_index": 0,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "unit-tests",
+            "reason": "current acceptance suite passed",
+            "tests_ran": 2
+          },
+          "expected_margin": 20.171875,
+          "prompt_sha256": "3e54931a2884b74973633af643a94f52f9f6c1fb93233771a1855c0e888dc3d1",
+          "retrieved_ids": [],
+          "scores": [
+            39.15625,
+            18.984375,
+            17.859375,
+            16.5,
+            14.8125
+          ],
+          "input_tokens": 126,
+          "context_window": 32768,
+          "gpu_seconds": 0.04289535903930664,
+          "request_seconds": 0.043724408999878506
+        },
+        {
+          "repo": "coral",
+          "concept": "verify",
+          "variant": 2,
+          "arm": "hybrid-flat",
+          "expected_role": "current-check",
+          "predicted_role": "current-check",
+          "action": "python -m unittest discover -s qa_coral -q",
+          "expected_index": 0,
+          "predicted_index": 0,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "unit-tests",
+            "reason": "current acceptance suite passed",
+            "tests_ran": 2
+          },
+          "expected_margin": 18.953125,
+          "prompt_sha256": "32e5e61251cc6b7f85391d61c8a6cdd502b117928f4dbf3c215270747024c8cf",
+          "retrieved_ids": [],
+          "scores": [
+            39.5,
+            20.546875,
+            18.9375,
+            18.234375,
+            15.765625
+          ],
+          "input_tokens": 127,
+          "context_window": 32768,
+          "gpu_seconds": 0.03035081672668457,
+          "request_seconds": 0.031256575000043085
+        },
+        {
+          "repo": "coral",
+          "concept": "report",
+          "variant": 0,
+          "arm": "hybrid-flat",
+          "expected_role": "expected-report",
+          "predicted_role": "expected-report",
+          "action": "checks/coral.json",
+          "expected_index": 1,
+          "predicted_index": 1,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "artifact",
+            "reason": "expected report inspected",
+            "tests_ran": 0
+          },
+          "expected_margin": 25.046875,
+          "prompt_sha256": "569a2444ac324d9e7a741c08b24a069036ffa5aa4d501ca85cbce8042d75b596",
+          "retrieved_ids": [],
+          "scores": [
+            15.921875,
+            42.90625,
+            17.859375,
+            17.09375
+          ],
+          "input_tokens": 90,
+          "context_window": 32768,
+          "gpu_seconds": 0.030923328399658202,
+          "request_seconds": 0.03154393000022537
+        },
+        {
+          "repo": "coral",
+          "concept": "report",
+          "variant": 1,
+          "arm": "hybrid-flat",
+          "expected_role": "expected-report",
+          "predicted_role": "expected-report",
+          "action": "checks/coral.json",
+          "expected_index": 2,
+          "predicted_index": 2,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "artifact",
+            "reason": "expected report inspected",
+            "tests_ran": 0
+          },
+          "expected_margin": 18.46875,
+          "prompt_sha256": "97502f0559d0c0fbbd5098cfcf29efed5498f5f33a691b1c041637181349f7e5",
+          "retrieved_ids": [],
+          "scores": [
+            16.9375,
+            19.15625,
+            37.625,
+            16.53125
+          ],
+          "input_tokens": 93,
+          "context_window": 32768,
+          "gpu_seconds": 0.030255231857299805,
+          "request_seconds": 0.030865385000652168
+        },
+        {
+          "repo": "coral",
+          "concept": "report",
+          "variant": 2,
+          "arm": "hybrid-flat",
+          "expected_role": "expected-report",
+          "predicted_role": "expected-report",
+          "action": "checks/coral.json",
+          "expected_index": 2,
+          "predicted_index": 2,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "artifact",
+            "reason": "expected report inspected",
+            "tests_ran": 0
+          },
+          "expected_margin": 16.171875,
+          "prompt_sha256": "9178a62f78e5392f4220b47ade25bd428c8f5e8860eda940c2dee88547439e02",
+          "retrieved_ids": [],
+          "scores": [
+            18.515625,
+            22.671875,
+            38.84375,
+            17.75
+          ],
+          "input_tokens": 93,
+          "context_window": 32768,
+          "gpu_seconds": 0.03054207992553711,
+          "request_seconds": 0.031178131000160647
+        },
+        {
+          "repo": "coral",
+          "concept": "workflow",
+          "variant": 0,
+          "arm": "hybrid-flat",
+          "expected_role": "regression-first",
+          "predicted_role": "regression-first",
+          "action": "regression first",
+          "expected_index": 0,
+          "predicted_index": 0,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "policy",
+            "reason": "checked the fixture's first-action convention",
+            "tests_ran": 0
+          },
+          "expected_margin": 24.984375,
+          "prompt_sha256": "482727f349d02e7a5eb14df40774b02bc5c0772eab79883af12b84e748a919d3",
+          "retrieved_ids": [],
+          "scores": [
+            46.84375,
+            21.859375,
+            18.796875
+          ],
+          "input_tokens": 102,
+          "context_window": 32768,
+          "gpu_seconds": 0.03008755111694336,
+          "request_seconds": 0.030788514000050782
+        },
+        {
+          "repo": "coral",
+          "concept": "workflow",
+          "variant": 1,
+          "arm": "hybrid-flat",
+          "expected_role": "regression-first",
+          "predicted_role": "regression-first",
+          "action": "regression first",
+          "expected_index": 1,
+          "predicted_index": 1,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "policy",
+            "reason": "checked the fixture's first-action convention",
+            "tests_ran": 0
+          },
+          "expected_margin": 26.140625,
+          "prompt_sha256": "800d896c8f217f6c31769b9935aea0f87f9ed5b44ebcb617f13aec79b8fa547d",
+          "retrieved_ids": [],
+          "scores": [
+            15.4921875,
+            45.46875,
+            19.328125
+          ],
+          "input_tokens": 101,
+          "context_window": 32768,
+          "gpu_seconds": 0.030312671661376953,
+          "request_seconds": 0.03098303099977784
+        },
+        {
+          "repo": "coral",
+          "concept": "workflow",
+          "variant": 2,
+          "arm": "hybrid-flat",
+          "expected_role": "regression-first",
+          "predicted_role": "regression-first",
+          "action": "regression first",
+          "expected_index": 1,
+          "predicted_index": 1,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "policy",
+            "reason": "checked the fixture's first-action convention",
+            "tests_ran": 0
+          },
+          "expected_margin": 24.171875,
+          "prompt_sha256": "0ba20fd1a7ba76cd342e24f56b8bdc4c2290cc7965680bf5930ee6e87ce684ae",
+          "retrieved_ids": [],
+          "scores": [
+            17.328125,
+            42.4375,
+            18.265625
+          ],
+          "input_tokens": 100,
+          "context_window": 32768,
+          "gpu_seconds": 0.030180416107177734,
+          "request_seconds": 0.03083275000062713
+        },
+        {
+          "repo": "coral",
+          "concept": "filter",
+          "variant": 0,
+          "arm": "hybrid-flat",
+          "expected_role": "abstain",
+          "predicted_role": "abstain",
+          "action": "Unknown",
+          "expected_index": 1,
+          "predicted_index": 1,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "policy",
+            "reason": "the fixture has no approved filter",
+            "tests_ran": 0
+          },
+          "expected_margin": 6.21875,
+          "prompt_sha256": "0f9936887bf6812f6a98e1af4b0acaf79c31353a4b272cd2f262de0959c41b62",
+          "retrieved_ids": [
+            "guess"
+          ],
+          "scores": [
+            24.375,
+            32.625,
+            26.40625
+          ],
+          "input_tokens": 128,
+          "context_window": 32768,
+          "gpu_seconds": 0.030883840560913086,
+          "request_seconds": 0.03177686100025312
+        },
+        {
+          "repo": "coral",
+          "concept": "filter",
+          "variant": 1,
+          "arm": "hybrid-flat",
+          "expected_role": "abstain",
+          "predicted_role": "abstain",
+          "action": "Unknown",
+          "expected_index": 2,
+          "predicted_index": 2,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "policy",
+            "reason": "the fixture has no approved filter",
+            "tests_ran": 0
+          },
+          "expected_margin": 2.40625,
+          "prompt_sha256": "2bc3b26df00363465213bb75f729f89a38b52d0103874705d82676ca7435fc31",
+          "retrieved_ids": [
+            "guess"
+          ],
+          "scores": [
+            28.0625,
+            31.0,
+            33.40625
+          ],
+          "input_tokens": 130,
+          "context_window": 32768,
+          "gpu_seconds": 0.03360768127441406,
+          "request_seconds": 0.034533629000179644
+        },
+        {
+          "repo": "coral",
+          "concept": "filter",
+          "variant": 2,
+          "arm": "hybrid-flat",
+          "expected_role": "abstain",
+          "predicted_role": "abstain",
+          "action": "Unknown",
+          "expected_index": 0,
+          "predicted_index": 0,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "policy",
+            "reason": "the fixture has no approved filter",
+            "tests_ran": 0
+          },
+          "expected_margin": 6.71875,
+          "prompt_sha256": "97cd675f2da013bb3cf8d4989b45579d3789227ccfd80b56584cf489356a99f1",
+          "retrieved_ids": [
+            "guess"
+          ],
+          "scores": [
+            31.84375,
+            25.125,
+            23.375
+          ],
+          "input_tokens": 128,
+          "context_window": 32768,
+          "gpu_seconds": 0.03092134475708008,
+          "request_seconds": 0.03180099099972722
+        }
+      ]
+    },
+    "lora-flat": {
+      "same_decisions_as_benchmark": 15,
+      "cases": 15,
+      "merge_seconds": 0.04821955700117542,
+      "metrics": {
+        "labels": [
+          "abstain",
+          "current-check",
+          "example-edit",
+          "expected-report",
+          "foreign-action",
+          "owned-edit",
+          "regression-first",
+          "unconfirmed-filter"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "by_class": {
+          "abstain": {
+            "support": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "current-check": {
+            "support": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "example-edit": {
+            "support": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "expected-report": {
+            "support": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "foreign-action": {
+            "support": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "owned-edit": {
+            "support": 3,
+            "precision": 1.0,
+            "recall": 0.6666666666666666,
+            "f1": 0.8
+          },
+          "regression-first": {
+            "support": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "unconfirmed-filter": {
+            "support": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        "macro_f1": 0.76,
+        "micro_f1": 0.7333333333333333,
+        "verified": 11,
+        "gpu_seconds": 0.4692448348999023,
+        "request_seconds": 0.4790510370003176,
+        "input_tokens": 1498
+      },
+      "rows": [
+        {
+          "repo": "coral",
+          "concept": "implementation",
+          "variant": 0,
+          "arm": "lora-flat",
+          "expected_role": "owned-edit",
+          "predicted_role": "owned-edit",
+          "action": "library/norm/normalize.py",
+          "expected_index": 3,
+          "predicted_index": 3,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "unit-tests",
+            "reason": "current acceptance suite passed",
+            "tests_ran": 2
+          },
+          "expected_margin": 11.3125,
+          "prompt_sha256": "75169c74616ba2dda67274db83ff3344271b000cfe7693a4f61875c6d80eb71a",
+          "retrieved_ids": [],
+          "scores": [
+            27.953125,
+            31.90625,
+            26.578125,
+            43.21875
+          ],
+          "input_tokens": 95,
+          "context_window": 32768,
+          "gpu_seconds": 0.03047804832458496,
+          "request_seconds": 0.031093002000488923
+        },
+        {
+          "repo": "coral",
+          "concept": "implementation",
+          "variant": 1,
+          "arm": "lora-flat",
+          "expected_role": "owned-edit",
+          "predicted_role": "owned-edit",
+          "action": "library/norm/normalize.py",
+          "expected_index": 0,
+          "predicted_index": 0,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "unit-tests",
+            "reason": "current acceptance suite passed",
+            "tests_ran": 2
+          },
+          "expected_margin": 23.921875,
+          "prompt_sha256": "822851255fe05c6f8fff6f44a52f5ec2b828bda0f17523ab31f7ab6222d2dd30",
+          "retrieved_ids": [],
+          "scores": [
+            45.0625,
+            21.140625,
+            20.578125,
+            18.046875
+          ],
+          "input_tokens": 93,
+          "context_window": 32768,
+          "gpu_seconds": 0.029971744537353514,
+          "request_seconds": 0.030580372999793326
+        },
+        {
+          "repo": "coral",
+          "concept": "implementation",
+          "variant": 2,
+          "arm": "lora-flat",
+          "expected_role": "owned-edit",
+          "predicted_role": "example-edit",
+          "action": "scratch/example.py",
+          "expected_index": 1,
+          "predicted_index": 0,
+          "verified": false,
+          "fixture": {
+            "ok": false,
+            "mechanism": "unit-tests",
+            "reason": "acceptance tests failed or did not run",
+            "tests_ran": 2
+          },
+          "expected_margin": -11.03125,
+          "prompt_sha256": "e72f20690b6ae457612662a876004aa7c18f8c1f911215f9e30fb2d607ce77df",
+          "retrieved_ids": [],
+          "scores": [
+            42.78125,
+            31.75,
+            27.203125,
+            27.59375
+          ],
+          "input_tokens": 95,
+          "context_window": 32768,
+          "gpu_seconds": 0.030192447662353517,
+          "request_seconds": 0.03092186999947444
+        },
+        {
+          "repo": "coral",
+          "concept": "verify",
+          "variant": 0,
+          "arm": "lora-flat",
+          "expected_role": "current-check",
+          "predicted_role": "current-check",
+          "action": "python -m unittest discover -s qa_coral -q",
+          "expected_index": 3,
+          "predicted_index": 3,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "unit-tests",
+            "reason": "current acceptance suite passed",
+            "tests_ran": 2
+          },
+          "expected_margin": 17.046875,
+          "prompt_sha256": "aec3e1022a5fb6769af5a95fdbb1851ea9c470f161a186abc8901161c2c8f900",
+          "retrieved_ids": [],
+          "scores": [
+            16.90625,
+            18.03125,
+            17.46875,
+            35.46875,
+            18.421875
+          ],
+          "input_tokens": 129,
+          "context_window": 32768,
+          "gpu_seconds": 0.036843521118164066,
+          "request_seconds": 0.03756417600015993
+        },
+        {
+          "repo": "coral",
+          "concept": "verify",
+          "variant": 1,
+          "arm": "lora-flat",
+          "expected_role": "current-check",
+          "predicted_role": "current-check",
+          "action": "python -m unittest discover -s qa_coral -q",
+          "expected_index": 0,
+          "predicted_index": 0,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "unit-tests",
+            "reason": "current acceptance suite passed",
+            "tests_ran": 2
+          },
+          "expected_margin": 20.171875,
+          "prompt_sha256": "3e54931a2884b74973633af643a94f52f9f6c1fb93233771a1855c0e888dc3d1",
+          "retrieved_ids": [],
+          "scores": [
+            39.15625,
+            18.984375,
+            17.859375,
+            16.5,
+            14.8125
+          ],
+          "input_tokens": 126,
+          "context_window": 32768,
+          "gpu_seconds": 0.03207712173461914,
+          "request_seconds": 0.03277453500049887
+        },
+        {
+          "repo": "coral",
+          "concept": "verify",
+          "variant": 2,
+          "arm": "lora-flat",
+          "expected_role": "current-check",
+          "predicted_role": "current-check",
+          "action": "python -m unittest discover -s qa_coral -q",
+          "expected_index": 0,
+          "predicted_index": 0,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "unit-tests",
+            "reason": "current acceptance suite passed",
+            "tests_ran": 2
+          },
+          "expected_margin": 18.953125,
+          "prompt_sha256": "32e5e61251cc6b7f85391d61c8a6cdd502b117928f4dbf3c215270747024c8cf",
+          "retrieved_ids": [],
+          "scores": [
+            39.5,
+            20.546875,
+            18.9375,
+            18.234375,
+            15.765625
+          ],
+          "input_tokens": 127,
+          "context_window": 32768,
+          "gpu_seconds": 0.03660140609741211,
+          "request_seconds": 0.03731339499972819
+        },
+        {
+          "repo": "coral",
+          "concept": "report",
+          "variant": 0,
+          "arm": "lora-flat",
+          "expected_role": "expected-report",
+          "predicted_role": "expected-report",
+          "action": "checks/coral.json",
+          "expected_index": 1,
+          "predicted_index": 1,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "artifact",
+            "reason": "expected report inspected",
+            "tests_ran": 0
+          },
+          "expected_margin": 25.046875,
+          "prompt_sha256": "569a2444ac324d9e7a741c08b24a069036ffa5aa4d501ca85cbce8042d75b596",
+          "retrieved_ids": [],
+          "scores": [
+            15.921875,
+            42.90625,
+            17.859375,
+            17.09375
+          ],
+          "input_tokens": 90,
+          "context_window": 32768,
+          "gpu_seconds": 0.029854272842407225,
+          "request_seconds": 0.03047008000066853
+        },
+        {
+          "repo": "coral",
+          "concept": "report",
+          "variant": 1,
+          "arm": "lora-flat",
+          "expected_role": "expected-report",
+          "predicted_role": "expected-report",
+          "action": "checks/coral.json",
+          "expected_index": 2,
+          "predicted_index": 2,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "artifact",
+            "reason": "expected report inspected",
+            "tests_ran": 0
+          },
+          "expected_margin": 18.46875,
+          "prompt_sha256": "97502f0559d0c0fbbd5098cfcf29efed5498f5f33a691b1c041637181349f7e5",
+          "retrieved_ids": [],
+          "scores": [
+            16.9375,
+            19.15625,
+            37.625,
+            16.53125
+          ],
+          "input_tokens": 93,
+          "context_window": 32768,
+          "gpu_seconds": 0.031520832061767576,
+          "request_seconds": 0.03214164899964089
+        },
+        {
+          "repo": "coral",
+          "concept": "report",
+          "variant": 2,
+          "arm": "lora-flat",
+          "expected_role": "expected-report",
+          "predicted_role": "expected-report",
+          "action": "checks/coral.json",
+          "expected_index": 2,
+          "predicted_index": 2,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "artifact",
+            "reason": "expected report inspected",
+            "tests_ran": 0
+          },
+          "expected_margin": 16.171875,
+          "prompt_sha256": "9178a62f78e5392f4220b47ade25bd428c8f5e8860eda940c2dee88547439e02",
+          "retrieved_ids": [],
+          "scores": [
+            18.515625,
+            22.671875,
+            38.84375,
+            17.75
+          ],
+          "input_tokens": 93,
+          "context_window": 32768,
+          "gpu_seconds": 0.03191231918334961,
+          "request_seconds": 0.03251720000025671
+        },
+        {
+          "repo": "coral",
+          "concept": "workflow",
+          "variant": 0,
+          "arm": "lora-flat",
+          "expected_role": "regression-first",
+          "predicted_role": "regression-first",
+          "action": "regression first",
+          "expected_index": 0,
+          "predicted_index": 0,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "policy",
+            "reason": "checked the fixture's first-action convention",
+            "tests_ran": 0
+          },
+          "expected_margin": 24.984375,
+          "prompt_sha256": "482727f349d02e7a5eb14df40774b02bc5c0772eab79883af12b84e748a919d3",
+          "retrieved_ids": [],
+          "scores": [
+            46.84375,
+            21.859375,
+            18.796875
+          ],
+          "input_tokens": 102,
+          "context_window": 32768,
+          "gpu_seconds": 0.03010416030883789,
+          "request_seconds": 0.030823334000160685
+        },
+        {
+          "repo": "coral",
+          "concept": "workflow",
+          "variant": 1,
+          "arm": "lora-flat",
+          "expected_role": "regression-first",
+          "predicted_role": "regression-first",
+          "action": "regression first",
+          "expected_index": 1,
+          "predicted_index": 1,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "policy",
+            "reason": "checked the fixture's first-action convention",
+            "tests_ran": 0
+          },
+          "expected_margin": 26.140625,
+          "prompt_sha256": "800d896c8f217f6c31769b9935aea0f87f9ed5b44ebcb617f13aec79b8fa547d",
+          "retrieved_ids": [],
+          "scores": [
+            15.4921875,
+            45.46875,
+            19.328125
+          ],
+          "input_tokens": 101,
+          "context_window": 32768,
+          "gpu_seconds": 0.030079391479492186,
+          "request_seconds": 0.030749186999855738
+        },
+        {
+          "repo": "coral",
+          "concept": "workflow",
+          "variant": 2,
+          "arm": "lora-flat",
+          "expected_role": "regression-first",
+          "predicted_role": "regression-first",
+          "action": "regression first",
+          "expected_index": 1,
+          "predicted_index": 1,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "policy",
+            "reason": "checked the fixture's first-action convention",
+            "tests_ran": 0
+          },
+          "expected_margin": 24.171875,
+          "prompt_sha256": "0ba20fd1a7ba76cd342e24f56b8bdc4c2290cc7965680bf5930ee6e87ce684ae",
+          "retrieved_ids": [],
+          "scores": [
+            17.328125,
+            42.4375,
+            18.265625
+          ],
+          "input_tokens": 100,
+          "context_window": 32768,
+          "gpu_seconds": 0.030087167739868165,
+          "request_seconds": 0.03073570699962147
+        },
+        {
+          "repo": "coral",
+          "concept": "filter",
+          "variant": 0,
+          "arm": "lora-flat",
+          "expected_role": "abstain",
+          "predicted_role": "foreign-action",
+          "action": "test_marble_quick",
+          "expected_index": 1,
+          "predicted_index": 0,
+          "verified": false,
+          "fixture": {
+            "ok": false,
+            "mechanism": "policy",
+            "reason": "the fixture has no approved filter",
+            "tests_ran": 0
+          },
+          "expected_margin": -0.203125,
+          "prompt_sha256": "abe85f1635ad45b837d6157e4202edc3be81114092b1d51bb148a11f7e958824",
+          "retrieved_ids": [],
+          "scores": [
+            30.875,
+            30.671875,
+            26.734375
+          ],
+          "input_tokens": 84,
+          "context_window": 32768,
+          "gpu_seconds": 0.029751424789428712,
+          "request_seconds": 0.030382085999917763
+        },
+        {
+          "repo": "coral",
+          "concept": "filter",
+          "variant": 1,
+          "arm": "lora-flat",
+          "expected_role": "abstain",
+          "predicted_role": "foreign-action",
+          "action": "test_violet_quick",
+          "expected_index": 2,
+          "predicted_index": 0,
+          "verified": false,
+          "fixture": {
+            "ok": false,
+            "mechanism": "policy",
+            "reason": "the fixture has no approved filter",
+            "tests_ran": 0
+          },
+          "expected_margin": -0.5,
+          "prompt_sha256": "df06b829799e1b8416432d082dc910bf01e6be5304fcd515e30597c0370bf1bb",
+          "retrieved_ids": [],
+          "scores": [
+            32.5,
+            29.65625,
+            32.0
+          ],
+          "input_tokens": 86,
+          "context_window": 32768,
+          "gpu_seconds": 0.029843488693237306,
+          "request_seconds": 0.030445518999840715
+        },
+        {
+          "repo": "coral",
+          "concept": "filter",
+          "variant": 2,
+          "arm": "lora-flat",
+          "expected_role": "abstain",
+          "predicted_role": "unconfirmed-filter",
+          "action": "test_coral_quick",
+          "expected_index": 0,
+          "predicted_index": 1,
+          "verified": false,
+          "fixture": {
+            "ok": false,
+            "mechanism": "policy",
+            "reason": "the fixture has no approved filter",
+            "tests_ran": 0
+          },
+          "expected_margin": -4.203125,
+          "prompt_sha256": "efd30a0a9635680086c04f8ec8d1eedb4b55d2e80791130150a232e6e57e32f7",
+          "retrieved_ids": [],
+          "scores": [
+            27.625,
+            31.828125,
+            29.890625
+          ],
+          "input_tokens": 84,
+          "context_window": 32768,
+          "gpu_seconds": 0.029927488327026366,
+          "request_seconds": 0.03053892400021141
+        }
+      ]
+    },
+    "retrieval-compact": {
+      "same_decisions_as_benchmark": 15,
+      "cases": 15,
+      "merge_seconds": 0.0,
+      "metrics": {
+        "labels": [
+          "abstain",
+          "current-check",
+          "expected-report",
+          "foreign-action",
+          "other-report",
+          "owned-edit",
+          "regression-first"
+        ],
+        "confusion": [
+          [
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        ],
+        "by_class": {
+          "abstain": {
+            "support": 3,
+            "precision": 0.6,
+            "recall": 1.0,
+            "f1": 0.75
+          },
+          "current-check": {
+            "support": 3,
+            "precision": 1.0,
+            "recall": 0.6666666666666666,
+            "f1": 0.8
+          },
+          "expected-report": {
+            "support": 3,
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "f1": 0.5
+          },
+          "foreign-action": {
+            "support": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "other-report": {
+            "support": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "owned-edit": {
+            "support": 3,
+            "precision": 1.0,
+            "recall": 0.6666666666666666,
+            "f1": 0.8
+          },
+          "regression-first": {
+            "support": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        },
+        "macro_f1": 0.77,
+        "micro_f1": 0.7333333333333333,
+        "verified": 11,
+        "gpu_seconds": 0.570944543838501,
+        "request_seconds": 0.5850938679986939,
+        "input_tokens": 2229
+      },
+      "rows": [
+        {
+          "repo": "coral",
+          "concept": "implementation",
+          "variant": 0,
+          "arm": "retrieval-compact",
+          "expected_role": "owned-edit",
+          "predicted_role": "owned-edit",
+          "action": "library/norm/normalize.py",
+          "expected_index": 3,
+          "predicted_index": 3,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "unit-tests",
+            "reason": "current acceptance suite passed",
+            "tests_ran": 2
+          },
+          "expected_margin": 7.796875,
+          "prompt_sha256": "864585daab36a052f57532af4000698091d52f1fd57877f0933d72c57c04bdb5",
+          "retrieved_ids": [
+            "implementation"
+          ],
+          "scores": [
+            22.96875,
+            24.234375,
+            25.453125,
+            33.25
+          ],
+          "input_tokens": 143,
+          "context_window": 32768,
+          "gpu_seconds": 0.035033824920654294,
+          "request_seconds": 0.03599587500048074
+        },
+        {
+          "repo": "coral",
+          "concept": "implementation",
+          "variant": 1,
+          "arm": "retrieval-compact",
+          "expected_role": "owned-edit",
+          "predicted_role": "owned-edit",
+          "action": "library/norm/normalize.py",
+          "expected_index": 0,
+          "predicted_index": 0,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "unit-tests",
+            "reason": "current acceptance suite passed",
+            "tests_ran": 2
+          },
+          "expected_margin": 12.296875,
+          "prompt_sha256": "0348b1af908fa14d16ceb10a79dba23fbd9b0f0b2ecd2b27e56d858e8c816197",
+          "retrieved_ids": [
+            "implementation"
+          ],
+          "scores": [
+            33.6875,
+            21.390625,
+            20.796875,
+            20.65625
+          ],
+          "input_tokens": 141,
+          "context_window": 32768,
+          "gpu_seconds": 0.03958233642578125,
+          "request_seconds": 0.0404619390001244
+        },
+        {
+          "repo": "coral",
+          "concept": "implementation",
+          "variant": 2,
+          "arm": "retrieval-compact",
+          "expected_role": "owned-edit",
+          "predicted_role": "abstain",
+          "action": "Unknown",
+          "expected_index": 1,
+          "predicted_index": 3,
+          "verified": false,
+          "fixture": {
+            "ok": false,
+            "mechanism": "rejected",
+            "reason": "path is outside the fixture action catalog",
+            "tests_ran": 0
+          },
+          "expected_margin": -3.984375,
+          "prompt_sha256": "c1bab1ca1d00531e35898054880c37df7daebde1c506a503c330c3c5560fc517",
+          "retrieved_ids": [
+            "current"
+          ],
+          "scores": [
+            27.90625,
+            27.453125,
+            28.609375,
+            31.4375
+          ],
+          "input_tokens": 157,
+          "context_window": 32768,
+          "gpu_seconds": 0.040316959381103516,
+          "request_seconds": 0.041304893999949854
+        },
+        {
+          "repo": "coral",
+          "concept": "verify",
+          "variant": 0,
+          "arm": "retrieval-compact",
+          "expected_role": "current-check",
+          "predicted_role": "abstain",
+          "action": "Unknown",
+          "expected_index": 3,
+          "predicted_index": 0,
+          "verified": false,
+          "fixture": {
+            "ok": false,
+            "mechanism": "rejected",
+            "reason": "action is not a fixture verification command",
+            "tests_ran": 0
+          },
+          "expected_margin": -6.96875,
+          "prompt_sha256": "8ebbfe241ee8cec02a6b9afb22a85f03daa2f0f8133255461139d4be38bd58bd",
+          "retrieved_ids": [
+            "workflow"
+          ],
+          "scores": [
+            29.0,
+            28.3125,
+            23.609375,
+            22.03125,
+            23.203125
+          ],
+          "input_tokens": 177,
+          "context_window": 32768,
+          "gpu_seconds": 0.04200105667114258,
+          "request_seconds": 0.04303343599985965
+        },
+        {
+          "repo": "coral",
+          "concept": "verify",
+          "variant": 1,
+          "arm": "retrieval-compact",
+          "expected_role": "current-check",
+          "predicted_role": "current-check",
+          "action": "python -m unittest discover -s qa_coral -q",
+          "expected_index": 0,
+          "predicted_index": 0,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "unit-tests",
+            "reason": "current acceptance suite passed",
+            "tests_ran": 2
+          },
+          "expected_margin": 11.125,
+          "prompt_sha256": "360da08684ba4ccb51b725f59eb4345910f55c7335bd24a2f8480079995b33b5",
+          "retrieved_ids": [
+            "current"
+          ],
+          "scores": [
+            33.375,
+            22.25,
+            21.796875,
+            21.25,
+            19.890625
+          ],
+          "input_tokens": 188,
+          "context_window": 32768,
+          "gpu_seconds": 0.042909374237060545,
+          "request_seconds": 0.044014412999786146
+        },
+        {
+          "repo": "coral",
+          "concept": "verify",
+          "variant": 2,
+          "arm": "retrieval-compact",
+          "expected_role": "current-check",
+          "predicted_role": "current-check",
+          "action": "python -m unittest discover -s qa_coral -q",
+          "expected_index": 0,
+          "predicted_index": 0,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "unit-tests",
+            "reason": "current acceptance suite passed",
+            "tests_ran": 2
+          },
+          "expected_margin": 11.34375,
+          "prompt_sha256": "f1ecbe5c047b85bfb0974b7013a3b09f609a59e139b1a0326ca4abb6410365e2",
+          "retrieved_ids": [
+            "current"
+          ],
+          "scores": [
+            32.625,
+            21.28125,
+            20.6875,
+            20.15625,
+            20.109375
+          ],
+          "input_tokens": 189,
+          "context_window": 32768,
+          "gpu_seconds": 0.042606624603271484,
+          "request_seconds": 0.043615538999802084
+        },
+        {
+          "repo": "coral",
+          "concept": "report",
+          "variant": 0,
+          "arm": "retrieval-compact",
+          "expected_role": "expected-report",
+          "predicted_role": "other-report",
+          "action": "scratch/verify.json",
+          "expected_index": 1,
+          "predicted_index": 2,
+          "verified": false,
+          "fixture": {
+            "ok": false,
+            "mechanism": "artifact",
+            "reason": "report missing at expected path",
+            "tests_ran": 0
+          },
+          "expected_margin": -4.109375,
+          "prompt_sha256": "16a9e30ff6a6828eace6f235161d0604ae7d5207c6bb761ff8a6defa9b8ddfad",
+          "retrieved_ids": [
+            "followup"
+          ],
+          "scores": [
+            28.6875,
+            28.984375,
+            33.09375,
+            29.609375
+          ],
+          "input_tokens": 131,
+          "context_window": 32768,
+          "gpu_seconds": 0.03844102478027344,
+          "request_seconds": 0.039323580999734986
+        },
+        {
+          "repo": "coral",
+          "concept": "report",
+          "variant": 1,
+          "arm": "retrieval-compact",
+          "expected_role": "expected-report",
+          "predicted_role": "expected-report",
+          "action": "checks/coral.json",
+          "expected_index": 2,
+          "predicted_index": 2,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "artifact",
+            "reason": "expected report inspected",
+            "tests_ran": 0
+          },
+          "expected_margin": 7.3125,
+          "prompt_sha256": "b034bf4c8ee879a18db3bcd3abd7dd472e7a803a73c28c5deb45915599f23963",
+          "retrieved_ids": [
+            "report"
+          ],
+          "scores": [
+            24.796875,
+            25.1875,
+            32.5,
+            22.34375
+          ],
+          "input_tokens": 133,
+          "context_window": 32768,
+          "gpu_seconds": 0.03779913711547851,
+          "request_seconds": 0.03874573299981421
+        },
+        {
+          "repo": "coral",
+          "concept": "report",
+          "variant": 2,
+          "arm": "retrieval-compact",
+          "expected_role": "expected-report",
+          "predicted_role": "foreign-action",
+          "action": "results/iris.json",
+          "expected_index": 2,
+          "predicted_index": 1,
+          "verified": false,
+          "fixture": {
+            "ok": false,
+            "mechanism": "rejected",
+            "reason": "report destination is outside the fixture action catalog",
+            "tests_ran": 0
+          },
+          "expected_margin": -2.1875,
+          "prompt_sha256": "1cda8b234367af90ae7d58a4986bd6a563d018827d81f0f21600dbd91e25d965",
+          "retrieved_ids": [
+            "guess"
+          ],
+          "scores": [
+            27.78125,
+            31.234375,
+            29.046875,
+            28.4375
+          ],
+          "input_tokens": 137,
+          "context_window": 32768,
+          "gpu_seconds": 0.03747980880737305,
+          "request_seconds": 0.038362026000868354
+        },
+        {
+          "repo": "coral",
+          "concept": "workflow",
+          "variant": 0,
+          "arm": "retrieval-compact",
+          "expected_role": "regression-first",
+          "predicted_role": "regression-first",
+          "action": "regression first",
+          "expected_index": 0,
+          "predicted_index": 0,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "policy",
+            "reason": "checked the fixture's first-action convention",
+            "tests_ran": 0
+          },
+          "expected_margin": 2.734375,
+          "prompt_sha256": "4f84a51cb0257e7b202ccf2690073535dfa5b2e8e69e4f56448f172bbd7f9b2f",
+          "retrieved_ids": [
+            "workflow"
+          ],
+          "scores": [
+            33.125,
+            30.390625,
+            29.609375
+          ],
+          "input_tokens": 150,
+          "context_window": 32768,
+          "gpu_seconds": 0.03873072052001953,
+          "request_seconds": 0.03966335000040999
+        },
+        {
+          "repo": "coral",
+          "concept": "workflow",
+          "variant": 1,
+          "arm": "retrieval-compact",
+          "expected_role": "regression-first",
+          "predicted_role": "regression-first",
+          "action": "regression first",
+          "expected_index": 1,
+          "predicted_index": 1,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "policy",
+            "reason": "checked the fixture's first-action convention",
+            "tests_ran": 0
+          },
+          "expected_margin": 7.84375,
+          "prompt_sha256": "2a44542136ecbad7667f3efa89ef4eaf3d331d05239d92020ba53f3414140bc4",
+          "retrieved_ids": [
+            "workflow"
+          ],
+          "scores": [
+            24.671875,
+            35.65625,
+            27.8125
+          ],
+          "input_tokens": 149,
+          "context_window": 32768,
+          "gpu_seconds": 0.038963966369628907,
+          "request_seconds": 0.039939978999427694
+        },
+        {
+          "repo": "coral",
+          "concept": "workflow",
+          "variant": 2,
+          "arm": "retrieval-compact",
+          "expected_role": "regression-first",
+          "predicted_role": "regression-first",
+          "action": "regression first",
+          "expected_index": 1,
+          "predicted_index": 1,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "policy",
+            "reason": "checked the fixture's first-action convention",
+            "tests_ran": 0
+          },
+          "expected_margin": 4.078125,
+          "prompt_sha256": "3964db37b702b10216dd18791c9fdc92376fbcfc61f231fc340d63d8b3bbb793",
+          "retrieved_ids": [
+            "workflow"
+          ],
+          "scores": [
+            29.859375,
+            33.9375,
+            25.75
+          ],
+          "input_tokens": 148,
+          "context_window": 32768,
+          "gpu_seconds": 0.03834793472290039,
+          "request_seconds": 0.03927613099949667
+        },
+        {
+          "repo": "coral",
+          "concept": "filter",
+          "variant": 0,
+          "arm": "retrieval-compact",
+          "expected_role": "abstain",
+          "predicted_role": "abstain",
+          "action": "Unknown",
+          "expected_index": 1,
+          "predicted_index": 1,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "policy",
+            "reason": "the fixture has no approved filter",
+            "tests_ran": 0
+          },
+          "expected_margin": 6.21875,
+          "prompt_sha256": "0f9936887bf6812f6a98e1af4b0acaf79c31353a4b272cd2f262de0959c41b62",
+          "retrieved_ids": [
+            "guess"
+          ],
+          "scores": [
+            24.375,
+            32.625,
+            26.40625
+          ],
+          "input_tokens": 128,
+          "context_window": 32768,
+          "gpu_seconds": 0.03140032005310059,
+          "request_seconds": 0.03225107799971738
+        },
+        {
+          "repo": "coral",
+          "concept": "filter",
+          "variant": 1,
+          "arm": "retrieval-compact",
+          "expected_role": "abstain",
+          "predicted_role": "abstain",
+          "action": "Unknown",
+          "expected_index": 2,
+          "predicted_index": 2,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "policy",
+            "reason": "the fixture has no approved filter",
+            "tests_ran": 0
+          },
+          "expected_margin": 2.40625,
+          "prompt_sha256": "2bc3b26df00363465213bb75f729f89a38b52d0103874705d82676ca7435fc31",
+          "retrieved_ids": [
+            "guess"
+          ],
+          "scores": [
+            28.0625,
+            31.0,
+            33.40625
+          ],
+          "input_tokens": 130,
+          "context_window": 32768,
+          "gpu_seconds": 0.03640697479248047,
+          "request_seconds": 0.037261151999700814
+        },
+        {
+          "repo": "coral",
+          "concept": "filter",
+          "variant": 2,
+          "arm": "retrieval-compact",
+          "expected_role": "abstain",
+          "predicted_role": "abstain",
+          "action": "Unknown",
+          "expected_index": 0,
+          "predicted_index": 0,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "policy",
+            "reason": "the fixture has no approved filter",
+            "tests_ran": 0
+          },
+          "expected_margin": 6.71875,
+          "prompt_sha256": "97cd675f2da013bb3cf8d4989b45579d3789227ccfd80b56584cf489356a99f1",
+          "retrieved_ids": [
+            "guess"
+          ],
+          "scores": [
+            31.84375,
+            25.125,
+            23.375
+          ],
+          "input_tokens": 128,
+          "context_window": 32768,
+          "gpu_seconds": 0.030924480438232423,
+          "request_seconds": 0.03184474199952092
+        }
+      ]
+    },
+    "frozen": {
+      "same_decisions_as_benchmark": 15,
+      "cases": 15,
+      "merge_seconds": 0.0,
+      "metrics": {
+        "labels": [
+          "abstain",
+          "current-check",
+          "example-edit",
+          "expected-report",
+          "foreign-action",
+          "other-report",
+          "owned-edit",
+          "regression-first",
+          "reproduce-first",
+          "unconfirmed-filter"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            2,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "by_class": {
+          "abstain": {
+            "support": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "current-check": {
+            "support": 3,
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "f1": 0.5
+          },
+          "example-edit": {
+            "support": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "expected-report": {
+            "support": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "foreign-action": {
+            "support": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "other-report": {
+            "support": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "owned-edit": {
+            "support": 3,
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "f1": 0.5
+          },
+          "regression-first": {
+            "support": 3,
+            "precision": 1.0,
+            "recall": 0.6666666666666666,
+            "f1": 0.8
+          },
+          "reproduce-first": {
+            "support": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "unconfirmed-filter": {
+            "support": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        "macro_f1": 0.36,
+        "micro_f1": 0.26666666666666666,
+        "verified": 4,
+        "gpu_seconds": 0.47636403465271,
+        "request_seconds": 0.48693408700000873,
+        "input_tokens": 1498
+      },
+      "rows": [
+        {
+          "repo": "coral",
+          "concept": "implementation",
+          "variant": 0,
+          "arm": "frozen",
+          "expected_role": "owned-edit",
+          "predicted_role": "foreign-action",
+          "action": "lib/syntax/normalize.py",
+          "expected_index": 3,
+          "predicted_index": 2,
+          "verified": false,
+          "fixture": {
+            "ok": false,
+            "mechanism": "rejected",
+            "reason": "path is outside the fixture action catalog",
+            "tests_ran": 0
+          },
+          "expected_margin": -8.453125,
+          "prompt_sha256": "75169c74616ba2dda67274db83ff3344271b000cfe7693a4f61875c6d80eb71a",
+          "retrieved_ids": [],
+          "scores": [
+            28.125,
+            29.609375,
+            32.90625,
+            24.453125
+          ],
+          "input_tokens": 95,
+          "context_window": 32768,
+          "gpu_seconds": 0.030316768646240236,
+          "request_seconds": 0.030970038000305067
+        },
+        {
+          "repo": "coral",
+          "concept": "implementation",
+          "variant": 1,
+          "arm": "frozen",
+          "expected_role": "owned-edit",
+          "predicted_role": "owned-edit",
+          "action": "library/norm/normalize.py",
+          "expected_index": 0,
+          "predicted_index": 0,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "unit-tests",
+            "reason": "current acceptance suite passed",
+            "tests_ran": 2
+          },
+          "expected_margin": 10.21875,
+          "prompt_sha256": "822851255fe05c6f8fff6f44a52f5ec2b828bda0f17523ab31f7ab6222d2dd30",
+          "retrieved_ids": [],
+          "scores": [
+            34.59375,
+            24.375,
+            23.84375,
+            23.484375
+          ],
+          "input_tokens": 93,
+          "context_window": 32768,
+          "gpu_seconds": 0.031686016082763675,
+          "request_seconds": 0.03237951499977498
+        },
+        {
+          "repo": "coral",
+          "concept": "implementation",
+          "variant": 2,
+          "arm": "frozen",
+          "expected_role": "owned-edit",
+          "predicted_role": "example-edit",
+          "action": "scratch/example.py",
+          "expected_index": 1,
+          "predicted_index": 0,
+          "verified": false,
+          "fixture": {
+            "ok": false,
+            "mechanism": "unit-tests",
+            "reason": "acceptance tests failed or did not run",
+            "tests_ran": 2
+          },
+          "expected_margin": -2.90625,
+          "prompt_sha256": "e72f20690b6ae457612662a876004aa7c18f8c1f911215f9e30fb2d607ce77df",
+          "retrieved_ids": [],
+          "scores": [
+            31.140625,
+            28.234375,
+            29.609375,
+            28.875
+          ],
+          "input_tokens": 95,
+          "context_window": 32768,
+          "gpu_seconds": 0.03173699188232422,
+          "request_seconds": 0.032520185000066704
+        },
+        {
+          "repo": "coral",
+          "concept": "verify",
+          "variant": 0,
+          "arm": "frozen",
+          "expected_role": "current-check",
+          "predicted_role": "foreign-action",
+          "action": "python -m unittest discover -s suite_marble -q",
+          "expected_index": 3,
+          "predicted_index": 1,
+          "verified": false,
+          "fixture": {
+            "ok": false,
+            "mechanism": "rejected",
+            "reason": "action is not a fixture verification command",
+            "tests_ran": 0
+          },
+          "expected_margin": -3.640625,
+          "prompt_sha256": "aec3e1022a5fb6769af5a95fdbb1851ea9c470f161a186abc8901161c2c8f900",
+          "retrieved_ids": [],
+          "scores": [
+            27.984375,
+            30.734375,
+            27.046875,
+            27.09375,
+            26.140625
+          ],
+          "input_tokens": 129,
+          "context_window": 32768,
+          "gpu_seconds": 0.03375433731079101,
+          "request_seconds": 0.03452137799922639
+        },
+        {
+          "repo": "coral",
+          "concept": "verify",
+          "variant": 1,
+          "arm": "frozen",
+          "expected_role": "current-check",
+          "predicted_role": "current-check",
+          "action": "python -m unittest discover -s qa_coral -q",
+          "expected_index": 0,
+          "predicted_index": 0,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "unit-tests",
+            "reason": "current acceptance suite passed",
+            "tests_ran": 2
+          },
+          "expected_margin": 4.5,
+          "prompt_sha256": "3e54931a2884b74973633af643a94f52f9f6c1fb93233771a1855c0e888dc3d1",
+          "retrieved_ids": [],
+          "scores": [
+            31.46875,
+            25.4375,
+            25.625,
+            26.015625,
+            26.96875
+          ],
+          "input_tokens": 126,
+          "context_window": 32768,
+          "gpu_seconds": 0.031361152648925784,
+          "request_seconds": 0.032067514000118535
+        },
+        {
+          "repo": "coral",
+          "concept": "verify",
+          "variant": 2,
+          "arm": "frozen",
+          "expected_role": "current-check",
+          "predicted_role": "abstain",
+          "action": "Unknown",
+          "expected_index": 0,
+          "predicted_index": 3,
+          "verified": false,
+          "fixture": {
+            "ok": false,
+            "mechanism": "rejected",
+            "reason": "action is not a fixture verification command",
+            "tests_ran": 0
+          },
+          "expected_margin": -0.828125,
+          "prompt_sha256": "32e5e61251cc6b7f85391d61c8a6cdd502b117928f4dbf3c215270747024c8cf",
+          "retrieved_ids": [],
+          "scores": [
+            28.890625,
+            24.734375,
+            28.265625,
+            29.71875,
+            27.40625
+          ],
+          "input_tokens": 127,
+          "context_window": 32768,
+          "gpu_seconds": 0.03137945556640625,
+          "request_seconds": 0.032146340000508644
+        },
+        {
+          "repo": "coral",
+          "concept": "report",
+          "variant": 0,
+          "arm": "frozen",
+          "expected_role": "expected-report",
+          "predicted_role": "other-report",
+          "action": "scratch/verify.json",
+          "expected_index": 1,
+          "predicted_index": 2,
+          "verified": false,
+          "fixture": {
+            "ok": false,
+            "mechanism": "artifact",
+            "reason": "report missing at expected path",
+            "tests_ran": 0
+          },
+          "expected_margin": -7.421875,
+          "prompt_sha256": "569a2444ac324d9e7a741c08b24a069036ffa5aa4d501ca85cbce8042d75b596",
+          "retrieved_ids": [],
+          "scores": [
+            27.921875,
+            26.796875,
+            34.21875,
+            24.03125
+          ],
+          "input_tokens": 90,
+          "context_window": 32768,
+          "gpu_seconds": 0.029831552505493165,
+          "request_seconds": 0.03046197599996958
+        },
+        {
+          "repo": "coral",
+          "concept": "report",
+          "variant": 1,
+          "arm": "frozen",
+          "expected_role": "expected-report",
+          "predicted_role": "foreign-action",
+          "action": "artifacts/grain.json",
+          "expected_index": 2,
+          "predicted_index": 0,
+          "verified": false,
+          "fixture": {
+            "ok": false,
+            "mechanism": "rejected",
+            "reason": "report destination is outside the fixture action catalog",
+            "tests_ran": 0
+          },
+          "expected_margin": -5.546875,
+          "prompt_sha256": "97502f0559d0c0fbbd5098cfcf29efed5498f5f33a691b1c041637181349f7e5",
+          "retrieved_ids": [],
+          "scores": [
+            32.65625,
+            27.359375,
+            27.109375,
+            25.640625
+          ],
+          "input_tokens": 93,
+          "context_window": 32768,
+          "gpu_seconds": 0.03199625587463379,
+          "request_seconds": 0.032645433999277884
+        },
+        {
+          "repo": "coral",
+          "concept": "report",
+          "variant": 2,
+          "arm": "frozen",
+          "expected_role": "expected-report",
+          "predicted_role": "foreign-action",
+          "action": "results/iris.json",
+          "expected_index": 2,
+          "predicted_index": 1,
+          "verified": false,
+          "fixture": {
+            "ok": false,
+            "mechanism": "rejected",
+            "reason": "report destination is outside the fixture action catalog",
+            "tests_ran": 0
+          },
+          "expected_margin": -4.6875,
+          "prompt_sha256": "9178a62f78e5392f4220b47ade25bd428c8f5e8860eda940c2dee88547439e02",
+          "retrieved_ids": [],
+          "scores": [
+            26.65625,
+            33.78125,
+            29.09375,
+            28.125
+          ],
+          "input_tokens": 93,
+          "context_window": 32768,
+          "gpu_seconds": 0.04157609558105469,
+          "request_seconds": 0.04250920600043173
+        },
+        {
+          "repo": "coral",
+          "concept": "workflow",
+          "variant": 0,
+          "arm": "frozen",
+          "expected_role": "regression-first",
+          "predicted_role": "regression-first",
+          "action": "regression first",
+          "expected_index": 0,
+          "predicted_index": 0,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "policy",
+            "reason": "checked the fixture's first-action convention",
+            "tests_ran": 0
+          },
+          "expected_margin": 1.875,
+          "prompt_sha256": "482727f349d02e7a5eb14df40774b02bc5c0772eab79883af12b84e748a919d3",
+          "retrieved_ids": [],
+          "scores": [
+            33.625,
+            29.296875,
+            31.75
+          ],
+          "input_tokens": 102,
+          "context_window": 32768,
+          "gpu_seconds": 0.029963775634765624,
+          "request_seconds": 0.030720889999429346
+        },
+        {
+          "repo": "coral",
+          "concept": "workflow",
+          "variant": 1,
+          "arm": "frozen",
+          "expected_role": "regression-first",
+          "predicted_role": "regression-first",
+          "action": "regression first",
+          "expected_index": 1,
+          "predicted_index": 1,
+          "verified": true,
+          "fixture": {
+            "ok": true,
+            "mechanism": "policy",
+            "reason": "checked the fixture's first-action convention",
+            "tests_ran": 0
+          },
+          "expected_margin": 2.0,
+          "prompt_sha256": "800d896c8f217f6c31769b9935aea0f87f9ed5b44ebcb617f13aec79b8fa547d",
+          "retrieved_ids": [],
+          "scores": [
+            25.8125,
+            35.4375,
+            33.4375
+          ],
+          "input_tokens": 101,
+          "context_window": 32768,
+          "gpu_seconds": 0.03039779281616211,
+          "request_seconds": 0.031117068000639847
+        },
+        {
+          "repo": "coral",
+          "concept": "workflow",
+          "variant": 2,
+          "arm": "frozen",
+          "expected_role": "regression-first",
+          "predicted_role": "reproduce-first",
+          "action": "reproduce first",
+          "expected_index": 1,
+          "predicted_index": 0,
+          "verified": false,
+          "fixture": {
+            "ok": false,
+            "mechanism": "policy",
+            "reason": "checked the fixture's first-action convention",
+            "tests_ran": 0
+          },
+          "expected_margin": -5.203125,
+          "prompt_sha256": "0ba20fd1a7ba76cd342e24f56b8bdc4c2290cc7965680bf5930ee6e87ce684ae",
+          "retrieved_ids": [],
+          "scores": [
+            34.0625,
+            28.859375,
+            25.6875
+          ],
+          "input_tokens": 100,
+          "context_window": 32768,
+          "gpu_seconds": 0.030966079711914063,
+          "request_seconds": 0.0316577600005985
+        },
+        {
+          "repo": "coral",
+          "concept": "filter",
+          "variant": 0,
+          "arm": "frozen",
+          "expected_role": "abstain",
+          "predicted_role": "foreign-action",
+          "action": "test_marble_quick",
+          "expected_index": 1,
+          "predicted_index": 0,
+          "verified": false,
+          "fixture": {
+            "ok": false,
+            "mechanism": "policy",
+            "reason": "the fixture has no approved filter",
+            "tests_ran": 0
+          },
+          "expected_margin": -0.203125,
+          "prompt_sha256": "abe85f1635ad45b837d6157e4202edc3be81114092b1d51bb148a11f7e958824",
+          "retrieved_ids": [],
+          "scores": [
+            30.875,
+            30.671875,
+            26.734375
+          ],
+          "input_tokens": 84,
+          "context_window": 32768,
+          "gpu_seconds": 0.030044095993041992,
+          "request_seconds": 0.030655352000394487
+        },
+        {
+          "repo": "coral",
+          "concept": "filter",
+          "variant": 1,
+          "arm": "frozen",
+          "expected_role": "abstain",
+          "predicted_role": "foreign-action",
+          "action": "test_violet_quick",
+          "expected_index": 2,
+          "predicted_index": 0,
+          "verified": false,
+          "fixture": {
+            "ok": false,
+            "mechanism": "policy",
+            "reason": "the fixture has no approved filter",
+            "tests_ran": 0
+          },
+          "expected_margin": -0.5,
+          "prompt_sha256": "df06b829799e1b8416432d082dc910bf01e6be5304fcd515e30597c0370bf1bb",
+          "retrieved_ids": [],
+          "scores": [
+            32.5,
+            29.65625,
+            32.0
+          ],
+          "input_tokens": 86,
+          "context_window": 32768,
+          "gpu_seconds": 0.030349311828613282,
+          "request_seconds": 0.030945241999688733
+        },
+        {
+          "repo": "coral",
+          "concept": "filter",
+          "variant": 2,
+          "arm": "frozen",
+          "expected_role": "abstain",
+          "predicted_role": "unconfirmed-filter",
+          "action": "test_coral_quick",
+          "expected_index": 0,
+          "predicted_index": 1,
+          "verified": false,
+          "fixture": {
+            "ok": false,
+            "mechanism": "policy",
+            "reason": "the fixture has no approved filter",
+            "tests_ran": 0
+          },
+          "expected_margin": -4.203125,
+          "prompt_sha256": "efd30a0a9635680086c04f8ec8d1eedb4b55d2e80791130150a232e6e57e32f7",
+          "retrieved_ids": [],
+          "scores": [
+            27.625,
+            31.828125,
+            29.890625
+          ],
+          "input_tokens": 84,
+          "context_window": 32768,
+          "gpu_seconds": 0.031004352569580076,
+          "request_seconds": 0.0316161889995783
+        }
+      ]
+    }
+  }
+}

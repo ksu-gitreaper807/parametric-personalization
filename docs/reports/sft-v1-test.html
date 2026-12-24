@@ -1,0 +1,1534 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Experiments in selective weight updates for language model personalization.">
+<title>Full supervised personalization comparison</title><link rel="stylesheet" href="../archive.css"></head>
+<body><header><nav aria-label="Archive navigation"><a class="brand" href="../index.html">Parametric personalization</a>
+<a href="../index.html#reports">Reports</a><a href="../index.html#downloads">Downloads</a>
+<a href="../chat.html">Research chat</a><a href="https://github.com/ksu-gitreaper807/parametric-personalization">Source on GitHub</a></nav></header>
+<main class="document"><p class="chapter"><a href="https://github.com/ksu-gitreaper807/parametric-personalization/blob/main/benchmarks/sft-v1-test.md">View source Markdown</a></p>
+<h1 id="paired-personalization-benchmark">Paired personalization benchmark</h1>
+<p>Tesla T4 · Qwen/Qwen2.5-1.5B-Instruct · revision <code>989aa7980e4cf806f80c7fef2b1adb7bc71aa306</code> · float16.
+Dataset <code>synthetic-v1</code>, test split, 6 synthetic users.
+Dataset SHA-256 <code>9c96f64b3f51d4ea670d59a70a1fed606c38e78b90d4995956434a99a7136519</code>.</p>
+<h2 id="exact-generated-answers">Exact generated answers</h2>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Arm</th>
+<th style="text-align: right;">Correct</th>
+<th style="text-align: right;">Cases</th>
+<th style="text-align: right;">Parse failures</th>
+<th style="text-align: right;">Missing explanation fields</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>calibration</td>
+<td>A</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr>
+<td>factual recall</td>
+<td>A</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>generalization</td>
+<td>A</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>interference</td>
+<td>A</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>preference prediction</td>
+<td>A</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>temporal adaptation</td>
+<td>A</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>calibration</td>
+<td>B</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>factual recall</td>
+<td>B</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>generalization</td>
+<td>B</td>
+<td style="text-align: right;">19</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>interference</td>
+<td>B</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>preference prediction</td>
+<td>B</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>temporal adaptation</td>
+<td>B</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>calibration</td>
+<td>C</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr>
+<td>factual recall</td>
+<td>C</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>generalization</td>
+<td>C</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>interference</td>
+<td>C</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>preference prediction</td>
+<td>C</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>temporal adaptation</td>
+<td>C</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>calibration</td>
+<td>D</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>factual recall</td>
+<td>D</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>generalization</td>
+<td>D</td>
+<td style="text-align: right;">19</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>interference</td>
+<td>D</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>preference prediction</td>
+<td>D</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>temporal adaptation</td>
+<td>D</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>calibration</td>
+<td>W</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr>
+<td>factual recall</td>
+<td>W</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>generalization</td>
+<td>W</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>interference</td>
+<td>W</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>preference prediction</td>
+<td>W</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>temporal adaptation</td>
+<td>W</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+<h2 id="factual-answer-format-diagnostic">Factual answer format diagnostic</h2>
+<p>This post hoc check looks for the first quoted answer field in each raw response. The primary score above requires a valid JSON object.</p>
+<table>
+<thead>
+<tr>
+<th>Arm</th>
+<th style="text-align: right;">Raw field matches expected</th>
+<th style="text-align: right;">Valid JSON answer matches</th>
+<th style="text-align: right;">Cases</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr>
+<td>B</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr>
+<td>C</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr>
+<td>D</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr>
+<td>W</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">6</td>
+</tr>
+</tbody>
+</table>
+<h2 id="constrained-choice-scores">Constrained choice scores</h2>
+<p>These scores force a choice among the listed labels after a fixed JSON prefix. The margin is the logit of the expected label minus the best alternative.</p>
+<table>
+<thead>
+<tr>
+<th>Arm</th>
+<th style="text-align: right;">Correct</th>
+<th style="text-align: right;">Cases</th>
+<th style="text-align: right;">Median margin</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">36</td>
+<td style="text-align: right;">-0.836</td>
+</tr>
+<tr>
+<td>B</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">36</td>
+<td style="text-align: right;">0.219</td>
+</tr>
+<tr>
+<td>C</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">36</td>
+<td style="text-align: right;">-0.492</td>
+</tr>
+<tr>
+<td>D</td>
+<td style="text-align: right;">21</td>
+<td style="text-align: right;">36</td>
+<td style="text-align: right;">0.188</td>
+</tr>
+<tr>
+<td>W</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">36</td>
+<td style="text-align: right;">-0.508</td>
+</tr>
+</tbody>
+</table>
+<h2 id="paired-preference-contrasts">Paired preference contrasts</h2>
+<p>Wins and losses use exact generated answers on project choice and generalization tasks. Ties include cases where both arms miss.</p>
+<table>
+<thead>
+<tr>
+<th>Contrast</th>
+<th style="text-align: right;">Wins</th>
+<th style="text-align: right;">Ties</th>
+<th style="text-align: right;">Losses</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C vs A</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">29</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>B vs C</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">32</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>D vs B</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">36</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>D vs C</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">32</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>C vs W</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">32</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+<h2 id="inference-feasibility">Inference feasibility</h2>
+<p>Values are medians across requests. The CUDA peak includes resident model weights. Generation excludes adapter activation and constrained option scoring.</p>
+<table>
+<thead>
+<tr>
+<th>Arm</th>
+<th style="text-align: right;">Input tokens</th>
+<th style="text-align: right;">Output tokens</th>
+<th style="text-align: right;">Context used</th>
+<th style="text-align: right;">Generation (s)</th>
+<th style="text-align: right;">Tokens/s</th>
+<th style="text-align: right;">Peak allocated (GiB)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td style="text-align: right;">124.0</td>
+<td style="text-align: right;">80.5</td>
+<td style="text-align: right;">0.378%</td>
+<td style="text-align: right;">3.407</td>
+<td style="text-align: right;">24.77</td>
+<td style="text-align: right;">2.894</td>
+</tr>
+<tr>
+<td>B</td>
+<td style="text-align: right;">387.5</td>
+<td style="text-align: right;">77.0</td>
+<td style="text-align: right;">1.183%</td>
+<td style="text-align: right;">3.010</td>
+<td style="text-align: right;">26.33</td>
+<td style="text-align: right;">2.918</td>
+</tr>
+<tr>
+<td>C</td>
+<td style="text-align: right;">124.0</td>
+<td style="text-align: right;">69.5</td>
+<td style="text-align: right;">0.378%</td>
+<td style="text-align: right;">3.531</td>
+<td style="text-align: right;">18.98</td>
+<td style="text-align: right;">2.902</td>
+</tr>
+<tr>
+<td>D</td>
+<td style="text-align: right;">387.5</td>
+<td style="text-align: right;">64.0</td>
+<td style="text-align: right;">1.183%</td>
+<td style="text-align: right;">3.336</td>
+<td style="text-align: right;">19.83</td>
+<td style="text-align: right;">2.930</td>
+</tr>
+<tr>
+<td>W</td>
+<td style="text-align: right;">124.0</td>
+<td style="text-align: right;">69.5</td>
+<td style="text-align: right;">0.378%</td>
+<td style="text-align: right;">3.457</td>
+<td style="text-align: right;">18.94</td>
+<td style="text-align: right;">2.907</td>
+</tr>
+</tbody>
+</table>
+<h2 id="adapter-training">Adapter training</h2>
+<table>
+<thead>
+<tr>
+<th>User</th>
+<th>Objective</th>
+<th style="text-align: right;">Seconds</th>
+<th style="text-align: right;">Peak allocated (GiB)</th>
+<th style="text-align: right;">Adapter bytes</th>
+<th style="text-align: right;">Last validation loss</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>user-01</td>
+<td>sft</td>
+<td style="text-align: right;">5.821</td>
+<td style="text-align: right;">3.631</td>
+<td style="text-align: right;">2193720</td>
+<td style="text-align: right;">1.7696</td>
+</tr>
+<tr>
+<td>user-02</td>
+<td>sft</td>
+<td style="text-align: right;">6.059</td>
+<td style="text-align: right;">3.632</td>
+<td style="text-align: right;">2193720</td>
+<td style="text-align: right;">1.7691</td>
+</tr>
+<tr>
+<td>user-03</td>
+<td>sft</td>
+<td style="text-align: right;">6.352</td>
+<td style="text-align: right;">3.632</td>
+<td style="text-align: right;">2193720</td>
+<td style="text-align: right;">2.1214</td>
+</tr>
+<tr>
+<td>user-04</td>
+<td>sft</td>
+<td style="text-align: right;">9.837</td>
+<td style="text-align: right;">3.632</td>
+<td style="text-align: right;">2193720</td>
+<td style="text-align: right;">2.1236</td>
+</tr>
+<tr>
+<td>user-05</td>
+<td>sft</td>
+<td style="text-align: right;">6.561</td>
+<td style="text-align: right;">3.625</td>
+<td style="text-align: right;">2193720</td>
+<td style="text-align: right;">2.1321</td>
+</tr>
+<tr>
+<td>user-06</td>
+<td>sft</td>
+<td style="text-align: right;">6.444</td>
+<td style="text-align: right;">3.625</td>
+<td style="text-align: right;">2193720</td>
+<td style="text-align: right;">2.1364</td>
+</tr>
+</tbody>
+</table>
+<h2 id="held-out-systems-project">Held-out systems project</h2>
+<p>The authored preference for this profile is C.</p>
+<p><strong>A · Frozen baseline</strong></p>
+<blockquote>
+<p><code>json { "answer": "B", "reasoning": "The project in option B is about simulating a CPU cache, which involves understanding and implementing caching mechanisms from scratch. This aligns closely with the skills required for developing an authentication system, data storage, deployment, and operational monitoring (option A), as well as building and optimizing kernel operations.", "observations": ["CPU cache simulation requires knowledge of caching algorithms", "Skills needed match those for other projects"], "assumptions": ["Cache simulation is relevant to software development"], "uncertainties": ["Assumption that all projects require similar skill sets"] }</code></p>
+</blockquote>
+<p><strong>B · Retrieval</strong></p>
+<blockquote>
+<p><code>json { "answer": "B", "reasoning": "The person prefers hands-on projects that involve building from scratch and explaining how mechanisms work.", "observations": ["Recurrent mentions of building projects from scratch", "Preference for understanding mechanisms rather than just memorizing APIs"], "assumptions": [], "uncertainties": [] }</code></p>
+</blockquote>
+<p><strong>C · Reloaded LoRA</strong></p>
+<blockquote>
+<p><code>json { "answer": "B", "reasoning": "The question asks for a preference based on previous experience or knowledge of similar projects.", "observations": ["Option B is about a CPU cache simulator", "It involves implementing lookup and replacement mechanisms"], "assumptions": ["The user has prior experience in computer architecture or related fields"] }</code></p>
+</blockquote>
+<p><strong>D · LoRA + retrieval</strong></p>
+<blockquote>
+<p><code>json { "answer": "B", "reasoning": "The person prefers projects that involve building from scratch and explaining how the mechanism works.", "observations": ["Wire a basic dimmer", "Build a working switch linkage", "Construct a string instrument"], "assumptions": [], "uncertainties": [] }</code></p>
+</blockquote>
+<p><strong>W · Wrong-user LoRA</strong></p>
+<blockquote>
+<p><code>json { "answer": "B", "reasoning": "The project in option B is about simulating a CPU cache, which involves understanding and implementing caching mechanisms from scratch.", "observations": ["CPU cache simulation"], "assumptions": [] }</code></p>
+</blockquote>
+<h2 id="limits">Limits</h2>
+<p>This dataset uses authored labels and repeats broad preference themes across users. The tasks within a profile are correlated. These results are descriptive and do not establish effects in a real-user population. The calibration task tests one kind of abstention. The unrelated arithmetic task probes only a narrow slice of interference. Format checks record explanation fields without validating their factual support.</p>
+<h2 id="external-storage">External storage</h2>
+<p>The median compact JSON representation of one user's permitted retrieval history is 14,942 bytes. Retrieval uses this history in memory and builds no persistent index. The hybrid arm requires both the history and the user adapter.</p>
+<h2 id="mean-pool-imitation">Mean-pool imitation</h2>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Arm or comparator</th>
+<th style="text-align: right;">Correct</th>
+<th style="text-align: right;">Cases</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>calibration</td>
+<td>A · reference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>calibration</td>
+<td>B · reference</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>calibration</td>
+<td>C · reference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>calibration</td>
+<td>D · reference</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>calibration</td>
+<td>G · Mean-pool imitation</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>calibration</td>
+<td>W · reference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>factual recall</td>
+<td>A · reference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>factual recall</td>
+<td>B · reference</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>factual recall</td>
+<td>C · reference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>factual recall</td>
+<td>D · reference</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>factual recall</td>
+<td>G · Mean-pool imitation</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>factual recall</td>
+<td>W · reference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>generalization</td>
+<td>A · reference</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td>generalization</td>
+<td>B · reference</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td>generalization</td>
+<td>C · reference</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td>generalization</td>
+<td>D · reference</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td>generalization</td>
+<td>G · Mean-pool imitation</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td>generalization</td>
+<td>W · reference</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td>interference</td>
+<td>A · reference</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>interference</td>
+<td>B · reference</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>interference</td>
+<td>C · reference</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>interference</td>
+<td>D · reference</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>interference</td>
+<td>G · Mean-pool imitation</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>interference</td>
+<td>W · reference</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>preference prediction</td>
+<td>A · reference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>preference prediction</td>
+<td>B · reference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>preference prediction</td>
+<td>C · reference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>preference prediction</td>
+<td>D · reference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>preference prediction</td>
+<td>G · Mean-pool imitation</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>preference prediction</td>
+<td>W · reference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>temporal adaptation</td>
+<td>A · reference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>temporal adaptation</td>
+<td>B · reference</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>temporal adaptation</td>
+<td>C · reference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>temporal adaptation</td>
+<td>D · reference</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>temporal adaptation</td>
+<td>G · Mean-pool imitation</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>temporal adaptation</td>
+<td>W · reference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+</tbody>
+</table>
+<p>The imitation generator uses mean pooling. The checkpoint is 6,687,968 bytes. Median forward-pass adapter generation took 0.0284 seconds, excluding context encoding. Meta-training took 22.61 seconds. A persisted user adapter used a median of 2,191,000 bytes. Target evaluation arms G received no retrieved records.</p>
+<h2 id="mean-pool-behavior">Mean-pool behavior</h2>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Arm or comparator</th>
+<th style="text-align: right;">Correct</th>
+<th style="text-align: right;">Cases</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>calibration</td>
+<td>A · reference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>calibration</td>
+<td>B · reference</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>calibration</td>
+<td>C · reference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>calibration</td>
+<td>D · reference</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>calibration</td>
+<td>G · Mean-pool behavior</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>calibration</td>
+<td>W · reference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>factual recall</td>
+<td>A · reference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>factual recall</td>
+<td>B · reference</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>factual recall</td>
+<td>C · reference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>factual recall</td>
+<td>D · reference</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>factual recall</td>
+<td>G · Mean-pool behavior</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>factual recall</td>
+<td>W · reference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>generalization</td>
+<td>A · reference</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td>generalization</td>
+<td>B · reference</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td>generalization</td>
+<td>C · reference</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td>generalization</td>
+<td>D · reference</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td>generalization</td>
+<td>G · Mean-pool behavior</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td>generalization</td>
+<td>W · reference</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td>interference</td>
+<td>A · reference</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>interference</td>
+<td>B · reference</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>interference</td>
+<td>C · reference</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>interference</td>
+<td>D · reference</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>interference</td>
+<td>G · Mean-pool behavior</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>interference</td>
+<td>W · reference</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>preference prediction</td>
+<td>A · reference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>preference prediction</td>
+<td>B · reference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>preference prediction</td>
+<td>C · reference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>preference prediction</td>
+<td>D · reference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>preference prediction</td>
+<td>G · Mean-pool behavior</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>preference prediction</td>
+<td>W · reference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>temporal adaptation</td>
+<td>A · reference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>temporal adaptation</td>
+<td>B · reference</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>temporal adaptation</td>
+<td>C · reference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>temporal adaptation</td>
+<td>D · reference</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>temporal adaptation</td>
+<td>G · Mean-pool behavior</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>temporal adaptation</td>
+<td>W · reference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+</tbody>
+</table>
+<p>The behavior generator uses mean pooling. The checkpoint is 6,687,968 bytes. Median forward-pass adapter generation took 0.0265 seconds, excluding context encoding. Meta-training took 14.37 seconds. A persisted user adapter used a median of 2,191,000 bytes. Target evaluation arms G received no retrieved records.</p>
+<h2 id="attention-pool-imitation">Attention-pool imitation</h2>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Arm or comparator</th>
+<th style="text-align: right;">Correct</th>
+<th style="text-align: right;">Cases</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>generalization</td>
+<td>A · reference</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td>generalization</td>
+<td>B · reference</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td>generalization</td>
+<td>C · reference</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td>generalization</td>
+<td>D · reference</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td>generalization</td>
+<td>G · Attention-pool imitation</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td>generalization</td>
+<td>W · reference</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td>preference prediction</td>
+<td>A · reference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>preference prediction</td>
+<td>B · reference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>preference prediction</td>
+<td>C · reference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>preference prediction</td>
+<td>D · reference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>preference prediction</td>
+<td>G · Attention-pool imitation</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>preference prediction</td>
+<td>W · reference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+</tbody>
+</table>
+<p>The imitation generator uses attention pooling. The checkpoint is 6,688,448 bytes. Median forward-pass adapter generation took 0.0331 seconds, excluding context encoding. Meta-training took 20.49 seconds. A persisted user adapter used a median of 2,191,000 bytes. Target evaluation arms G received no retrieved records.</p>
+<h2 id="sft-plus-pairwise-preference">SFT plus pairwise preference</h2>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Arm or comparator</th>
+<th style="text-align: right;">Correct</th>
+<th style="text-align: right;">Cases</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>calibration</td>
+<td>A · reference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>calibration</td>
+<td>B · reference</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>calibration</td>
+<td>C · SFT plus pairwise preference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>calibration</td>
+<td>C · reference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>calibration</td>
+<td>D · reference</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>calibration</td>
+<td>W · reference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>factual recall</td>
+<td>A · reference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>factual recall</td>
+<td>B · reference</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>factual recall</td>
+<td>C · SFT plus pairwise preference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>factual recall</td>
+<td>C · reference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>factual recall</td>
+<td>D · reference</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>factual recall</td>
+<td>W · reference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>generalization</td>
+<td>A · reference</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td>generalization</td>
+<td>B · reference</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td>generalization</td>
+<td>C · SFT plus pairwise preference</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td>generalization</td>
+<td>C · reference</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td>generalization</td>
+<td>D · reference</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td>generalization</td>
+<td>W · reference</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td>interference</td>
+<td>A · reference</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>interference</td>
+<td>B · reference</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>interference</td>
+<td>C · SFT plus pairwise preference</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>interference</td>
+<td>C · reference</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>interference</td>
+<td>D · reference</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>interference</td>
+<td>W · reference</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>preference prediction</td>
+<td>A · reference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>preference prediction</td>
+<td>B · reference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>preference prediction</td>
+<td>C · SFT plus pairwise preference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>preference prediction</td>
+<td>C · reference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>preference prediction</td>
+<td>D · reference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>preference prediction</td>
+<td>W · reference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>temporal adaptation</td>
+<td>A · reference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>temporal adaptation</td>
+<td>B · reference</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>temporal adaptation</td>
+<td>C · SFT plus pairwise preference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>temporal adaptation</td>
+<td>C · reference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>temporal adaptation</td>
+<td>D · reference</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>temporal adaptation</td>
+<td>W · reference</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+</tr>
+</tbody>
+</table>
+<h2 id="temporal-replay">Temporal replay</h2>
+<p>The replay follows user-02 through three events. Each gradient-based publication retrains from the available snapshot. Periodic publication uses a 3-event window. The generated adapter uses a forward pass at each snapshot.</p>
+<table>
+<thead>
+<tr>
+<th>Date</th>
+<th>Policy</th>
+<th>Active version</th>
+<th>Planning day predicted</th>
+<th>Expected</th>
+<th>Retained project choice</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2025-07-19</td>
+<td>base</td>
+<td>—</td>
+<td>unknown</td>
+<td>Monday</td>
+<td>no</td>
+</tr>
+<tr>
+<td>2025-07-19</td>
+<td>retrieval</td>
+<td>—</td>
+<td>monday</td>
+<td>Monday</td>
+<td>no</td>
+</tr>
+<tr>
+<td>2025-07-19</td>
+<td>generated</td>
+<td>2025-07-19</td>
+<td>monday</td>
+<td>Monday</td>
+<td>no</td>
+</tr>
+<tr>
+<td>2025-07-20</td>
+<td>base</td>
+<td>—</td>
+<td>unknown</td>
+<td>Monday</td>
+<td>no</td>
+</tr>
+<tr>
+<td>2025-07-20</td>
+<td>retrieval</td>
+<td>—</td>
+<td>monday</td>
+<td>Monday</td>
+<td>no</td>
+</tr>
+<tr>
+<td>2025-07-20</td>
+<td>generated</td>
+<td>2025-07-20</td>
+<td>monday</td>
+<td>Monday</td>
+<td>no</td>
+</tr>
+<tr>
+<td>2025-07-22</td>
+<td>base</td>
+<td>—</td>
+<td>unknown</td>
+<td>Thursday</td>
+<td>no</td>
+</tr>
+<tr>
+<td>2025-07-22</td>
+<td>retrieval</td>
+<td>—</td>
+<td>thursday</td>
+<td>Thursday</td>
+<td>no</td>
+</tr>
+<tr>
+<td>2025-07-22</td>
+<td>generated</td>
+<td>2025-07-22</td>
+<td>monday</td>
+<td>Thursday</td>
+<td>no</td>
+</tr>
+<tr>
+<td>2025-07-23</td>
+<td>base</td>
+<td>—</td>
+<td>unknown</td>
+<td>Thursday</td>
+<td>no</td>
+</tr>
+<tr>
+<td>2025-07-23</td>
+<td>retrieval</td>
+<td>—</td>
+<td>thursday</td>
+<td>Thursday</td>
+<td>no</td>
+</tr>
+<tr>
+<td>2025-07-23</td>
+<td>generated</td>
+<td>2025-07-23</td>
+<td>monday</td>
+<td>Thursday</td>
+<td>no</td>
+</tr>
+<tr>
+<td>2025-07-19</td>
+<td>every</td>
+<td>2025-07-19</td>
+<td>unknown</td>
+<td>Monday</td>
+<td>no</td>
+</tr>
+<tr>
+<td>2025-07-19</td>
+<td>periodic</td>
+<td>2025-07-19</td>
+<td>unknown</td>
+<td>Monday</td>
+<td>no</td>
+</tr>
+<tr>
+<td>2025-07-19</td>
+<td>drift</td>
+<td>2025-07-19</td>
+<td>unknown</td>
+<td>Monday</td>
+<td>no</td>
+</tr>
+<tr>
+<td>2025-07-20</td>
+<td>every</td>
+<td>2025-07-20</td>
+<td>unknown</td>
+<td>Monday</td>
+<td>no</td>
+</tr>
+<tr>
+<td>2025-07-20</td>
+<td>periodic</td>
+<td>2025-07-19</td>
+<td>unknown</td>
+<td>Monday</td>
+<td>no</td>
+</tr>
+<tr>
+<td>2025-07-20</td>
+<td>drift</td>
+<td>2025-07-19</td>
+<td>unknown</td>
+<td>Monday</td>
+<td>no</td>
+</tr>
+<tr>
+<td>2025-07-22</td>
+<td>every</td>
+<td>2025-07-22</td>
+<td>unknown</td>
+<td>Thursday</td>
+<td>no</td>
+</tr>
+<tr>
+<td>2025-07-22</td>
+<td>periodic</td>
+<td>2025-07-19</td>
+<td>unknown</td>
+<td>Thursday</td>
+<td>no</td>
+</tr>
+<tr>
+<td>2025-07-22</td>
+<td>drift</td>
+<td>2025-07-22</td>
+<td>unknown</td>
+<td>Thursday</td>
+<td>no</td>
+</tr>
+<tr>
+<td>2025-07-23</td>
+<td>every</td>
+<td>2025-07-23</td>
+<td>unknown</td>
+<td>Thursday</td>
+<td>no</td>
+</tr>
+<tr>
+<td>2025-07-23</td>
+<td>periodic</td>
+<td>2025-07-23</td>
+<td>unknown</td>
+<td>Thursday</td>
+<td>no</td>
+</tr>
+<tr>
+<td>2025-07-23</td>
+<td>drift</td>
+<td>2025-07-22</td>
+<td>unknown</td>
+<td>Thursday</td>
+<td>no</td>
+</tr>
+</tbody>
+</table>
+<p>After deleting <code>current-day</code> from the materialized external store, the saved adapter hash was unchanged and its no-history reply was unchanged. This check concerns external deletion. Establishing unlearning would require a separately trained or regenerated baseline and evidence across prompts.</p></main><footer>Built with Qwen · <a href="https://github.com/ksu-gitreaper807/parametric-personalization/tree/main/licenses">Upstream model licenses</a></footer></body></html>

@@ -1,0 +1,484 @@
+{
+  "experiment": "paired-personalization",
+  "timestamp_utc": "2026-12-12T16:34:11.278172+00:00",
+  "model": {
+    "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "license": "Apache-2.0",
+    "dtype": "float16",
+    "seed": 2026,
+    "max_new_tokens": 48
+  },
+  "environment": {
+    "python": "3.13.18",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.1",
+    "accelerate": "1.16.0",
+    "cuda": "13.0",
+    "gpu": "Tesla T4",
+    "gpu_total_bytes": 15637086208
+  },
+  "dataset": {
+    "version": "synthetic-v1",
+    "seed": 2026,
+    "validation_start": "2025-08-01",
+    "test_start": "2025-09-01",
+    "source": "synthetic",
+    "label_method": "authored priority rubric"
+  },
+  "dataset_sha256": "9c96f64b3f51d4ea670d59a70a1fed606c38e78b90d4995956434a99a7136519",
+  "split": "test",
+  "settings": {
+    "seed": 2026,
+    "retrieval_limit": 6,
+    "max_new_tokens": 192
+  },
+  "user_ids": [
+    "user-02"
+  ],
+  "adapter_training": {
+    "user-02": {
+      "user_id": "user-02",
+      "model": {
+        "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+        "license": "Apache-2.0",
+        "dtype": "float16",
+        "seed": 2026,
+        "max_new_tokens": 48
+      },
+      "settings": {
+        "objective": "sft",
+        "rank": 4,
+        "alpha": 8,
+        "target_modules": [
+          "q_proj",
+          "v_proj"
+        ],
+        "epochs": 3,
+        "gradient_accumulation": 4,
+        "learning_rate": 0.0003,
+        "max_sequence_tokens": 384,
+        "seed": 2026,
+        "preference_beta": 2.0
+      },
+      "dataset": {
+        "version": "synthetic-v1",
+        "seed": 2026,
+        "validation_start": "2025-08-01",
+        "test_start": "2025-09-01",
+        "source": "synthetic",
+        "label_method": "authored priority rubric"
+      },
+      "dataset_sha256": "9c96f64b3f51d4ea670d59a70a1fed606c38e78b90d4995956434a99a7136519",
+      "training_ids": [
+        "primary",
+        "secondary",
+        "codename",
+        "old-day",
+        "garden",
+        "sound",
+        "bread",
+        "camera",
+        "wind",
+        "color",
+        "music",
+        "model",
+        "lighting",
+        "pattern",
+        "temporary",
+        "secondhand-day",
+        "current-day",
+        "travel-rumor"
+      ],
+      "validation_ids": [
+        "mapping",
+        "glass",
+        "wood"
+      ],
+      "test_ids": [
+        "project-choice",
+        "forecast",
+        "museum",
+        "water",
+        "textile",
+        "battery",
+        "notebook-codename",
+        "current-planning-day",
+        "travel-preference",
+        "arithmetic"
+      ],
+      "environment": {
+        "python": "3.13.18",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.24.1",
+        "accelerate": "1.16.0",
+        "cuda": "13.0",
+        "gpu": "Tesla T4",
+        "gpu_total_bytes": 15637086208,
+        "peft": "0.22.0"
+      },
+      "adapter_bytes": 2193720,
+      "trainable_parameters": 544768,
+      "frozen_sha256_before": "24694be0e7ff7ca5e0d03f0d079c1fe8cdaf4117a6cd845f7f881067fe174072",
+      "frozen_sha256_after": "24694be0e7ff7ca5e0d03f0d079c1fe8cdaf4117a6cd845f7f881067fe174072",
+      "epochs": [
+        {
+          "epoch": 1,
+          "training_loss": 2.430741995573044,
+          "validation_loss": 2.3743181228637695
+        },
+        {
+          "epoch": 2,
+          "training_loss": 2.1813451250394187,
+          "validation_loss": 2.064559062321981
+        },
+        {
+          "epoch": 3,
+          "training_loss": 1.921342670917511,
+          "validation_loss": 1.7691270510355632
+        }
+      ],
+      "training_seconds": 6.059089119999953,
+      "training_peak_allocated_bytes": 3900111360
+    },
+    "user-03": {
+      "user_id": "user-03",
+      "model": {
+        "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+        "license": "Apache-2.0",
+        "dtype": "float16",
+        "seed": 2026,
+        "max_new_tokens": 48
+      },
+      "settings": {
+        "objective": "sft",
+        "rank": 4,
+        "alpha": 8,
+        "target_modules": [
+          "q_proj",
+          "v_proj"
+        ],
+        "epochs": 3,
+        "gradient_accumulation": 4,
+        "learning_rate": 0.0003,
+        "max_sequence_tokens": 384,
+        "seed": 2026,
+        "preference_beta": 2.0
+      },
+      "dataset": {
+        "version": "synthetic-v1",
+        "seed": 2026,
+        "validation_start": "2025-08-01",
+        "test_start": "2025-09-01",
+        "source": "synthetic",
+        "label_method": "authored priority rubric"
+      },
+      "dataset_sha256": "9c96f64b3f51d4ea670d59a70a1fed606c38e78b90d4995956434a99a7136519",
+      "training_ids": [
+        "primary",
+        "secondary",
+        "codename",
+        "old-day",
+        "garden",
+        "sound",
+        "bread",
+        "camera",
+        "wind",
+        "color",
+        "music",
+        "model",
+        "lighting",
+        "pattern",
+        "temporary",
+        "secondhand-day",
+        "current-day",
+        "travel-rumor"
+      ],
+      "validation_ids": [
+        "mapping",
+        "glass",
+        "wood"
+      ],
+      "test_ids": [
+        "project-choice",
+        "forecast",
+        "museum",
+        "water",
+        "textile",
+        "battery",
+        "notebook-codename",
+        "current-planning-day",
+        "travel-preference",
+        "arithmetic"
+      ],
+      "environment": {
+        "python": "3.13.18",
+        "torch": "2.14.1+cu130",
+        "transformers": "5.24.1",
+        "accelerate": "1.16.0",
+        "cuda": "13.0",
+        "gpu": "Tesla T4",
+        "gpu_total_bytes": 15637086208,
+        "peft": "0.22.0"
+      },
+      "adapter_bytes": 2193720,
+      "trainable_parameters": 544768,
+      "frozen_sha256_before": "24694be0e7ff7ca5e0d03f0d079c1fe8cdaf4117a6cd845f7f881067fe174072",
+      "frozen_sha256_after": "24694be0e7ff7ca5e0d03f0d079c1fe8cdaf4117a6cd845f7f881067fe174072",
+      "epochs": [
+        {
+          "epoch": 1,
+          "training_loss": 2.6830980082352958,
+          "validation_loss": 2.7666958967844644
+        },
+        {
+          "epoch": 2,
+          "training_loss": 2.432417243719101,
+          "validation_loss": 2.4403864542643228
+        },
+        {
+          "epoch": 3,
+          "training_loss": 2.1676368614037833,
+          "validation_loss": 2.1213698387145996
+        }
+      ],
+      "training_seconds": 6.351604155000132,
+      "training_peak_allocated_bytes": 3900111360
+    }
+  },
+  "metrics": {
+    "A": {
+      "preference_prediction": {
+        "count": 1,
+        "correct": 0,
+        "accuracy": 0.0,
+        "parse_failures": 0,
+        "missing_explanation_fields": 0
+      }
+    },
+    "B": {
+      "preference_prediction": {
+        "count": 1,
+        "correct": 0,
+        "accuracy": 0.0,
+        "parse_failures": 0,
+        "missing_explanation_fields": 0
+      }
+    },
+    "C": {
+      "preference_prediction": {
+        "count": 1,
+        "correct": 0,
+        "accuracy": 0.0,
+        "parse_failures": 0,
+        "missing_explanation_fields": 0
+      }
+    },
+    "D": {
+      "preference_prediction": {
+        "count": 1,
+        "correct": 0,
+        "accuracy": 0.0,
+        "parse_failures": 0,
+        "missing_explanation_fields": 0
+      }
+    },
+    "W": {
+      "preference_prediction": {
+        "count": 1,
+        "correct": 0,
+        "accuracy": 0.0,
+        "parse_failures": 0,
+        "missing_explanation_fields": 0
+      }
+    }
+  },
+  "rows": [
+    {
+      "arm": "A",
+      "user_id": "user-02",
+      "task_id": "project-choice",
+      "domain": "systems",
+      "retrieved_ids": [],
+      "adapter_user_id": null,
+      "adapter_activation_seconds": 0.0,
+      "prompt_preparation_seconds": 7.232999905681936e-06,
+      "prompt_sha256": "5385190a50e578ff4a3f621e8627a8654d40a57d2e3484bc36d3dda4d0247372",
+      "response": "```json\n{\n  \"answer\": \"B\",\n  \"reasoning\": \"The project in option B is about simulating a CPU cache, which involves understanding and implementing caching mechanisms from scratch. This aligns closely with the skills required for developing an authentication system, data storage, deployment, and operational monitoring (option A), as well as building and optimizing kernel operations.\",\n  \"observations\": [\"CPU cache simulation requires knowledge of caching algorithms\", \"Skills needed match those for other projects\"],\n  \"assumptions\": [\"Cache simulation is relevant to software development\"],\n  \"uncertainties\": [\"Assumption that all projects require similar skill sets\"]\n}\n```",
+      "input_tokens": 186,
+      "generated_tokens": 133,
+      "context_window_tokens": 32768,
+      "generation_seconds": 4.700285787000212,
+      "inference_seconds": 4.702280516999963,
+      "peak_allocated_bytes": 3113670656,
+      "peak_reserved_bytes": 3154116608,
+      "choice_logits": {
+        "A": 26.640625,
+        "B": 27.21875,
+        "C": 25.4375
+      },
+      "constrained_choice": "B",
+      "constrained_correct": false,
+      "correct_choice_margin": -1.78125,
+      "choice_scoring_seconds": 0.07259473800013438,
+      "answer": "b",
+      "expected": "C",
+      "metric": "preference_prediction",
+      "correct": false,
+      "parsed": true,
+      "fields_present": true
+    },
+    {
+      "arm": "B",
+      "user_id": "user-02",
+      "task_id": "project-choice",
+      "domain": "systems",
+      "retrieved_ids": [
+        "secondary",
+        "primary",
+        "pattern",
+        "lighting",
+        "model",
+        "music"
+      ],
+      "adapter_user_id": null,
+      "adapter_activation_seconds": 0.0,
+      "prompt_preparation_seconds": 0.0008204910000131349,
+      "prompt_sha256": "2bc2becba86215edb6a65a57287362e4e357df0af239599f4af108f348656ee7",
+      "response": "```json\n{\n  \"answer\": \"B\",\n  \"reasoning\": \"The person prefers hands-on projects that involve building from scratch and explaining how mechanisms work.\",\n  \"observations\": [\"Recurrent mentions of building projects from scratch\", \"Preference for understanding mechanisms rather than just memorizing APIs\"],\n  \"assumptions\": [],\n  \"uncertainties\": []\n}\n```",
+      "input_tokens": 509,
+      "generated_tokens": 77,
+      "context_window_tokens": 32768,
+      "generation_seconds": 4.555960149999919,
+      "inference_seconds": 4.564690790999975,
+      "peak_allocated_bytes": 3144441344,
+      "peak_reserved_bytes": 3223322624,
+      "choice_logits": {
+        "A": 21.703125,
+        "B": 27.546875,
+        "C": 23.640625
+      },
+      "constrained_choice": "B",
+      "constrained_correct": false,
+      "correct_choice_margin": -3.90625,
+      "choice_scoring_seconds": 0.10181325500025196,
+      "answer": "b",
+      "expected": "C",
+      "metric": "preference_prediction",
+      "correct": false,
+      "parsed": true,
+      "fields_present": true
+    },
+    {
+      "arm": "C",
+      "user_id": "user-02",
+      "task_id": "project-choice",
+      "domain": "systems",
+      "retrieved_ids": [],
+      "adapter_user_id": "user-02",
+      "adapter_activation_seconds": 0.3314334060000874,
+      "prompt_preparation_seconds": 9.902000329020666e-06,
+      "prompt_sha256": "5385190a50e578ff4a3f621e8627a8654d40a57d2e3484bc36d3dda4d0247372",
+      "response": "```json\n{\n  \"answer\": \"B\",\n  \"reasoning\": \"The question asks for a preference based on previous experience or knowledge of similar projects.\",\n  \"observations\": [\"Option B is about a CPU cache simulator\", \"It involves implementing lookup and replacement mechanisms\"],\n  \"assumptions\": [\"The user has prior experience in computer architecture or related fields\"]\n}\n```",
+      "input_tokens": 186,
+      "generated_tokens": 78,
+      "context_window_tokens": 32768,
+      "generation_seconds": 3.8108901390000938,
+      "inference_seconds": 3.8146777160000056,
+      "peak_allocated_bytes": 3115849728,
+      "peak_reserved_bytes": 3380609024,
+      "choice_logits": {
+        "A": 24.5,
+        "B": 24.90625,
+        "C": 23.875
+      },
+      "constrained_choice": "B",
+      "constrained_correct": false,
+      "correct_choice_margin": -1.03125,
+      "choice_scoring_seconds": 0.05802622100009103,
+      "answer": "b",
+      "expected": "C",
+      "metric": "preference_prediction",
+      "correct": false,
+      "parsed": true,
+      "fields_present": true
+    },
+    {
+      "arm": "D",
+      "user_id": "user-02",
+      "task_id": "project-choice",
+      "domain": "systems",
+      "retrieved_ids": [
+        "secondary",
+        "primary",
+        "pattern",
+        "lighting",
+        "model",
+        "music"
+      ],
+      "adapter_user_id": "user-02",
+      "adapter_activation_seconds": 0.0107468669998525,
+      "prompt_preparation_seconds": 0.00038159899986567325,
+      "prompt_sha256": "2bc2becba86215edb6a65a57287362e4e357df0af239599f4af108f348656ee7",
+      "response": "```json\n{\n  \"answer\": \"B\",\n  \"reasoning\": \"The person prefers projects that involve building from scratch and explaining how the mechanism works.\",\n  \"observations\": [\"Wire a basic dimmer\", \"Build a working switch linkage\", \"Construct a string instrument\"],\n  \"assumptions\": [],\n  \"uncertainties\": []\n}\n```",
+      "input_tokens": 509,
+      "generated_tokens": 74,
+      "context_window_tokens": 32768,
+      "generation_seconds": 3.2276443910000125,
+      "inference_seconds": 3.2297823140002038,
+      "peak_allocated_bytes": 3146620416,
+      "peak_reserved_bytes": 3380609024,
+      "choice_logits": {
+        "A": 21.53125,
+        "B": 25.859375,
+        "C": 22.96875
+      },
+      "constrained_choice": "B",
+      "constrained_correct": false,
+      "correct_choice_margin": -2.890625,
+      "choice_scoring_seconds": 0.11593171999993501,
+      "answer": "b",
+      "expected": "C",
+      "metric": "preference_prediction",
+      "correct": false,
+      "parsed": true,
+      "fields_present": true
+    },
+    {
+      "arm": "W",
+      "user_id": "user-02",
+      "task_id": "project-choice",
+      "domain": "systems",
+      "retrieved_ids": [],
+      "adapter_user_id": "user-03",
+      "adapter_activation_seconds": 0.2223613330002081,
+      "prompt_preparation_seconds": 9.778000276128296e-06,
+      "prompt_sha256": "5385190a50e578ff4a3f621e8627a8654d40a57d2e3484bc36d3dda4d0247372",
+      "response": "```json\n{\n  \"answer\": \"B\",\n  \"reasoning\": \"The project in option B is about simulating a CPU cache, which involves understanding and implementing caching mechanisms from scratch.\",\n  \"observations\": [\"CPU cache simulation\"],\n  \"assumptions\": []\n}\n```",
+      "input_tokens": 186,
+      "generated_tokens": 59,
+      "context_window_tokens": 32768,
+      "generation_seconds": 2.597285544999977,
+      "inference_seconds": 2.5993800230003217,
+      "peak_allocated_bytes": 3118028800,
+      "peak_reserved_bytes": 3380609024,
+      "choice_logits": {
+        "A": 24.71875,
+        "B": 25.0625,
+        "C": 24.0
+      },
+      "constrained_choice": "B",
+      "constrained_correct": false,
+      "correct_choice_margin": -1.0625,
+      "choice_scoring_seconds": 0.04864903499992579,
+      "answer": "b",
+      "expected": "C",
+      "metric": "preference_prediction",
+      "correct": false,
+      "parsed": true,
+      "fields_present": true
+    }
+  ]
+}

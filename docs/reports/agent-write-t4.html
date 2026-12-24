@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Experiments in selective weight updates for language model personalization.">
+<title>Contrastive write-gate experiment</title><link rel="stylesheet" href="../archive.css"></head>
+<body><header><nav aria-label="Archive navigation"><a class="brand" href="../index.html">Parametric personalization</a>
+<a href="../index.html#reports">Reports</a><a href="../index.html#downloads">Downloads</a>
+<a href="../chat.html">Research chat</a><a href="https://github.com/ksu-gitreaper807/parametric-personalization">Source on GitHub</a></nav></header>
+<main class="document"><p class="chapter"><a href="https://github.com/ksu-gitreaper807/parametric-personalization/blob/main/benchmarks/agent-write-t4.md">View source Markdown</a></p>
+<h1 id="coding-agent-selective-weight-pilot">Coding-agent selective-weight pilot</h1>
+<p>10 matched tool and workflow decisions on 2 unseen synthetic repositories. The experiment ran on Tesla T4 in float16. The frozen base hash is unchanged. Only retrieval includes history in the question prompt.</p>
+<table>
+<thead>
+<tr>
+<th>Arm</th>
+<th style="text-align: right;">Correct JSON + fields</th>
+<th style="text-align: right;">Recovered answers</th>
+<th style="text-align: right;">Median prompt tokens</th>
+<th style="text-align: right;">GPU generation sum (s)</th>
+<th style="text-align: right;">Request time sum (s)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>frozen</td>
+<td style="text-align: right;">1/10</td>
+<td style="text-align: right;">1/10</td>
+<td style="text-align: right;">109.0</td>
+<td style="text-align: right;">39.625</td>
+<td style="text-align: right;">39.646</td>
+</tr>
+<tr>
+<td>retrieval</td>
+<td style="text-align: right;">7/10</td>
+<td style="text-align: right;">7/10</td>
+<td style="text-align: right;">356.5</td>
+<td style="text-align: right;">25.978</td>
+<td style="text-align: right;">26.006</td>
+</tr>
+<tr>
+<td>all-records</td>
+<td style="text-align: right;">3/10</td>
+<td style="text-align: right;">3/10</td>
+<td style="text-align: right;">109.0</td>
+<td style="text-align: right;">14.386</td>
+<td style="text-align: right;">14.418</td>
+</tr>
+<tr>
+<td>learned-write</td>
+<td style="text-align: right;">4/10</td>
+<td style="text-align: right;">4/10</td>
+<td style="text-align: right;">109.0</td>
+<td style="text-align: right;">14.313</td>
+<td style="text-align: right;">14.341</td>
+</tr>
+<tr>
+<td>learned-write-infonce</td>
+<td style="text-align: right;">3/10</td>
+<td style="text-align: right;">3/10</td>
+<td style="text-align: right;">109.0</td>
+<td style="text-align: right;">13.613</td>
+<td style="text-align: right;">13.640</td>
+</tr>
+</tbody>
+</table>
+<h2 id="what-was-written">What was written</h2>
+<table>
+<thead>
+<tr>
+<th>Repository</th>
+<th>Arm</th>
+<th>Retained</th>
+<th>Skipped</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>repo-02</td>
+<td>all-records</td>
+<td>ownership, legacy, report, debug-order, incidental, current, temporary, speculation, fixture, duplicate</td>
+<td>None</td>
+</tr>
+<tr>
+<td>repo-02</td>
+<td>learned-write</td>
+<td>report, fixture, duplicate</td>
+<td>ownership, legacy, debug-order, incidental, current, temporary, speculation</td>
+</tr>
+<tr>
+<td>repo-02</td>
+<td>learned-write-infonce</td>
+<td>report, current, speculation, fixture</td>
+<td>ownership, legacy, debug-order, incidental, temporary, duplicate</td>
+</tr>
+<tr>
+<td>repo-05</td>
+<td>all-records</td>
+<td>ownership, legacy, report, debug-order, incidental, current, temporary, speculation, fixture, duplicate</td>
+<td>None</td>
+</tr>
+<tr>
+<td>repo-05</td>
+<td>learned-write</td>
+<td>report, fixture, duplicate</td>
+<td>ownership, legacy, debug-order, incidental, current, temporary, speculation</td>
+</tr>
+<tr>
+<td>repo-05</td>
+<td>learned-write-infonce</td>
+<td>report, debug-order, speculation, fixture</td>
+<td>ownership, legacy, incidental, current, temporary, duplicate</td>
+</tr>
+</tbody>
+</table>
+<h2 id="infonce-comparison">InfoNCE comparison</h2>
+<p>Compared with learning the gate from answer loss and write cost alone, the InfoNCE arm wins 0 matched cases, ties 9, and loses 1.</p>
+<table>
+<thead>
+<tr>
+<th>Training arm</th>
+<th style="text-align: right;">Loop time (s)</th>
+<th style="text-align: right;">Last mean answer loss</th>
+<th style="text-align: right;">Last mean InfoNCE loss</th>
+<th style="text-align: right;">Last mean records per episode</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>all-records</td>
+<td style="text-align: right;">22.71</td>
+<td style="text-align: right;">0.0896</td>
+<td style="text-align: right;">0.0000</td>
+<td style="text-align: right;">10.00</td>
+</tr>
+<tr>
+<td>learned-write</td>
+<td style="text-align: right;">17.68</td>
+<td style="text-align: right;">0.1065</td>
+<td style="text-align: right;">0.0000</td>
+<td style="text-align: right;">2.90</td>
+</tr>
+<tr>
+<td>learned-write-infonce</td>
+<td style="text-align: right;">17.86</td>
+<td style="text-align: right;">0.1037</td>
+<td style="text-align: right;">0.5451</td>
+<td style="text-align: right;">4.00</td>
+</tr>
+</tbody>
+</table>
+<p>Adapter build time and the one-time training loop are separate from the request-time table. The GPU generation interval is a timing proxy. The benchmark scores proposed commands and workflow decisions. Establishing patch success requires execution-based evaluations.</p></main><footer>Built with Qwen · <a href="https://github.com/ksu-gitreaper807/parametric-personalization/tree/main/licenses">Upstream model licenses</a></footer></body></html>

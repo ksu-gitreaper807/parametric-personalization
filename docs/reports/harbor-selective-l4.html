@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Experiments in selective weight updates for language model personalization.">
+<title>HarborOps selective writes on 7B</title><link rel="stylesheet" href="../archive.css"></head>
+<body><header><nav aria-label="Archive navigation"><a class="brand" href="../index.html">Parametric personalization</a>
+<a href="../index.html#reports">Reports</a><a href="../index.html#downloads">Downloads</a>
+<a href="../chat.html">Research chat</a><a href="https://github.com/ksu-gitreaper807/parametric-personalization">Source on GitHub</a></nav></header>
+<main class="document"><p class="chapter"><a href="https://github.com/ksu-gitreaper807/parametric-personalization/blob/main/benchmarks/harbor-selective-l4.md">View source Markdown</a></p>
+<h1 id="harborops-selective-lora-on-the-7b-coding-model">HarborOps selective LoRA on the 7B coding model</h1>
+<p>On the assembled HarborOps release, selective LoRA improved executable behavior with shorter prompts. The short adapter arm passed <strong>10/12 original scenarios and 5/6 fresh scenarios</strong>, compared with <strong>1/12 and 1/6</strong> for targeted retrieval. It also passed <strong>180/192</strong> hidden feature checks. Ledger reconciliation blocked its full order lifecycles. <a href="harbor-selective.html">Protocol</a> · <a href="https://github.com/ksu-gitreaper807/parametric-personalization/blob/main/benchmarks/harbor-selective-l4.json">Raw record</a></p>
+<h2 id="matched-comparison">Matched comparison</h2>
+<p>All three arms used the same pinned Qwen2.5-Coder-7B-Instruct model on an NVIDIA L4. Frozen short and selective short began with identical prompts. Retrieval received the approved maintenance record and older code examples for each task. The evaluator assembled each arm's output for all 32 features in the same Python and SQLite application. <a href="https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct/tree/c03e6d358207e414f1eca0bb1891e29f1db0e242">Model revision</a></p>
+<table>
+<thead>
+<tr>
+<th>Arm</th>
+<th style="text-align: right;">Accepted patches /32</th>
+<th style="text-align: right;">Hidden checks /192</th>
+<th style="text-align: right;">Original scenarios /12</th>
+<th style="text-align: right;">Fresh scenarios /6</th>
+<th style="text-align: right;">Order lifecycles /50</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Retrieval</td>
+<td style="text-align: right;">29</td>
+<td style="text-align: right;">148</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Frozen short</td>
+<td style="text-align: right;">29</td>
+<td style="text-align: right;">158</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Selective short</td>
+<td style="text-align: right;">32</td>
+<td style="text-align: right;">180</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+<p>Selective short retained every scenario that retrieval passed and added 13 passes across the original and fresh suites. It passed 32 more feature checks than retrieval and 22 more than frozen short. Its release handled quoting, idempotent launch, stock shortages, conflicting order references, delivery, state rejection, cancellation, routing, and restart. It missed the original merged scheduling and duplicated-cash scenarios. All three failed the full order lifecycles. In the selective release, <code>cash_report</code> skipped deduplication and summed only negative day balances, so later ledger assertions failed even after a successful order and state transition.</p>
+<table>
+<thead>
+<tr>
+<th>Arm</th>
+<th style="text-align: right;">Initial prompt tokens</th>
+<th style="text-align: right;">Input tokens with repairs</th>
+<th style="text-align: right;">Longest request</th>
+<th style="text-align: right;">Output tokens</th>
+<th style="text-align: right;">Serving seconds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Retrieval</td>
+<td style="text-align: right;">11,944</td>
+<td style="text-align: right;">15,291</td>
+<td style="text-align: right;">575</td>
+<td style="text-align: right;">2,083</td>
+<td style="text-align: right;">144.10</td>
+</tr>
+<tr>
+<td>Frozen short</td>
+<td style="text-align: right;">7,955</td>
+<td style="text-align: right;">10,189</td>
+<td style="text-align: right;">381</td>
+<td style="text-align: right;">1,843</td>
+<td style="text-align: right;">128.26</td>
+</tr>
+<tr>
+<td>Selective short</td>
+<td style="text-align: right;">7,955</td>
+<td style="text-align: right;">9,119</td>
+<td style="text-align: right;">431</td>
+<td style="text-align: right;">1,558</td>
+<td style="text-align: right;">110.38</td>
+</tr>
+</tbody>
+</table>
+<p>Selective short used <strong>40.4% fewer input tokens</strong> and <strong>23.4% less serving time</strong> than retrieval. The peak input request fell from 575 to 431 tokens. The adapter needed three public repairs, compared with seven for each frozen arm. Serving includes generation, public checking and measured weight merges, which added 0.195 seconds for the selective release.</p>
+<p>Selector training took 2.28 seconds and the adapter write took 38.47 seconds. Including both setup costs, the first 32-task comparison took <strong>151.13 measured seconds</strong> for selective short versus <strong>144.10</strong> for retrieval. The setup would break even at about 39 tasks at the observed mix and speed. This is a projection that assumes reuse of the learned weights. Results describe one seeded run on one synthetic application. The BCE and InfoNCE gates again chose the same records. <a href="harbor-selective-t4.html">3B comparison and policy swap</a></p>
+<h2 id="public-contract-repair-continuation">Public contract repair continuation</h2>
+<table>
+<thead>
+<tr>
+<th>Arm</th>
+<th style="text-align: right;">Further repair attempts</th>
+<th style="text-align: right;">Cumulative input tokens</th>
+<th style="text-align: right;">Cumulative serving seconds</th>
+<th style="text-align: right;">Hidden checks /192</th>
+<th style="text-align: right;">Original scenarios /12</th>
+<th style="text-align: right;">Fresh scenarios /6</th>
+<th style="text-align: right;">New order lifecycles /30</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Retrieval</td>
+<td style="text-align: right;">25</td>
+<td style="text-align: right;">27,200</td>
+<td style="text-align: right;">242.47</td>
+<td style="text-align: right;">172</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Frozen short</td>
+<td style="text-align: right;">18</td>
+<td style="text-align: right;">16,340</td>
+<td style="text-align: right;">187.76</td>
+<td style="text-align: right;">175</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Selective short</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">12,770</td>
+<td style="text-align: right;">143.95</td>
+<td style="text-align: right;">182</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+<p>Across both stages, selective short needed <strong>53.1% fewer input tokens</strong> and <strong>40.6% less serving time</strong> than retrieval. Including the selector and writer, cumulative measured time was <strong>184.70 seconds versus 242.47</strong>, a <strong>23.8% reduction</strong>. Adding the public contract examples increased feature scores in every arm. The selective arm still passed more assembled scenarios, and retrieval and frozen short passed the standalone ledger-restart scenario that the selective arm missed. The remaining selective <code>cash_report</code> implementation still skipped event deduplication and summed only negative day balances. All arms failed all 30 new full lifecycles. <a href="https://github.com/ksu-gitreaper807/parametric-personalization/blob/main/benchmarks/harbor-contract-repair-l4.json">Raw repair continuation</a></p></main><footer>Built with Qwen · <a href="https://github.com/ksu-gitreaper807/parametric-personalization/tree/main/licenses">Upstream model licenses</a></footer></body></html>

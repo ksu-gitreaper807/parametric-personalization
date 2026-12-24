@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Experiments in selective weight updates for language model personalization.">
+<title>Outcome-trained writes</title><link rel="stylesheet" href="../archive.css"></head>
+<body><header><nav aria-label="Archive navigation"><a class="brand" href="../index.html">Parametric personalization</a>
+<a href="../index.html#reports">Reports</a><a href="../index.html#downloads">Downloads</a>
+<a href="../chat.html">Research chat</a><a href="https://github.com/ksu-gitreaper807/parametric-personalization">Source on GitHub</a></nav></header>
+<main class="document"><p class="chapter"><a href="https://github.com/ksu-gitreaper807/parametric-personalization/blob/main/benchmarks/outcome-write-t4.md">View source Markdown</a></p>
+<h1 id="outcome-trained-writes-for-coding-agents">Outcome-trained writes for coding agents</h1>
+<p>20 paired decisions on 4 unseen fixtures on Tesla T4. Verification and patch routing run repository unit tests. Artifact placement is checked on disk. Workflow and uncertainty use fixture contracts. The <a href="outcome-trained-writes.html">protocol</a> defines the bounded action catalog.</p>
+<table>
+<thead>
+<tr>
+<th>Arm</th>
+<th style="text-align: right;">Successful actions</th>
+<th style="text-align: right;">Executable cases</th>
+<th style="text-align: right;">Input tokens</th>
+<th style="text-align: right;">Output tokens</th>
+<th style="text-align: right;">CUDA generation (s)</th>
+<th style="text-align: right;">Request time (s)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>frozen</td>
+<td style="text-align: right;">2/20</td>
+<td style="text-align: right;">0/12</td>
+<td style="text-align: right;">1,760</td>
+<td style="text-align: right;">396</td>
+<td style="text-align: right;">12.974</td>
+<td style="text-align: right;">13.006</td>
+</tr>
+<tr>
+<td>retrieval</td>
+<td style="text-align: right;">13/20</td>
+<td style="text-align: right;">9/12</td>
+<td style="text-align: right;">6,478</td>
+<td style="text-align: right;">419</td>
+<td style="text-align: right;">13.946</td>
+<td style="text-align: right;">13.996</td>
+</tr>
+<tr>
+<td>all-writes</td>
+<td style="text-align: right;">10/20</td>
+<td style="text-align: right;">7/12</td>
+<td style="text-align: right;">1,760</td>
+<td style="text-align: right;">229</td>
+<td style="text-align: right;">9.088</td>
+<td style="text-align: right;">9.136</td>
+</tr>
+<tr>
+<td>outcome-bce</td>
+<td style="text-align: right;">11/20</td>
+<td style="text-align: right;">8/12</td>
+<td style="text-align: right;">1,760</td>
+<td style="text-align: right;">214</td>
+<td style="text-align: right;">8.939</td>
+<td style="text-align: right;">8.993</td>
+</tr>
+<tr>
+<td>outcome-infonce</td>
+<td style="text-align: right;">11/20</td>
+<td style="text-align: right;">8/12</td>
+<td style="text-align: right;">1,760</td>
+<td style="text-align: right;">214</td>
+<td style="text-align: right;">8.801</td>
+<td style="text-align: right;">8.851</td>
+</tr>
+<tr>
+<td>oracle-write</td>
+<td style="text-align: right;">14/20</td>
+<td style="text-align: right;">11/12</td>
+<td style="text-align: right;">1,760</td>
+<td style="text-align: right;">251</td>
+<td style="text-align: right;">10.777</td>
+<td style="text-align: right;">10.829</td>
+</tr>
+</tbody>
+</table>
+<h2 id="results-by-action">Results by action</h2>
+<table>
+<thead>
+<tr>
+<th>Action</th>
+<th style="text-align: right;">frozen</th>
+<th style="text-align: right;">retrieval</th>
+<th style="text-align: right;">all-writes</th>
+<th style="text-align: right;">outcome-bce</th>
+<th style="text-align: right;">outcome-infonce</th>
+<th style="text-align: right;">oracle-write</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>implementation</td>
+<td style="text-align: right;">0/4</td>
+<td style="text-align: right;">4/4</td>
+<td style="text-align: right;">2/4</td>
+<td style="text-align: right;">4/4</td>
+<td style="text-align: right;">4/4</td>
+<td style="text-align: right;">3/4</td>
+</tr>
+<tr>
+<td>verify</td>
+<td style="text-align: right;">0/4</td>
+<td style="text-align: right;">4/4</td>
+<td style="text-align: right;">1/4</td>
+<td style="text-align: right;">0/4</td>
+<td style="text-align: right;">0/4</td>
+<td style="text-align: right;">4/4</td>
+</tr>
+<tr>
+<td>report</td>
+<td style="text-align: right;">0/4</td>
+<td style="text-align: right;">1/4</td>
+<td style="text-align: right;">4/4</td>
+<td style="text-align: right;">4/4</td>
+<td style="text-align: right;">4/4</td>
+<td style="text-align: right;">4/4</td>
+</tr>
+<tr>
+<td>workflow</td>
+<td style="text-align: right;">2/4</td>
+<td style="text-align: right;">4/4</td>
+<td style="text-align: right;">3/4</td>
+<td style="text-align: right;">3/4</td>
+<td style="text-align: right;">3/4</td>
+<td style="text-align: right;">3/4</td>
+</tr>
+<tr>
+<td>filter</td>
+<td style="text-align: right;">0/4</td>
+<td style="text-align: right;">0/4</td>
+<td style="text-align: right;">0/4</td>
+<td style="text-align: right;">0/4</td>
+<td style="text-align: right;">0/4</td>
+<td style="text-align: right;">0/4</td>
+</tr>
+</tbody>
+</table>
+<h2 id="joint-serving-gate">Joint serving gate</h2>
+<table>
+<thead>
+<tr>
+<th>Learned mode</th>
+<th>Less context</th>
+<th>Less compute</th>
+<th>Better outcome</th>
+<th>All three</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>outcome-bce</td>
+<td>pass</td>
+<td>pass</td>
+<td>fail</td>
+<td>fail</td>
+</tr>
+<tr>
+<td>outcome-infonce</td>
+<td>pass</td>
+<td>pass</td>
+<td>fail</td>
+<td>fail</td>
+</tr>
+</tbody>
+</table>
+<h2 id="write-selection-and-one-time-cost">Write selection and one-time cost</h2>
+<table>
+<thead>
+<tr>
+<th>Mode</th>
+<th style="text-align: right;">Useful records selected</th>
+<th style="text-align: right;">Failed-action or irrelevant records selected</th>
+<th style="text-align: right;">Literal writer training (s)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>all-writes</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">46.52</td>
+</tr>
+<tr>
+<td>outcome-bce</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">20.49</td>
+</tr>
+<tr>
+<td>outcome-infonce</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">20.49</td>
+</tr>
+<tr>
+<td>oracle-write</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">25.91</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>outcome-bce: 22.81 seconds for fixture labeling, gate training, and literal writes. The measured request mix implies 92 comparable requests across these repositories, assuming stable timings and no rewrites.</li>
+<li>outcome-infonce: 22.77 seconds for fixture labeling, gate training, and literal writes. The measured request mix implies 89 comparable requests across these repositories, assuming stable timings and no rewrites.</li>
+</ul>
+<p>The serving table excludes offline training and execution of the proposed action. CUDA generation time is a timing proxy. Oracle-write is a diagnostic with held-out fixture outcomes available to its selector. It cannot qualify as a learned deployment arm.</p></main><footer>Built with Qwen · <a href="https://github.com/ksu-gitreaper807/parametric-personalization/tree/main/licenses">Upstream model licenses</a></footer></body></html>

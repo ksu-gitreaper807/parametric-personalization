@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Experiments in selective weight updates for language model personalization.">
+<title>Held-out project demo</title><link rel="stylesheet" href="../archive.css"></head>
+<body><header><nav aria-label="Archive navigation"><a class="brand" href="../index.html">Parametric personalization</a>
+<a href="../index.html#reports">Reports</a><a href="../index.html#downloads">Downloads</a>
+<a href="../chat.html">Research chat</a><a href="https://github.com/ksu-gitreaper807/parametric-personalization">Source on GitHub</a></nav></header>
+<main class="document"><p class="chapter"><a href="https://github.com/ksu-gitreaper807/parametric-personalization/blob/main/benchmarks/phase5-demo.md">View source Markdown</a></p>
+<h1 id="paired-personalization-benchmark">Paired personalization benchmark</h1>
+<p>Tesla T4 · Qwen/Qwen2.5-1.5B-Instruct · revision <code>989aa7980e4cf806f80c7fef2b1adb7bc71aa306</code> · float16.
+Dataset <code>synthetic-v1</code>, test split, 1 synthetic users.
+Dataset SHA-256 <code>9c96f64b3f51d4ea670d59a70a1fed606c38e78b90d4995956434a99a7136519</code>.</p>
+<h2 id="exact-generated-answers">Exact generated answers</h2>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Arm</th>
+<th style="text-align: right;">Correct</th>
+<th style="text-align: right;">Cases</th>
+<th style="text-align: right;">Parse failures</th>
+<th style="text-align: right;">Missing explanation fields</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>preference prediction</td>
+<td>A</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>preference prediction</td>
+<td>B</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>preference prediction</td>
+<td>C</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>preference prediction</td>
+<td>D</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>preference prediction</td>
+<td>W</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+<h2 id="constrained-choice-scores">Constrained choice scores</h2>
+<p>These scores force a choice among the listed labels after a fixed JSON prefix. The margin is the logit of the expected label minus the best alternative.</p>
+<table>
+<thead>
+<tr>
+<th>Arm</th>
+<th style="text-align: right;">Correct</th>
+<th style="text-align: right;">Cases</th>
+<th style="text-align: right;">Median margin</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">-1.781</td>
+</tr>
+<tr>
+<td>B</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">-3.906</td>
+</tr>
+<tr>
+<td>C</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">-1.031</td>
+</tr>
+<tr>
+<td>D</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">-2.891</td>
+</tr>
+<tr>
+<td>W</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">-1.062</td>
+</tr>
+</tbody>
+</table>
+<h2 id="paired-preference-contrasts">Paired preference contrasts</h2>
+<p>Wins and losses use exact generated answers on project choice and generalization tasks. Ties include cases where both arms miss.</p>
+<table>
+<thead>
+<tr>
+<th>Contrast</th>
+<th style="text-align: right;">Wins</th>
+<th style="text-align: right;">Ties</th>
+<th style="text-align: right;">Losses</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C vs A</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>B vs C</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>D vs B</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>D vs C</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>C vs W</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+<h2 id="inference-feasibility">Inference feasibility</h2>
+<p>Values are medians across requests. The CUDA peak includes resident model weights. Generation excludes adapter activation and constrained option scoring.</p>
+<table>
+<thead>
+<tr>
+<th>Arm</th>
+<th style="text-align: right;">Input tokens</th>
+<th style="text-align: right;">Output tokens</th>
+<th style="text-align: right;">Context used</th>
+<th style="text-align: right;">Generation (s)</th>
+<th style="text-align: right;">Tokens/s</th>
+<th style="text-align: right;">Peak allocated (GiB)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td style="text-align: right;">186.0</td>
+<td style="text-align: right;">133.0</td>
+<td style="text-align: right;">0.568%</td>
+<td style="text-align: right;">4.700</td>
+<td style="text-align: right;">28.30</td>
+<td style="text-align: right;">2.900</td>
+</tr>
+<tr>
+<td>B</td>
+<td style="text-align: right;">509.0</td>
+<td style="text-align: right;">77.0</td>
+<td style="text-align: right;">1.553%</td>
+<td style="text-align: right;">4.556</td>
+<td style="text-align: right;">16.90</td>
+<td style="text-align: right;">2.928</td>
+</tr>
+<tr>
+<td>C</td>
+<td style="text-align: right;">186.0</td>
+<td style="text-align: right;">78.0</td>
+<td style="text-align: right;">0.568%</td>
+<td style="text-align: right;">3.811</td>
+<td style="text-align: right;">20.47</td>
+<td style="text-align: right;">2.902</td>
+</tr>
+<tr>
+<td>D</td>
+<td style="text-align: right;">509.0</td>
+<td style="text-align: right;">74.0</td>
+<td style="text-align: right;">1.553%</td>
+<td style="text-align: right;">3.228</td>
+<td style="text-align: right;">22.93</td>
+<td style="text-align: right;">2.931</td>
+</tr>
+<tr>
+<td>W</td>
+<td style="text-align: right;">186.0</td>
+<td style="text-align: right;">59.0</td>
+<td style="text-align: right;">0.568%</td>
+<td style="text-align: right;">2.597</td>
+<td style="text-align: right;">22.72</td>
+<td style="text-align: right;">2.904</td>
+</tr>
+</tbody>
+</table>
+<h2 id="adapter-training">Adapter training</h2>
+<table>
+<thead>
+<tr>
+<th>User</th>
+<th>Objective</th>
+<th style="text-align: right;">Seconds</th>
+<th style="text-align: right;">Peak allocated (GiB)</th>
+<th style="text-align: right;">Adapter bytes</th>
+<th style="text-align: right;">Last validation loss</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>user-02</td>
+<td>sft</td>
+<td style="text-align: right;">6.059</td>
+<td style="text-align: right;">3.632</td>
+<td style="text-align: right;">2193720</td>
+<td style="text-align: right;">1.7691</td>
+</tr>
+<tr>
+<td>user-03</td>
+<td>sft</td>
+<td style="text-align: right;">6.352</td>
+<td style="text-align: right;">3.632</td>
+<td style="text-align: right;">2193720</td>
+<td style="text-align: right;">2.1214</td>
+</tr>
+</tbody>
+</table>
+<h2 id="held-out-systems-project">Held-out systems project</h2>
+<p>The authored preference for this profile is C.</p>
+<p><strong>A · Frozen baseline</strong></p>
+<blockquote>
+<p><code>json { "answer": "B", "reasoning": "The project in option B is about simulating a CPU cache, which involves understanding and implementing caching mechanisms from scratch. This aligns closely with the skills required for developing an authentication system, data storage, deployment, and operational monitoring (option A), as well as building and optimizing kernel operations.", "observations": ["CPU cache simulation requires knowledge of caching algorithms", "Skills needed match those for other projects"], "assumptions": ["Cache simulation is relevant to software development"], "uncertainties": ["Assumption that all projects require similar skill sets"] }</code></p>
+</blockquote>
+<p><strong>B · Retrieval</strong></p>
+<blockquote>
+<p><code>json { "answer": "B", "reasoning": "The person prefers hands-on projects that involve building from scratch and explaining how mechanisms work.", "observations": ["Recurrent mentions of building projects from scratch", "Preference for understanding mechanisms rather than just memorizing APIs"], "assumptions": [], "uncertainties": [] }</code></p>
+</blockquote>
+<p><strong>C · Reloaded LoRA</strong></p>
+<blockquote>
+<p><code>json { "answer": "B", "reasoning": "The question asks for a preference based on previous experience or knowledge of similar projects.", "observations": ["Option B is about a CPU cache simulator", "It involves implementing lookup and replacement mechanisms"], "assumptions": ["The user has prior experience in computer architecture or related fields"] }</code></p>
+</blockquote>
+<p><strong>D · LoRA + retrieval</strong></p>
+<blockquote>
+<p><code>json { "answer": "B", "reasoning": "The person prefers projects that involve building from scratch and explaining how the mechanism works.", "observations": ["Wire a basic dimmer", "Build a working switch linkage", "Construct a string instrument"], "assumptions": [], "uncertainties": [] }</code></p>
+</blockquote>
+<p><strong>W · Wrong-user LoRA</strong></p>
+<blockquote>
+<p><code>json { "answer": "B", "reasoning": "The project in option B is about simulating a CPU cache, which involves understanding and implementing caching mechanisms from scratch.", "observations": ["CPU cache simulation"], "assumptions": [] }</code></p>
+</blockquote>
+<h2 id="limits">Limits</h2>
+<p>This dataset uses authored labels and repeats broad preference themes across users. The tasks within a profile are correlated. These results are descriptive and do not establish effects in a real-user population. The calibration task tests one kind of abstention. The unrelated arithmetic task probes only a narrow slice of interference. Format checks record explanation fields without validating their factual support.</p></main><footer>Built with Qwen · <a href="https://github.com/ksu-gitreaper807/parametric-personalization/tree/main/licenses">Upstream model licenses</a></footer></body></html>

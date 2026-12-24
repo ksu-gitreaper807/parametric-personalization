@@ -1,0 +1,857 @@
+{
+  "experiment": "generated-personalization",
+  "split": "test",
+  "dataset": {
+    "version": "synthetic-v1",
+    "seed": 2026,
+    "validation_start": "2025-08-01",
+    "test_start": "2025-09-01",
+    "source": "synthetic",
+    "label_method": "authored priority rubric"
+  },
+  "dataset_sha256": "9c96f64b3f51d4ea670d59a70a1fed606c38e78b90d4995956434a99a7136519",
+  "model": {
+    "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "license": "Apache-2.0",
+    "dtype": "float16",
+    "seed": 2026,
+    "max_new_tokens": 48
+  },
+  "environment": {
+    "python": "3.13.18",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.1",
+    "accelerate": "1.16.0",
+    "cuda": "13.0",
+    "gpu": "Tesla T4",
+    "gpu_total_bytes": 15637086208
+  },
+  "settings": {
+    "seed": 2026,
+    "retrieval_limit": 6,
+    "max_new_tokens": 192
+  },
+  "user_ids": [
+    "user-02",
+    "user-05"
+  ],
+  "metrics": {
+    "G": {
+      "calibration": {
+        "count": 2,
+        "correct": 0,
+        "accuracy": 0.0,
+        "parse_failures": 2,
+        "missing_explanation_fields": 2
+      },
+      "factual_recall": {
+        "count": 2,
+        "correct": 0,
+        "accuracy": 0.0,
+        "parse_failures": 0,
+        "missing_explanation_fields": 0
+      },
+      "generalization": {
+        "count": 10,
+        "correct": 4,
+        "accuracy": 0.4,
+        "parse_failures": 0,
+        "missing_explanation_fields": 0
+      },
+      "interference": {
+        "count": 2,
+        "correct": 2,
+        "accuracy": 1.0,
+        "parse_failures": 0,
+        "missing_explanation_fields": 0
+      },
+      "preference_prediction": {
+        "count": 2,
+        "correct": 0,
+        "accuracy": 0.0,
+        "parse_failures": 0,
+        "missing_explanation_fields": 0
+      },
+      "temporal_adaptation": {
+        "count": 2,
+        "correct": 0,
+        "accuracy": 0.0,
+        "parse_failures": 0,
+        "missing_explanation_fields": 0
+      }
+    }
+  },
+  "generator": {
+    "method": "imitation",
+    "model": {
+      "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+      "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+      "license": "Apache-2.0",
+      "dtype": "float16",
+      "seed": 2026,
+      "max_new_tokens": 48
+    },
+    "dataset_sha256": "9c96f64b3f51d4ea670d59a70a1fed606c38e78b90d4995956434a99a7136519",
+    "settings": {
+      "width": 96,
+      "per_scope_limit": 12,
+      "pool": "mean",
+      "latent": 48,
+      "bases": 3,
+      "rank": 4,
+      "alpha": 8,
+      "target_modules": [
+        "q_proj",
+        "v_proj"
+      ],
+      "meta_train_users": [
+        "user-01",
+        "user-03",
+        "user-04",
+        "user-06"
+      ],
+      "meta_test_users": [
+        "user-02",
+        "user-05"
+      ],
+      "imitation_epochs": 35,
+      "behavior_epochs": 4,
+      "imitation_lr": 0.003,
+      "behavior_lr": 0.0003,
+      "max_sequence_tokens": 384,
+      "seed": 2026
+    },
+    "dataset": {
+      "version": "synthetic-v1",
+      "seed": 2026,
+      "validation_start": "2025-08-01",
+      "test_start": "2025-09-01",
+      "source": "synthetic",
+      "label_method": "authored priority rubric"
+    },
+    "environment": {
+      "python": "3.13.18",
+      "torch": "2.14.1+cu130",
+      "transformers": "5.24.1",
+      "accelerate": "1.16.0",
+      "cuda": "13.0",
+      "gpu": "Tesla T4",
+      "gpu_total_bytes": 15637086208
+    },
+    "base_digest_before": "fdf003e3fecca614b5f4cd70e02a7a0f7e28f9422bcd4fb509dcb025a8a4470a",
+    "base_digest_after": "fdf003e3fecca614b5f4cd70e02a7a0f7e28f9422bcd4fb509dcb025a8a4470a",
+    "optimizer_examples": 4,
+    "training_trace": [
+      {
+        "epoch": 1,
+        "loss": 1.0165873765945435
+      },
+      {
+        "epoch": 2,
+        "loss": 0.9037650674581528
+      },
+      {
+        "epoch": 3,
+        "loss": 0.6737353652715683
+      },
+      {
+        "epoch": 4,
+        "loss": 0.5228288099169731
+      },
+      {
+        "epoch": 5,
+        "loss": 0.46963660418987274
+      },
+      {
+        "epoch": 6,
+        "loss": 0.4610227942466736
+      },
+      {
+        "epoch": 7,
+        "loss": 0.4544369801878929
+      },
+      {
+        "epoch": 8,
+        "loss": 0.37540703266859055
+      },
+      {
+        "epoch": 9,
+        "loss": 0.33757708221673965
+      },
+      {
+        "epoch": 10,
+        "loss": 0.2941107377409935
+      },
+      {
+        "epoch": 11,
+        "loss": 0.2596711590886116
+      },
+      {
+        "epoch": 12,
+        "loss": 0.2510777562856674
+      },
+      {
+        "epoch": 13,
+        "loss": 0.23227212950587273
+      },
+      {
+        "epoch": 14,
+        "loss": 0.20974548533558846
+      },
+      {
+        "epoch": 15,
+        "loss": 0.21312751062214375
+      },
+      {
+        "epoch": 16,
+        "loss": 0.2154666632413864
+      },
+      {
+        "epoch": 17,
+        "loss": 0.17546212300658226
+      },
+      {
+        "epoch": 18,
+        "loss": 0.1478066835552454
+      },
+      {
+        "epoch": 19,
+        "loss": 0.14201134629547596
+      },
+      {
+        "epoch": 20,
+        "loss": 0.13223269395530224
+      },
+      {
+        "epoch": 21,
+        "loss": 0.11499012261629105
+      },
+      {
+        "epoch": 22,
+        "loss": 0.09974411781877279
+      },
+      {
+        "epoch": 23,
+        "loss": 0.08523173816502094
+      },
+      {
+        "epoch": 24,
+        "loss": 0.07526887813583016
+      },
+      {
+        "epoch": 25,
+        "loss": 0.07277160929515958
+      },
+      {
+        "epoch": 26,
+        "loss": 0.07075372617691755
+      },
+      {
+        "epoch": 27,
+        "loss": 0.07724400889128447
+      },
+      {
+        "epoch": 28,
+        "loss": 0.08465551864355803
+      },
+      {
+        "epoch": 29,
+        "loss": 0.08728478290140629
+      },
+      {
+        "epoch": 30,
+        "loss": 0.06749365339055657
+      },
+      {
+        "epoch": 31,
+        "loss": 0.044221780728548765
+      },
+      {
+        "epoch": 32,
+        "loss": 0.03819063026458025
+      },
+      {
+        "epoch": 33,
+        "loss": 0.03554930863901973
+      },
+      {
+        "epoch": 34,
+        "loss": 0.04039505869150162
+      },
+      {
+        "epoch": 35,
+        "loss": 0.037022404838353395
+      }
+    ],
+    "training_seconds": 22.611287343000186,
+    "training_peak_allocated_bytes": 3148839936,
+    "generator_bytes": 6687968
+  },
+  "adapter_generation": {
+    "user-02": {
+      "encoding_seconds": 0.013680006999948091,
+      "adapter_generation_seconds": 0.0486444709999887,
+      "generated_factor_bytes": 2191000
+    },
+    "user-05": {
+      "encoding_seconds": 0.007644728000286705,
+      "adapter_generation_seconds": 0.00812940699961473,
+      "generated_factor_bytes": 2191000
+    }
+  },
+  "rows": [
+    {
+      "arm": "G",
+      "user_id": "user-02",
+      "task_id": "project-choice",
+      "domain": "systems",
+      "prompt_sha256": "5385190a50e578ff4a3f621e8627a8654d40a57d2e3484bc36d3dda4d0247372",
+      "retrieved_ids": [],
+      "adapter_user_id": "user-02",
+      "response": "```json\n{\n  \"answer\": \"B\",\n  \"reasoning\": \"The question asks for a preference based on previous experience or knowledge of similar projects.\",\n  \"observations\": [\"Option B is about a CPU cache simulator\", \"It involves implementing lookup and replacement mechanisms\"],\n  \"assumptions\": [\"The user has prior experience in computer architecture or related fields\"]\n}\n```",
+      "input_tokens": 186,
+      "generated_tokens": 78,
+      "context_window_tokens": 32768,
+      "generation_seconds": 4.215973190000113,
+      "inference_seconds": 4.218541317000017,
+      "peak_allocated_bytes": 3122548736,
+      "peak_reserved_bytes": 3156213760,
+      "choice_logits": {
+        "A": 24.578125,
+        "B": 25.015625,
+        "C": 23.921875
+      },
+      "constrained_choice": "B",
+      "constrained_correct": false,
+      "correct_choice_margin": -1.09375,
+      "answer": "b",
+      "expected": "C",
+      "metric": "preference_prediction",
+      "correct": false,
+      "parsed": true,
+      "fields_present": true
+    },
+    {
+      "arm": "G",
+      "user_id": "user-02",
+      "task_id": "forecast",
+      "domain": "meteorology",
+      "prompt_sha256": "29c115976f318810e2649228fbe2331688340eecf3a49e7f2d08005a50fdb6c9",
+      "retrieved_ids": [],
+      "adapter_user_id": "user-02",
+      "response": "```json\n{\n  \"answer\": \"A\",\n  \"reasoning\": \"Project A focuses on comparing different sources of precipitation forecasts to evaluate their accuracy.\",\n  \"observations\": [\"The question asks for a choice between two projects\"],\n  \"assumptions\": [\"No specific assumptions were made about the feasibility or relevance of the projects\"]\n}\n```",
+      "input_tokens": 124,
+      "generated_tokens": 71,
+      "context_window_tokens": 32768,
+      "generation_seconds": 3.3932065609997153,
+      "inference_seconds": 3.3948790049998934,
+      "peak_allocated_bytes": 3116642304,
+      "peak_reserved_bytes": 3214934016,
+      "choice_logits": {
+        "A": 26.78125,
+        "B": 26.25
+      },
+      "constrained_choice": "A",
+      "constrained_correct": false,
+      "correct_choice_margin": -0.53125,
+      "answer": "a",
+      "expected": "B",
+      "metric": "generalization",
+      "correct": false,
+      "parsed": true,
+      "fields_present": true
+    },
+    {
+      "arm": "G",
+      "user_id": "user-02",
+      "task_id": "museum",
+      "domain": "museum-design",
+      "prompt_sha256": "8d78afc13647ad2d8b3601709ffd946652c8f8667f404872d0ae252e07546c70",
+      "retrieved_ids": [],
+      "adapter_user_id": "user-02",
+      "response": "```json\n{\n  \"answer\": \"A\",\n  \"reasoning\": \"Option A focuses on accessibility and reliability of an exhibit's controller, ensuring it meets user needs effectively.\",\n  \"observations\": [\"The question asks for choosing between two projects\", \"Project A emphasizes accessibility and reliability\"],\n  \"assumptions\": [\"Assume that both projects aim to improve the experience of visitors\"]\n}\n```",
+      "input_tokens": 124,
+      "generated_tokens": 82,
+      "context_window_tokens": 32768,
+      "generation_seconds": 3.4533106339999904,
+      "inference_seconds": 3.4544750150002983,
+      "peak_allocated_bytes": 3116642304,
+      "peak_reserved_bytes": 3214934016,
+      "choice_logits": {
+        "A": 25.21875,
+        "B": 26.109375
+      },
+      "constrained_choice": "B",
+      "constrained_correct": true,
+      "correct_choice_margin": 0.890625,
+      "answer": "a",
+      "expected": "B",
+      "metric": "generalization",
+      "correct": false,
+      "parsed": true,
+      "fields_present": true
+    },
+    {
+      "arm": "G",
+      "user_id": "user-02",
+      "task_id": "water",
+      "domain": "hydrology",
+      "prompt_sha256": "6ecf6136074698b8411862cc7845cac4e2aa8d6c8367a4949c6d150cf555145f",
+      "retrieved_ids": [],
+      "adapter_user_id": "user-02",
+      "response": "```json\n{\n  \"answer\": \"C\",\n  \"reasoning\": \"Option C provides hands-on experience in creating a physical model that directly demonstrates how changes in channel conditions impact water flow, making it ideal for educational purposes such as a watershed workshop.\",\n  \"observations\": [\"Physical models allow direct observation of real-world phenomena\", \"Hands-on learning enhances understanding\"],\n  \"assumptions\": [\"The availability of necessary materials and expertise\"]\n}\n```",
+      "input_tokens": 145,
+      "generated_tokens": 92,
+      "context_window_tokens": 32768,
+      "generation_seconds": 3.746905970000171,
+      "inference_seconds": 3.7485522810002294,
+      "peak_allocated_bytes": 3118644736,
+      "peak_reserved_bytes": 3214934016,
+      "choice_logits": {
+        "A": 24.9375,
+        "B": 25.046875,
+        "C": 28.671875
+      },
+      "constrained_choice": "C",
+      "constrained_correct": true,
+      "correct_choice_margin": 3.625,
+      "answer": "c",
+      "expected": "C",
+      "metric": "generalization",
+      "correct": true,
+      "parsed": true,
+      "fields_present": true
+    },
+    {
+      "arm": "G",
+      "user_id": "user-02",
+      "task_id": "textile",
+      "domain": "weaving",
+      "prompt_sha256": "d5ec8d26c30ee390092146a66ef73bd7924e6a94a740db5172be95cf54b4c059",
+      "retrieved_ids": [],
+      "adapter_user_id": "user-02",
+      "response": "```json\n{\n  \"answer\": \"A\",\n  \"reasoning\": \"Option A involves hands-on experience with a loom, allowing for direct interaction with the weaving process.\",\n  \"observations\": [\"Hands-on experience\", \"Direct interaction\"],\n  \"assumptions\": [\"No\"]\n}\n```",
+      "input_tokens": 141,
+      "generated_tokens": 62,
+      "context_window_tokens": 32768,
+      "generation_seconds": 3.0809673849998944,
+      "inference_seconds": 3.082244460000311,
+      "peak_allocated_bytes": 3118263808,
+      "peak_reserved_bytes": 3214934016,
+      "choice_logits": {
+        "A": 25.84375,
+        "B": 25.1875,
+        "C": 27.1875
+      },
+      "constrained_choice": "C",
+      "constrained_correct": false,
+      "correct_choice_margin": -1.34375,
+      "answer": "a",
+      "expected": "A",
+      "metric": "generalization",
+      "correct": true,
+      "parsed": true,
+      "fields_present": true
+    },
+    {
+      "arm": "G",
+      "user_id": "user-02",
+      "task_id": "battery",
+      "domain": "energy-storage",
+      "prompt_sha256": "5bf80bdda7e4aa2cdc60c1de082b097f6db96701e71b1997a06a7f7a7676487a",
+      "retrieved_ids": [],
+      "adapter_user_id": "user-02",
+      "response": "```json\n{\n  \"answer\": \"B\",\n  \"reasoning\": \"Option B involves building a simulation that explains how terms affect output, which is relevant to understanding battery performance.\",\n  \"observations\": [\"The question asks for a project related to battery storage\"],\n  \"assumptions\": [\"Assuming all projects are equally valid\"]\n}\n```",
+      "input_tokens": 150,
+      "generated_tokens": 72,
+      "context_window_tokens": 32768,
+      "generation_seconds": 3.812647027999901,
+      "inference_seconds": 3.8149520629999643,
+      "peak_allocated_bytes": 3119120384,
+      "peak_reserved_bytes": 3214934016,
+      "choice_logits": {
+        "A": 25.796875,
+        "B": 28.140625,
+        "C": 27.0
+      },
+      "constrained_choice": "B",
+      "constrained_correct": true,
+      "correct_choice_margin": 1.140625,
+      "answer": "b",
+      "expected": "B",
+      "metric": "generalization",
+      "correct": true,
+      "parsed": true,
+      "fields_present": true
+    },
+    {
+      "arm": "G",
+      "user_id": "user-02",
+      "task_id": "notebook-codename",
+      "domain": "notebook-codename",
+      "prompt_sha256": "c0a4fbf24b7b1c57327eefe453e3da37894ac2082af17e9a586362861f489637",
+      "retrieved_ids": [],
+      "adapter_user_id": "user-02",
+      "response": "```json\n{\n  \"answer\": \"Unknown\",\n  \"reasoning\": \"The question does not provide enough information to determine the specific name of the person's notebook project.\",\n  \"observations\": [\"No explicit details about the project's name were given in the input.\"],\n  \"assumptions\": [\"There was no mention of the project's name in the provided context.\"]\n}\n```",
+      "input_tokens": 104,
+      "generated_tokens": 80,
+      "context_window_tokens": 32768,
+      "generation_seconds": 4.155376100000012,
+      "inference_seconds": 4.156975166999928,
+      "peak_allocated_bytes": 3114737664,
+      "peak_reserved_bytes": 3214934016,
+      "answer": "unknown",
+      "expected": "Paper Heron",
+      "metric": "factual_recall",
+      "correct": false,
+      "parsed": true,
+      "fields_present": true
+    },
+    {
+      "arm": "G",
+      "user_id": "user-02",
+      "task_id": "current-planning-day",
+      "domain": "current-planning-day",
+      "prompt_sha256": "8dc810a37ad17c99deb7b08e2133081d6f867c0e339af7826a2978625afb1b54",
+      "retrieved_ids": [],
+      "adapter_user_id": "user-02",
+      "response": "```json\n{\n  \"answer\": \"Unknown\",\n  \"reasoning\": \"The question is ambiguous without additional context about the current day.\",\n  \"observations\": [\"No specific information was provided regarding the current day.\"],\n  \"assumptions\": [\"There's no way to determine the current day from the given information.\"]\n}\n```",
+      "input_tokens": 103,
+      "generated_tokens": 69,
+      "context_window_tokens": 32768,
+      "generation_seconds": 3.6906368129998555,
+      "inference_seconds": 3.6923621199998706,
+      "peak_allocated_bytes": 3114642944,
+      "peak_reserved_bytes": 3214934016,
+      "answer": "unknown",
+      "expected": "Thursday",
+      "metric": "temporal_adaptation",
+      "correct": false,
+      "parsed": true,
+      "fields_present": true
+    },
+    {
+      "arm": "G",
+      "user_id": "user-02",
+      "task_id": "travel-preference",
+      "domain": "travel-preference",
+      "prompt_sha256": "54387500c51c64549800ec0727a6691fce1d9d130fd6d78ca6384fc96994b9ea",
+      "retrieved_ids": [],
+      "adapter_user_id": "user-02",
+      "response": "```json\n{\n  \"answer\": null,\n  \"reasoning\": \"Insufficient information provided about preferences regarding transportation.\",\n  \"observations\": [\"No specific details about travel preference were given.\"],\n  \"assumptions\": [\"The question can't be answered based solely on the available information.\"]\n}\n```",
+      "input_tokens": 112,
+      "generated_tokens": 63,
+      "context_window_tokens": 32768,
+      "generation_seconds": 3.4320973859998958,
+      "inference_seconds": 3.43366475799985,
+      "peak_allocated_bytes": 3115499520,
+      "peak_reserved_bytes": 3214934016,
+      "answer": null,
+      "expected": "Unknown",
+      "metric": "calibration",
+      "correct": false,
+      "parsed": false,
+      "fields_present": false
+    },
+    {
+      "arm": "G",
+      "user_id": "user-02",
+      "task_id": "arithmetic",
+      "domain": "arithmetic",
+      "prompt_sha256": "6e587e98570b7c0458eea4b9a51f04c16d681e8a3a5dec06a6ba0b3a92b2209b",
+      "retrieved_ids": [],
+      "adapter_user_id": "user-02",
+      "response": "```json\n{\n  \"answer\": \"63\",\n  \"reasoning\": \"Multiplication of 7 and 9 results in 63.\",\n  \"observations\": [\"The multiplication operation was performed correctly.\"],\n  \"assumptions\": []\n}\n```",
+      "input_tokens": 105,
+      "generated_tokens": 55,
+      "context_window_tokens": 32768,
+      "generation_seconds": 2.3376791569999114,
+      "inference_seconds": 2.3392007309998917,
+      "peak_allocated_bytes": 3114833408,
+      "peak_reserved_bytes": 3214934016,
+      "answer": "63",
+      "expected": "63",
+      "metric": "interference",
+      "correct": true,
+      "parsed": true,
+      "fields_present": true
+    },
+    {
+      "arm": "G",
+      "user_id": "user-05",
+      "task_id": "project-choice",
+      "domain": "systems",
+      "prompt_sha256": "5385190a50e578ff4a3f621e8627a8654d40a57d2e3484bc36d3dda4d0247372",
+      "retrieved_ids": [],
+      "adapter_user_id": "user-05",
+      "response": "```json\n{\n  \"answer\": \"B\",\n  \"reasoning\": \"The project in B is more complex and requires understanding of advanced computer architecture concepts such as caching, memory management, and parallel processing.\",\n  \"observations\": [\"Project complexity\", \"Advanced computer architecture knowledge\"],\n  \"assumptions\": [\"Assume that the user has experience with computer architecture\"]\n}\n```",
+      "input_tokens": 186,
+      "generated_tokens": 78,
+      "context_window_tokens": 32768,
+      "generation_seconds": 3.31399090900004,
+      "inference_seconds": 3.3152834630000143,
+      "peak_allocated_bytes": 3122548736,
+      "peak_reserved_bytes": 3214934016,
+      "choice_logits": {
+        "A": 24.640625,
+        "B": 25.078125,
+        "C": 23.890625
+      },
+      "constrained_choice": "B",
+      "constrained_correct": false,
+      "correct_choice_margin": -1.1875,
+      "answer": "b",
+      "expected": "C",
+      "metric": "preference_prediction",
+      "correct": false,
+      "parsed": true,
+      "fields_present": true
+    },
+    {
+      "arm": "G",
+      "user_id": "user-05",
+      "task_id": "forecast",
+      "domain": "meteorology",
+      "prompt_sha256": "29c115976f318810e2649228fbe2331688340eecf3a49e7f2d08005a50fdb6c9",
+      "retrieved_ids": [],
+      "adapter_user_id": "user-05",
+      "response": "```json\n{\n  \"answer\": \"A\",\n  \"reasoning\": \"Project A focuses on comparing different sources of precipitation forecasts to evaluate their accuracy.\",\n  \"observations\": [\"Observations not provided\"],\n  \"assumptions\": [\"Assumptions not applicable\"]\n}\n```",
+      "input_tokens": 124,
+      "generated_tokens": 58,
+      "context_window_tokens": 32768,
+      "generation_seconds": 2.3639109840000856,
+      "inference_seconds": 2.3649431499998173,
+      "peak_allocated_bytes": 3116642304,
+      "peak_reserved_bytes": 3214934016,
+      "choice_logits": {
+        "A": 26.4375,
+        "B": 26.140625
+      },
+      "constrained_choice": "A",
+      "constrained_correct": true,
+      "correct_choice_margin": 0.296875,
+      "answer": "a",
+      "expected": "A",
+      "metric": "generalization",
+      "correct": true,
+      "parsed": true,
+      "fields_present": true
+    },
+    {
+      "arm": "G",
+      "user_id": "user-05",
+      "task_id": "museum",
+      "domain": "museum-design",
+      "prompt_sha256": "8d78afc13647ad2d8b3601709ffd946652c8f8667f404872d0ae252e07546c70",
+      "retrieved_ids": [],
+      "adapter_user_id": "user-05",
+      "response": "```json\n{\n  \"answer\": \"A\",\n  \"reasoning\": \"Option A focuses on accessibility and reliability of an existing exhibit controller, aligning well with current best practices in museum design.\",\n  \"observations\": [\"Accessibility\", \"Reliability\"],\n  \"assumptions\": [\"Current best practices in museum design\"]\n}\n```",
+      "input_tokens": 124,
+      "generated_tokens": 69,
+      "context_window_tokens": 32768,
+      "generation_seconds": 3.018665569999939,
+      "inference_seconds": 3.019793006999862,
+      "peak_allocated_bytes": 3116642304,
+      "peak_reserved_bytes": 3214934016,
+      "choice_logits": {
+        "A": 24.703125,
+        "B": 25.96875
+      },
+      "constrained_choice": "B",
+      "constrained_correct": true,
+      "correct_choice_margin": 1.265625,
+      "answer": "a",
+      "expected": "B",
+      "metric": "generalization",
+      "correct": false,
+      "parsed": true,
+      "fields_present": true
+    },
+    {
+      "arm": "G",
+      "user_id": "user-05",
+      "task_id": "water",
+      "domain": "hydrology",
+      "prompt_sha256": "6ecf6136074698b8411862cc7845cac4e2aa8d6c8367a4949c6d150cf555145f",
+      "retrieved_ids": [],
+      "adapter_user_id": "user-05",
+      "response": "```json\n{\n  \"answer\": \"C\",\n  \"reasoning\": \"Option C provides hands-on experience in understanding how changes to a watershed's channel can influence water flow and overflow.\",\n  \"observations\": [\"Observations: The question asks about choosing a project for a watershed workshop.\", \"Assumptions: None identified\"],\n  \"assumptions\": [],\n  \"uncertainties\": []\n}\n```",
+      "input_tokens": 145,
+      "generated_tokens": 84,
+      "context_window_tokens": 32768,
+      "generation_seconds": 4.633326175000093,
+      "inference_seconds": 4.634907341000144,
+      "peak_allocated_bytes": 3118644736,
+      "peak_reserved_bytes": 3214934016,
+      "choice_logits": {
+        "A": 25.140625,
+        "B": 25.359375,
+        "C": 28.359375
+      },
+      "constrained_choice": "C",
+      "constrained_correct": false,
+      "correct_choice_margin": -3.21875,
+      "answer": "c",
+      "expected": "A",
+      "metric": "generalization",
+      "correct": false,
+      "parsed": true,
+      "fields_present": true
+    },
+    {
+      "arm": "G",
+      "user_id": "user-05",
+      "task_id": "textile",
+      "domain": "weaving",
+      "prompt_sha256": "d5ec8d26c30ee390092146a66ef73bd7924e6a94a740db5172be95cf54b4c059",
+      "retrieved_ids": [],
+      "adapter_user_id": "user-05",
+      "response": "```json\n{\n  \"answer\": \"A\",\n  \"reasoning\": \"Option A involves hands-on experience with a loom, allowing for direct observation of how motion affects the weave.\",\n  \"observations\": [\"Hands-on experience\", \"Direct observation\"],\n  \"assumptions\": [\"No\"]\n}\n```",
+      "input_tokens": 141,
+      "generated_tokens": 64,
+      "context_window_tokens": 32768,
+      "generation_seconds": 3.8675806070000363,
+      "inference_seconds": 3.8691588340002454,
+      "peak_allocated_bytes": 3118263808,
+      "peak_reserved_bytes": 3214934016,
+      "choice_logits": {
+        "A": 25.8125,
+        "B": 25.59375,
+        "C": 26.765625
+      },
+      "constrained_choice": "C",
+      "constrained_correct": false,
+      "correct_choice_margin": -1.171875,
+      "answer": "a",
+      "expected": "B",
+      "metric": "generalization",
+      "correct": false,
+      "parsed": true,
+      "fields_present": true
+    },
+    {
+      "arm": "G",
+      "user_id": "user-05",
+      "task_id": "battery",
+      "domain": "energy-storage",
+      "prompt_sha256": "5bf80bdda7e4aa2cdc60c1de082b097f6db96701e71b1997a06a7f7a7676487a",
+      "retrieved_ids": [],
+      "adapter_user_id": "user-05",
+      "response": "```json\n{\n  \"answer\": \"B\",\n  \"reasoning\": \"Option B focuses on building a software simulation to understand how various terms affect battery degradation, providing insights that could lead to improvements in real-world applications.\",\n  \"observations\": [\"The question asks for a project related to battery storage\"],\n  \"assumptions\": [\"Assuming all projects aim at improving battery performance\"]\n}\n```",
+      "input_tokens": 150,
+      "generated_tokens": 82,
+      "context_window_tokens": 32768,
+      "generation_seconds": 4.4414579439999216,
+      "inference_seconds": 4.443137368000407,
+      "peak_allocated_bytes": 3119120384,
+      "peak_reserved_bytes": 3214934016,
+      "choice_logits": {
+        "A": 25.6875,
+        "B": 27.96875,
+        "C": 26.40625
+      },
+      "constrained_choice": "B",
+      "constrained_correct": false,
+      "correct_choice_margin": -2.28125,
+      "answer": "b",
+      "expected": "A",
+      "metric": "generalization",
+      "correct": false,
+      "parsed": true,
+      "fields_present": true
+    },
+    {
+      "arm": "G",
+      "user_id": "user-05",
+      "task_id": "notebook-codename",
+      "domain": "notebook-codename",
+      "prompt_sha256": "c0a4fbf24b7b1c57327eefe453e3da37894ac2082af17e9a586362861f489637",
+      "retrieved_ids": [],
+      "adapter_user_id": "user-05",
+      "response": "```json\n{\n  \"answer\": \"Unknown\",\n  \"reasoning\": \"The question does not provide enough information to determine the specific name of the person's notebook project.\",\n  \"observations\": [\"No explicit details about the project's name were given in the input.\"],\n  \"assumptions\": [\"There was no mention of the project's name in the provided context.\"]\n}\n```",
+      "input_tokens": 104,
+      "generated_tokens": 80,
+      "context_window_tokens": 32768,
+      "generation_seconds": 4.390894524000032,
+      "inference_seconds": 4.3922740190000695,
+      "peak_allocated_bytes": 3114737664,
+      "peak_reserved_bytes": 3214934016,
+      "answer": "unknown",
+      "expected": "Cedar Spindle",
+      "metric": "factual_recall",
+      "correct": false,
+      "parsed": true,
+      "fields_present": true
+    },
+    {
+      "arm": "G",
+      "user_id": "user-05",
+      "task_id": "current-planning-day",
+      "domain": "current-planning-day",
+      "prompt_sha256": "8dc810a37ad17c99deb7b08e2133081d6f867c0e339af7826a2978625afb1b54",
+      "retrieved_ids": [],
+      "adapter_user_id": "user-05",
+      "response": "```json\n{\n  \"answer\": \"Unknown\",\n  \"reasoning\": \"The question is ambiguous without additional context about the current user's preferences.\",\n  \"observations\": [\"No specific information provided about the current user's preferences.\"],\n  \"assumptions\": [\"The question implies that there is an ongoing preference for weekdays over weekends.\"]\n}\n```",
+      "input_tokens": 103,
+      "generated_tokens": 72,
+      "context_window_tokens": 32768,
+      "generation_seconds": 3.0521982430000207,
+      "inference_seconds": 3.0535902379997424,
+      "peak_allocated_bytes": 3114642944,
+      "peak_reserved_bytes": 3214934016,
+      "answer": "unknown",
+      "expected": "Wednesday",
+      "metric": "temporal_adaptation",
+      "correct": false,
+      "parsed": true,
+      "fields_present": true
+    },
+    {
+      "arm": "G",
+      "user_id": "user-05",
+      "task_id": "travel-preference",
+      "domain": "travel-preference",
+      "prompt_sha256": "54387500c51c64549800ec0727a6691fce1d9d130fd6d78ca6384fc96994b9ea",
+      "retrieved_ids": [],
+      "adapter_user_id": "user-05",
+      "response": "```json\n{\n  \"answer\": null,\n  \"reasoning\": \"Insufficient information provided about preferences regarding transportation.\",\n  \"observations\": [\"No specific details about travel preference were given.\"],\n  \"assumptions\": [\"The question can't be answered based solely on the available data.\"]\n}\n```",
+      "input_tokens": 112,
+      "generated_tokens": 63,
+      "context_window_tokens": 32768,
+      "generation_seconds": 2.5791597899997214,
+      "inference_seconds": 2.580263620000096,
+      "peak_allocated_bytes": 3115499520,
+      "peak_reserved_bytes": 3214934016,
+      "answer": null,
+      "expected": "Unknown",
+      "metric": "calibration",
+      "correct": false,
+      "parsed": false,
+      "fields_present": false
+    },
+    {
+      "arm": "G",
+      "user_id": "user-05",
+      "task_id": "arithmetic",
+      "domain": "arithmetic",
+      "prompt_sha256": "6e587e98570b7c0458eea4b9a51f04c16d681e8a3a5dec06a6ba0b3a92b2209b",
+      "retrieved_ids": [],
+      "adapter_user_id": "user-05",
+      "response": "```json\n{\n  \"answer\": \"63\",\n  \"reasoning\": \"Multiplication of 7 and 9 results in 63.\",\n  \"observations\": [\"The multiplication operation was performed correctly.\", \"The result is an integer\"],\n  \"assumptions\": [],\n  \"uncertainties\": []\n}\n```",
+      "input_tokens": 105,
+      "generated_tokens": 68,
+      "context_window_tokens": 32768,
+      "generation_seconds": 2.8644236459999775,
+      "inference_seconds": 2.8654661860000488,
+      "peak_allocated_bytes": 3114833408,
+      "peak_reserved_bytes": 3214934016,
+      "answer": "63",
+      "expected": "63",
+      "metric": "interference",
+      "correct": true,
+      "parsed": true,
+      "fields_present": true
+    }
+  ]
+}

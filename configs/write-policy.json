@@ -1,0 +1,19 @@
+{
+  "width": 128,
+  "latent": 64,
+  "pool": "mean",
+  "bases": 3,
+  "rank": 4,
+  "alpha": 8,
+  "target_modules": ["q_proj", "v_proj"],
+  "write_budget": 4,
+  "write_cost": 0.025,
+  "infonce_weight": 0.2,
+  "infonce_temperature": 0.15,
+  "learning_rate": 0.001,
+  "epochs": 4,
+  "max_sequence_tokens": 384,
+  "seed": 2026,
+  "meta_train_repos": ["repo-01", "repo-03", "repo-04", "repo-06"],
+  "meta_test_repos": ["repo-02", "repo-05"]
+}

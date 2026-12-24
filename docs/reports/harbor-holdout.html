@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Experiments in selective weight updates for language model personalization.">
+<title>Full-window update protocol</title><link rel="stylesheet" href="../archive.css"></head>
+<body><header><nav aria-label="Archive navigation"><a class="brand" href="../index.html">Parametric personalization</a>
+<a href="../index.html#reports">Reports</a><a href="../index.html#downloads">Downloads</a>
+<a href="../chat.html">Research chat</a><a href="https://github.com/ksu-gitreaper807/parametric-personalization">Source on GitHub</a></nav></header>
+<main class="document"><p class="chapter"><a href="https://github.com/ksu-gitreaper807/parametric-personalization/blob/main/docs/harbor-holdout.md">View source Markdown</a></p>
+<h1 id="harborops-application-holdout">HarborOps application holdout</h1>
+<p>HarborOps is a synthetic Python and SQLite dispatch application. A common starter provides the service boundary, transaction handling, and database schema. Each model returns code for 32 missing features across eight modules. In the final application the functions share an execution namespace, so shipping, stock, routing, workflow, and accounting rules can depend on one another.</p>
+<p>The <a href="harbor-holdout-t4.html">T4 report</a> records the completed comparison and links to the raw evidence.</p>
+<p>The evaluator runs six private cases per feature and 12 application scenarios. These exercise JSON commands, inventory rollback, idempotency, transition rules, routing and scheduling, ledger reconciliation, and persistence across a restart. Each model sees the same starter source, feature interfaces, maintainer rules, and feature specifications. The model produces each patch independently with one greedy completion. The benchmark measures bounded implementation and integration on a shared application scaffold. It uses one synthetic application and a single run per arm.</p>
+<h2 id="when-the-weights-update">When the weights update</h2>
+<table>
+<thead>
+<tr>
+<th>Arm</th>
+<th>Shared archive input</th>
+<th>Rank-4 LoRA writes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Frozen</td>
+<td>Four full windows</td>
+<td>Zero</td>
+</tr>
+<tr>
+<td>Fixed LoRA</td>
+<td>Four full windows</td>
+<td>Write once at the first fill</td>
+</tr>
+<tr>
+<td>Full-window LoRA</td>
+<td>Four full windows</td>
+<td>Write after each fill</td>
+</tr>
+</tbody>
+</table>
+<p>The runner tokenizes a deterministic transcript of historical dispatch notes and fills the selected checkpoint's configured context capacity before opening the next window. CUDA prefill records the actual key–value cache length for every arm and window. Exact token IDs and digests are retained. A common warm-up window initializes both learned arms with the same adapter. Three further full windows precede milestones with 11, 11, and 10 coding tasks.</p>
+<p>Each write samples six evenly spaced sequences of 160 tokens from the window that just filled. One next-token optimization step runs per sequence on LoRA factors for query and value projections. The full-window arm carries the updated factors forward, with a fresh optimizer at each rollover. Base parameters stay frozen in training. For inference the runner temporarily merges the active learned delta into the base projections, then restores their original values. Cue and task selection with InfoNCE are studied separately in the <a href="selective-agent-weights.html">selective coding-agent adapter experiment</a>.</p>
+<p>The fixed adapter takes six optimization steps from the first window. The full-window adapter takes 24 across all four windows. The comparison therefore includes the effects of additional optimization and access to later history through the adapter.</p>
+<p>The archive cache is discarded after each fill. Feature prompts start fresh and contain the same public evidence in every arm. This controls application context and lets the comparison ask whether the archived information helps through weight changes. Both raw prompt hashes and chat-formatted token hashes must match across arms. This design fixes input tokens and thus measures zero input context savings. Generated token counts and generation GPU time can still differ. Full-archive prefill, application serving, and adapter-write time are recorded separately. Reported GPU serving time covers generation with merging already finished. Reported write time covers optimization, with model loading, merging and file transfer outside these timers.</p>
+<h2 id="reproduce-and-verify">Reproduce and verify</h2>
+<pre><code class="language-sh">python -m personalization.harbor_study --output-dir runs/harbor-holdout-t4
+python -m personalization.harbor_results runs/harbor-holdout-t4/result.json
+python -m unittest discover -s tests
+</code></pre>
+<p>The runner saves four LoRA checkpoints, raw responses, prompt hashes, accepted patch sources, and pass/fail results for each test. The audit compares the full-window token digests, checks the adapter checkpoint lineage, reparses the original model responses, and executes the three assembled releases again. The unit test suite also runs all 204 checks against a known-good reference release.</p></main><footer>Built with Qwen · <a href="https://github.com/ksu-gitreaper807/parametric-personalization/tree/main/licenses">Upstream model licenses</a></footer></body></html>
